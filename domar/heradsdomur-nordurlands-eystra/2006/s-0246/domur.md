@@ -1,0 +1,58 @@
+# Karlmaður dæmdur til greiðslu sektar og fyrir vörslur ...
+
+Mál nr. S-246/2006, Héraðsdómur Norðurlands eystra, 2006-09-18.
+
+Efnisorð: Ávana- og fíkniefni, Upptaka
+
+Reifun: Karlmaður dæmdur til greiðslu sektar og fyrir vörslur fíkniefna og til að sæta upptöku efnanna
+
+Heimild: https://island.is/domar/g-736b68e1-67fa-4ad2-a4e1-3ed8b102a12a
+
+---
+
+D Ó M U R
+Héraðsdóms Norðurlands eystra mánudaginn 18. september 2006 í máli
+nr. S-246/2006:
+
+Ákæruvaldið
+(
+Eyþór Þorbergsson
+ fulltrúi)
+gegn
+X
+
+Mál þetta, sem dómtekið var 11. september sl., hefur lögreglustjórinn á Akureyri
+höfðað hér fyrir Héraðsdómi Norðurlands eystra með ákæru útgefinni 17. ágúst
+2006 á hendur X,
+
+„fyrir fíkniefnalagabrot, með því að hafa föstudaginn 5. maí 2006, verið með í
+vörslum sínum 0,62 grömm af hassi, þegar lögreglan hafði afskipti af honum á
+Akureyrarflugvelli þar sem hann var að koma með flugi frá Reykjavík.
+Telst þetta varða við 2. gr., sbr. 5. gr. og 6. gr. laga um ávana- og fíkniefni, nr. 65,
+1974, sbr. lög nr. 60, 1980, sbr. lög nr. 13, 1985 og sbr. lög nr. 82, 1998 og 2. gr.
+sbr. 14. gr. reglugerðar um sölu og meðferð ávana og fíkniefna nr. 233, 2001.
+Þess er krafist að ákærði verði dæmdur til refsingar og til að sæta upptöku á 0,62
+grömmum af hassi, sem lögreglan lagði hald á og tilgreint er í efnaskrá nr. 9.107,
+samkvæmt 6. mgr. 5. gr. laga nr. 65, 1974 og 2. mgr. 14. gr. reglugerðar nr. 233,
+2001.“
+
+Fyrirkall í máli þessu var gefið út 24. ágúst sl. og birt ákærða 4. september sl.  Við
+þingfestingu málsins þann 11. september sl. sótti ákærði ekki þing og var málið þá,
+að kröfu sækjanda, dómtekið með vísan til 1. mgr. 126. gr. laga nr. 19/1991.  Þykir
+mega jafna útivist ákærða til játningar hans í máli, sbr. téða lagagrein, enda fer sú
+niðurstaða eigi í bága við gögn málsins.  Telst brot hans því nægjanlega sannað og
+varðar það við tilgreind lagaákvæði.
+Samkvæmt vottorði sakaskrár ríkisins hefur ákærði ekki áður verið dæmdur til
+refsingar.  Þykir refsing hans hæfilega ákveðin kr. 30.000 í sekt til ríkissjóðs og
+komi 2 daga fangelsi í stað sektarinnar verði hún eigi greidd innan 4 vikna.
+
+Með vísan til kröfugerðar ákæruvalds, gagna málsins og tilgreindra lagaákvæða í
+ákæruskjali, ber að gera upptæk fíkniefni, svo sem í dómsorði greinir.
+Ekki liggja fyrir gögn um sakarkostnað í málinu.
+Dóm þennan kveður upp Freyr Ófeigsson dómstjóri.
+
+D Ó M S O R Ð :
+Ákærði X greiði kr. 30.000- í sekt til ríkissjóðs og komi 2 daga fangelsi í stað
+sektarinnar verði hún eigi greidd innan 4 vikna.
+Ákærði sæti upptöku á 0,62 grömmum af hassi samkvæmt efnaskrá lögreglu nr.
+9.107.
