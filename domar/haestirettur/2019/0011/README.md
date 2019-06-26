@@ -1,0 +1,7 @@
+Mál nr. 11/2019, Hæstiréttur, dómur 2019-06-26.
+
+Efnisorð: Miskabætur, Umferðarlög, Stórkostlegt gáleysi
+
+Reifun: A krafði V hf. og B um miskabætur vegna slyss sem hún varð fyrir þegar B ók bifreið sinni yfir á rangan vegarhelming og hafnaði á vinstra framhorni bifreiðar sem A var farþegi í. Í málinu krafðist A miskabóta á grundvelli a. liðar 1. mgr. 26. gr. skaðabótalaga nr. 50/1993 og deildu aðilar málsins um það hvort B hefði með háttsemi sinni sýnt af sér stórfellt gáleysi í skilningi ákvæðisins. Í dómi Hæstaréttar var talið ósannað að B hefði verið að nota farsíma eða teygja sig eftir honum þegar slysið varð. Einnig var talið ósannað að liðið hefði yfir hann við aksturinn. Á hinn bóginn var talið sannað með læknisfræðilegum gögnum og framburði B sjálfs að hann hefði verið illa fyrir kallaður við aksturinn. Hann meðal annars verið illa nærður í nokkra daga fyrir slysið og að líkindum illa sofinn. Auk þessa andlega og líkamlega ástands B hefði hann ekið umfram hámarkshraða sem væri bæði brot á almennum aðgæslureglum umferðarlaga nr. 50/1987 og sérstaklega á 1. mgr. 37. gr. þeirra og hefði farið yfir á rangan vegarhelming sem væri brot á 1. mgr. 14. gr. og 1. mgr. 19. laganna, sbr. og 1. mgr. 4. gr. þeirra. Var því talið að B hefði sýnt af sér stórfellt gáleysi umrætt sinn. Samkvæmt þessu ætti A rétt á miskabótum sem þóttu hæfilega ákveðnar 2.000.000 krónur.
+
+Heimild: https://island.is/domar/s-B6245DF7-27DB-4A54-8499-F7D542061986
