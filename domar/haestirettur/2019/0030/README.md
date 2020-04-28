@@ -1,0 +1,7 @@
+Mál nr. 30/2019, Hæstiréttur, dómur 2020-04-28.
+
+Efnisorð: Lögmaður, Úrskurðarnefnd, Aðild, Stjórnarskrá, Sératkvæði
+
+Reifun: J höfðaði mál þetta á hendur L og krafðist ógildingar á úrskurði úrskurðarnefndar lögmanna þar sem honum var gert að sæta áminningu vegna tilgreindrar framgöngu sinnar í samskiptum við dómstjóra Héraðsdóms Reykjavíkur. Í málinu greindi aðila á um hvort L hefði heimild til að leggja fram kvörtun á hendur félagsmanni til úrskurðarnefndarinnar. Í dómi Hæstaréttar kom fram að með 1. mgr. 27. gr. laga nr. 77/1998 um lögmenn væri sérhverjum þeim sem teldi að lögmaður hefði í starfi sínu gert á sinn hlut með háttsemi sem stríddi gegn lögum eða siðareglum heimilað að leggja fyrir úrskurðarnefnd lögmanna kvörtun á hendur lögmanninum vegna þess. Þrátt fyrir framangreint orðalag ákvæðisins yrði það þó ekki skýrt á þann veg að samkvæmt því gæti hver átt sök sem vildi, enda væri það skilyrði jafnframt sett að sá hinn sami teldi að gert hefði verið á „sinn hlut“. Yrði ekki talið að í ákvæðinu fælist frávik frá almennum reglum stjórnsýsluréttar um nauðsyn beinna, verulegra, sérstakra og lögvarinna hagsmuna til kæruaðildar. Var hvorki talið að í ákvæði 1. mgr. 27. gr. laga nr. 77/1998 fælist nægilega skýr lagaheimild fyrir L til að bera fram kvörtun vegna hinnar meintu háttsemi J né að hagsmunir félagsins vegna hennar væru slíkir að félagið teldist hafa öðlast þann rétt. Var hinn áfrýjaði dómur staðfestur og úrskurðurinn felldur úr gildi.
+
+Heimild: https://island.is/domar/s-23C0C045-83F3-4EFF-A8EB-66DC577B5E1E
