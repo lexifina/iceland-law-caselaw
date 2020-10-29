@@ -1,0 +1,7 @@
+Mál nr. 19/2020, Hæstiréttur, dómur 2020-10-29.
+
+Efnisorð: Gjaldþrotaskipti, Riftun, Gjöf, Endurgreiðsla, Ógjaldfærni, Kyrrsetning, Hlutafélag, Skipting félags, Kröfugerð, Málsforræði
+
+Reifun: Fallist var á með þrotabúi einkahlutafélagsins E að ráðstöfun fasteignar frá E til S sem framkvæmd var með skiptingu E í tvö félög hefði falið í sér gjafagerning í skilningi 1. mgr. 131. gr. laga nr. 21/1991 um gjaldþrotaskipti o.fl. Var við það miðað að gjöfin hefði verið afhent þegar ráðstöfunin varð skuldbindandi og kom til framkvæmda við staðfestingu hluthafafunda E og S á skiptingaráætluninni og þar með innan riftunarfrests. Þar sem S var ekki talið hafa lánast sönnun um að E hefði verið gjaldfært þegar fasteignin hafði verið færð úr félaginu var riftunarkrafa þrotabús E tekin til greina. Jafnframt var fallist á kröfu þrotabús E um riftun á greiðslu E á skuld við S sem framkvæmd var skömmu fyrir töku E til gjaldþrotaskipta. Samkvæmt því var S gert að greiða þrotabúi E 324.344.922 krónur með nánar tilgreindum vöxtum. Loks staðfesti Hæstiréttur kyrrsetningu í fjórum fasteignum S og SG, sem bent hafði á eignir í sinni eigu. Þar sem SG var talinn þriðji maður í skilningi laga nr. 31/1990 um kyrrsetningu, lögbann o.fl. en ekki gerðarþoli var ekki talið að þrotabúi E hefði verið nauðsynlegt að stefna honum til staðfestingar á kyrrsetningu í fasteignum hans.
+
+Heimild: https://island.is/domar/s-3754CEC7-6662-4D22-8B4B-3AD45B6450A9
