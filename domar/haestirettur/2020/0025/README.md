@@ -1,0 +1,7 @@
+Mál nr. 25/2020, Hæstiréttur, dómur 2020-12-17.
+
+Efnisorð: Skipulag, Byggingarleyfi, Eignarréttur, Grennd, Aðfarargerð
+
+Reifun: J og B kröfðust þess að felldar yrðu úr gildi samþykktir byggingarfulltrúa Reykjavíkur þar sem veitt var byggingarleyfi fyrir viðbyggingu við einbýlishús sem M o.fl. áttu í óskiptri sameign, auk þess sem þau kröfðust ógildingar byggingarleyfis sem gefið var út á grundvelli samþykktanna. Reistu J og B kröfuna aðallega á því að byggingarleyfið hefði verið í andstöðu við gildandi deiliskipulag sem kvæði á um að óheimilt væri að hafa fleiri en eina íbúð í hverju húsi. Í dómi Hæstaréttar kom fram að hvorki í skipulagslögum né öðrum réttarheimildum um fasteignir væri að finna fyrirmæli um hvenær fleiri en ein íbúð teldist óhjákvæmilega vera í húsi eða haldbærar vísbendingar um að hlutlægt mat á innra skipulagi og öðrum eiginleikum húss samkvæmt aðaluppdráttum ætti að ráða við mat á því hvort hús teldist einbýlishús. Þvert á móti væru eigendur fasteigna frjálsir að því að ákveða, innan þeirra marka sem réttarheimildir á sviði skipulags- og mannvirkjamála, um brunavarnir, hollustuhætti og mengunarvarnir svo og skipulagsskilmálar kvæðu á um, hvernig innra skipulagi fasteigna þeirra væri háttað. Jafnframt lægi fyrir að hús M o.fl., eftir að byggt hafði verið við það, væri skráð í fasteignaskrá Þjóðskrár Íslands sem einbýlishús í óskiptri sameign þeirra og að ekki hefði verið óskað eftir breytingu á þeirri skipan. M o.fl. voru sýknuð af kröfum J og B.
+
+Heimild: https://island.is/domar/s-8ED0FEFA-3F2F-4889-AB11-F8F3E8CDC340
