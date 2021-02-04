@@ -1,0 +1,7 @@
+Mál nr. 28/2020, Hæstiréttur, dómur 2021-02-04.
+
+Efnisorð: Lánssamningur, Lausafjárkaup, Kröfugerð, Vanreifun, Aðild, Frávísun frá héraðsdómi
+
+Reifun: D ehf. krafðist þess að S yrði gert að greiða sér tiltekna skuld sem hann taldi tilkomna vegna uppgjörs á samningi sem D ehf. og S höfðu gert með sér um allt að 45.000.000 króna lán í formi lánalínu til að fjármagna dekkjakaup fyrirtækja í eigu S af D ehf. Til vara hafði D ehf. kröfuna uppi á hendur B ehf. og krafðist greiðslu á eftirstöðvum þeirrar skuldar sem hann taldi fyrir hendi vegna viðskipta með dekkin. Í dómi Hæstaréttar kom fram að gögn málsins bæru ekki með sér hvort, hvenær eða með hvaða hætti D ehf. hefði veitt S lán samkvæmt hinni svokölluðu „lánalínu“ og engin gögn lægju fyrir um stöðu lánsviðskiptanna á hverjum tíma eða um endurgreiðslu þess. Í reikningum sem gefnir hefðu verið út á hendur B ehf. til uppgjörs á seldum dekkjum hefði heldur ekkert komið fram um að útgáfa þeirra eða greiðslur fyrir dekkin tengdust lánssamningi. Þá hefði krafa um greiðslu vaxta af ætluðu láni fyrst verið sett fram þegar ríflega tvö ár voru liðin frá afhendingu dekkjanna. Var málatilbúnaður D ehf. talinn óljós og í ósamræmi við gögn málsins auk þess sem gögnin sjálf væru misvísandi um viðskipti aðila. Þar sem þessi málatilbúnaður D ehf. var talinn í berhögg við e-lið 1. mgr. 80. gr. laga nr. 91/1991 um meðferð einkamála var kröfum D ehf. á hendur S vísað frá héraðsdómi.
+
+Heimild: https://island.is/domar/s-0CC0938C-5551-430F-9EA4-035AEE43F7A6
