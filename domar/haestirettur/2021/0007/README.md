@@ -1,0 +1,7 @@
+Mál nr. 7/2021, Hæstiréttur, dómur 2021-04-15.
+
+Efnisorð: Kærumál, Aðfarargerð, Innsetningargerð, Málsforræði, Upplýsingaréttur
+
+Reifun: H ehf. krafðist þess að fram færi bein aðfarargerð til að fá I ehf. til að afhenda sér afrit af eða veita sér aðgang að „öllum gögnum og skjölum til staðfestingar á því að Allrahanda GL ehf. og Hópbílar hf. hafi greitt gjöld vegna afnota af svonefndum nær- og fjærstæðum við Flugstöð Leifs Eiríkssonar að fullu frá 1. mars 2018 til 1. apríl 2020, þ.m.t. reikninga, greiðslukvittanir og innheimtubréf“. Með kröfunni freistaði H ehf. þess að afla gagna til að leggja fram í öðru dómsmáli sem H ehf. hafði höfðað á hendur I ohf. Í dómi Hæstaréttar kom fram að reglur réttarfarslaga girtu ekki fyrir að aðili gæti nýtt sér rétt til öflunar gagna eða upplýsinga á grundvelli upplýsingalaga nr. 140/2012 enda mæltu þau fyrir um sjálfstæðan rétt almennings að gögnum sem lægju fyrir hjá stjórnvöldum eða öðrum sem lögin tækju til og vörðuðu tiltekið mál. Á hinn bóginn var ekki talið að lagaskilyrði stæðu til að með beinni aðfarargerð eftir 78. gr. laga nr. 90/1989 um aðför o.fl. færi fram athugun á gögnum I ohf., hvort sem er skjallegum eða rafrænum, til að ganga úr skugga um hvort þar fyndust gögn sem hefðu að geyma þær upplýsingar sem H ehf. leitaði eftir. Var kröfu H ehf. þegar af þeirri ástæðu hafnað.
+
+Heimild: https://island.is/domar/s-E0FE95E7-B259-4BCF-B475-9B61452385BE
