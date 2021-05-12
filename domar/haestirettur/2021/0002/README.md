@@ -1,0 +1,7 @@
+Mál nr. 2/2021, Hæstiréttur, dómur 2021-05-12.
+
+Efnisorð: Samningur, Húsaleiga, Þjónustukaup, Skaðabætur, Málsástæða, Gjafsókn
+
+Reifun: Í málinu kröfðust J og E viðurkenningar á bótaábyrgð G ehf. á tjóni sem varð í bruna í húsnæði þar sem J og E geymdu tilteknar eigur sínar á grundvelli samnings J við G ehf. Reistu þau kröfuna einkum á því að G ehf. ræki þjónustustarfsemi um geymslu á lausafjármunum samkvæmt lögum nr. 42/2000 um þjónustukaup. Með hliðsjón af ákvæðum samningsins, þar sem fram kom að J tæki á leigu tilgreinda, afmarkaða og aflokaða geymslu, og að G ehf. hefði ekki haft afskipti af því hvaða lausafjármunum J kaus að koma þar fyrir eða vitneskju um hvaða munir væru geymdir þar á hverjum tíma, var ekki fallist á með J að samningurinn hefði verið um geymslu lausafjármuna gegn endurgjaldi í skilningi 3. töluliðar 1. mgr. 1. gr. laga um þjónustukaup. Á hinn bóginn var talið að samningurinn félli undir gildissvið húsaleigulaga nr. 36/1994. Ekki kæmi því til álita að með honum hefði verið vikið frá ákvæðum þjónustukaupalaga neytendum í óhag andstætt fyrirmælum 3. gr. eða að ábyrgð yrði felld á G ehf. á grundvelli 25. og 26. gr. þeirra. Jafnframt var kröfu J um að víkja ákvæðum samningsins til hliðar á grundvelli ógildingarreglna samningaréttar hafnað. Þá var talið ósannað að tjón J og E yrði rakið til vanrækslu eða annars konar saknæmrar háttsemi G ehf. Var G ehf. því sýknað af kröfum J og E.
+
+Heimild: https://island.is/domar/s-BB384FD6-A9E8-4AD5-BC0D-A7E8DE41204A
