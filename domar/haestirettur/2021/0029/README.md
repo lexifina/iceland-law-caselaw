@@ -1,0 +1,7 @@
+Mál nr. 29/2021, Hæstiréttur, dómur 2021-06-28.
+
+Efnisorð: Kærumál, Sameignarfélag, Frávísun Landsréttar felld úr gildi, Frávísunarkröfu hafnað
+
+Reifun: Kært var ákvæði í dómi Landsréttar þar sem kröfu L og G um að D&amp;T sf. yrði gert að veita þeim aðgang að nánar tilgreindum gögnum og upplýsingum að viðlögðum dagsektum, var vísað frá héraðsdómi. Krafan byggði á 20. gr. laga nr. 50/2007 um sameignarfélög um upplýsingaskyldu gagnvart félagsmönnum. Hæstiréttur taldi að dómkrafa L og G væri nægilega skýr með tilliti til d- og e-liða 1. mgr. 80. gr. laga nr. 91/1991. Í niðurstöðu sinni vísaði Hæstiréttur til þess að það væri háð lögskýringu hvað fælist í fyrirmælum lagaákvæðis um rétt til aðgangs að gögnum. Féllist dómari ekki á ýtrustu kröfur sóknaraðila um aðgang að gögnum og upplýsingum, bæri honum að leysa úr því efnislega hvað rúmist innan þeirrar kröfugerðar og lagaheimildar sem byggt væri á í málinu. Var ákvæði hins kærða dóms um frávísun á kröfum sóknaraðila frá héraðsdómi því fellt úr gildi og málinu vísað til Landsréttar til efnismeðferðar. Fundið var að því að Landsréttur hefði tvisvar sinnum fjallað um sömu frávísunarkröfu D&amp;T sf. með tveimur gagnstæðum niðurstöðum án þess að útskýrt væri í hinum kærða dómi hvaða nýju upplýsingar leiddu til þess að rétturinn væri óbundinn af fyrri úrskurði um sömu atriði, í samræmi við 3. mgr. 100. gr. laga nr. 91/1991.
+
+Heimild: https://island.is/domar/s-C0DDB7A4-594C-432D-9BDA-E04E9385D0C8
