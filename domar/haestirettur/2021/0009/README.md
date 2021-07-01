@@ -1,0 +1,7 @@
+Mál nr. 9/2021, Hæstiréttur, dómur 2021-07-01.
+
+Efnisorð: Fasteign, Galli, Upplýsingaskylda
+
+Reifun: A og B kröfðu C um greiðslu á eftirstöðum kaupverðs vegna sölu á fasteign. Í málinu var deilt um hvort A og B hefðu við sölu íbúðar sinnar í fjöleignarhúsi til C vanrækt upplýsingaskyldu sína um samskiptavanda íbúa í húsinu þannig að galli teldist á fasteign í skilningi laga nr. 40/2002 um fasteignakaup. Einnig var ágreiningur um hvort C hefði sinnt aðgæsluskyldu í tilefni þeirra upplýsinga um samskiptavandann sem veittar hefðu verið við söluna. Þá deildu aðilar um hvort söluverð fasteignarinnar hefði tekið mið af þeim samskiptavanda sem um ræddi. Í dómi Hæstaréttar var fallist á með A og B að upplýsingar í kauptilboði um að kaupanda hefði verið kunnugt um samskiptavanda þeirra og eigenda íbúðar á miðhæð hefði gefið C tilefni til að afla sér frekari upplýsingar um þann vanda. Var talið fullnægjandi að inna A og B eða þann fasteignasala sem annaðist söluna frekar um samskiptavandann en fram hefði komið að C hefði gert það. Var talið að A og B hefðu leynt upplýsingum sem þær vissu um og máttu vita að C hefði haft réttmæta ástæðu til að ætla að hún fengi enda hefðu þær verið til þess fallnar að hafa áhrif á efni kaupsamnings. Með hliðsjón af matsgerð dómkvadds manns var því slegið föstu að umfang gallans hefði ekki numið lægri fjárhæð en eftirstöðvum kaupsverðs. Var C því sýknuð af kröfum A og B.
+
+Heimild: https://island.is/domar/s-51F464FF-4074-4F41-B0D5-8DD212403AC6
