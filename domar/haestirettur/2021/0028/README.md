@@ -1,0 +1,7 @@
+Mál nr. 28/2021, Hæstiréttur, dómur 2021-11-25.
+
+Efnisorð: Peningaþvætti, Upptaka, Ákæra, Stjórnarskrá, Sératkvæði
+
+Reifun: H var ákærður fyrir peningaþvætti samkvæmt 1. mgr. 264. gr. almennra hegningarlaga nr. 19/1940 með því að hafa um nokkurt skeið fram til 15. maí 2017 aflað sér ávinnings að tilgreindri fjárhæð með refsiverðum brotum. Í niðurstöðu um formhlið málsins taldi Hæstiréttur að ekki væru efni til að vísa málinu frá héraðsdómi eða ómerkja hinn áfrýjaða dóm vegna ágalla á ákæru eða samningu dómsins. Um efnishlið málsins sagði að sönnunarbyrði hvíldi á ákæruvaldinu um það að ávinningur sem ákæra málsins lyti að stafaði af refsiverðum brotum en í því efni nægði að sanna að útilokað væri að ávinningurinn væri til kominn á lögmætan hátt. Vísað var til niðurstöðu Landsréttar um að skýringar ákærða á tilvist þeirra verðmæta sem fundust við húsleit væru ekki trúverðugar og að það mat yrði ekki endurskoðað fyrir Hæstarétti samkvæmt 2. mgr. 255. gr. laga nr. 88/2008. Ákærði hefði hlotið ellefu dóma á árunum 2003 til janúar 2018, meðal annars fyrir þjófnað, fjársvik og fíkniefnalagabrot fram til ársins 2014 en þau brot væru öll til þess fallin að hafa auðgun í för með sér. Þá taldi rétturinn öll skjalleg sönnunargögn málsins hníga að þeirri niðurstöðu að útilokað væri að ávinningurinn væri af lögmætum toga. Niðurstaða hins áfrýjaða dóms um sakfellingu, upptöku eigna og refsingu H var því staðfest.
+
+Heimild: https://island.is/domar/s-C9F19586-A8C7-484F-BCBA-A0FE35C4EC7C
