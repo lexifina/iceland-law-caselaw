@@ -1,0 +1,7 @@
+Mál nr. 54/2021, Hæstiréttur, dómur 2022-01-11.
+
+Efnisorð: Kærumál, Persónuvernd, Aðild, Stjórnsýsla, Frávísunardómur staðfestur
+
+Reifun: A kvartaði til P vegna vinnslu persónuupplýsinga um hann hjá fyrrverandi vinnuveitanda sínum, B ses., í tengslum við uppsögn hans úr starfi. Með úrskurði P var ekki fallist á að B ses. hefði verið skylt að veita A upplýsingar um uppruna skráðra persónuupplýsinga um hann. Mál þetta höfðaði A gegn P og krafðist þess að fyrrnefndur úrskurður yrði ógiltur. Með dómi héraðsdóms var fallist á kröfur A. Í Landsrétti var málinu vísað frá héraðsdómi án kröfu. Í dómi Hæstaréttar kom fram að kröfu um ógildingu úrskurðarins hefði réttilega verið beint að P. Þá var vísað til þess að upphafleg kvörtun A hefði beinst að B ses. og þess meðal annars krafist að honum yrði veittur aðgangur að upplýsingum sem óumdeilt væri að voru í vörslum þess. B ses. hefði jafnframt átt aðild að málinu við meðferð þess hjá P og byggt á því að þær upplýsingar sem um ræddu væru mjög viðkvæms eðlis og að mikilvægt væri að virtur yrði sá trúnaður sem heitið hefði verið af hálfu þess gagnvart þeim einstaklingum sem veittu þær. Var því talið að B ses. ætti einstaklegra, beinna og lögvarinna hagsmuna að gæta af úrlausn um kröfu A. Þar sem A beindi kröfu sinni ekki að B ses. var fallist á niðurstöðu Landsréttar um að vísa málinu frá héraðsdómi án kröfu.
+
+Heimild: https://island.is/domar/s-6B18EACB-B487-4009-BBB0-9A292F151165
