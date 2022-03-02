@@ -1,0 +1,7 @@
+Mál nr. 46/2021, Hæstiréttur, dómur 2022-03-02.
+
+Efnisorð: Kærumál, Skattalög, Tekjuskattur, Ákæra, Peningaþvætti, Mannréttindasáttmáli Evrópu, Málskostnaður, Kæruheimild
+
+Reifun: Kærður var dómur Landsréttar þar sem máli ákæruvaldsins gegn X var vísað frá héraðsdómi. Í niðurstöðu um 1. ákærulið málsins vísaði Hæstiréttur til þess að málsmeðferð hjá skattyfirvöldum annars vegar og héraðssaksóknara hins vegar hefði ekki verið nægilega samþætt í tíma svo að talið yrði að fullnægt væri þeim skilyrðum sem fram hefðu komið í dómaframkvæmd Mannréttindadómstóls Evrópu um skýringu og beitingu 1. mgr. 4. gr. 7. samningsviðauka við mannréttindasáttmála Evrópu. Þeim sakargiftum á hendur X var því vísað frá héraðsdómi. Varðandi 2. ákærulið málsins fyrir peningaþvætti samkvæmt 264. gr. almennra hegningarlaga kom meðal annars fram að í ákæru væri í engu lýst í hverju þær athafnir X til viðbótar ætluðum brotum samkvæmt 1. ákærulið hefðu falist. Þá væri ætlað brot ekki afmarkað í tíma með neinum hætti og enga sundurliðun að finna um það fé sem X átti að hafa nýtt með þessum hætti annars vegar persónulega en hins vegar á vettvangi félaga í sinni eigu. Komst Hæstiréttur að þeirri niðurstöðu að ágallar á 2. ákærulið væru svo verulegir að óhjákvæmilegt væri að vísa honum frá héraðsdómi, sbr. c–lið 1. mgr. 152. gr. laga nr. 88/2008. Hinn kærði dómur um frávísun málsins frá héraðsdómi var því staðfestur.
+
+Heimild: https://island.is/domar/s-96ADF4D5-8267-4BE0-8A92-5A180067C8F3
