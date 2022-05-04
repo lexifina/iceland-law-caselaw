@@ -1,0 +1,7 @@
+Mál nr. 55/2021, Hæstiréttur, dómur 2022-05-04.
+
+Efnisorð: Málskostnaður, Samning dóms, Frávísun gagnsakar, Ómerking dóms Landsréttar, Heimvísun
+
+Reifun: Í málinu deildu aðilar um skylduaðild E ehf. og G að Á samkvæmt 17. gr. laga nr. 75/2008 og jafnframt skyldu þeirra til að greiða árgjald til þess fyrir árin 2016 til 2018. Í dómi Hæstaréttar var rakið að áfrýjun Á beindist að E ehf. sem neytti heimildar 3. mgr. 177. gr. laga nr. 91/1991 til að gagnáfrýja dóminum. Málskot félagsins til Hæstaréttar varðaði á hinn bóginn ekki G og veitti honum því ekki sjálfstæðan rétt til gagnáfrýjunar á grundvelli fyrrgreinds ákvæðis laga nr. 91/1991. Var málinu því vísað sjálfkrafa frá Hæstarétti að því er G varðaði. Þá var rakið í dómi Hæstaréttar að niðurstöðu héraðsdóms hefði verið breytt með hinum áfrýjaða dómi að því leyti að E ehf. var aðeins gert að greiða Á árgjald vegna ársins 2016 svo og 800.000 krónur í málskostnað fyrir Landsrétti. Í dóminum hefði hins vegar engin afstaða tekin til þess hvernig fara skyldi með málskostnað milli þessara aðila í héraði. Það færi í bága við fyrirmæli h-liðar 1. mgr. 114. gr. laga nr. 91/1991 um atriði sem tilgreina bæri í dómi. Komst Hæstiréttur að þeirri niðurstöðu að þetta væri slíkur annmarki á hinum áfrýjaða dómi að óhjákvæmilegt væri að ómerkja hann og vísa málinu til Landsréttar til munnlegs málflutnings og dómsálagningar að nýju.
+
+Heimild: https://island.is/domar/s-DBC31916-EB83-452D-847A-E1F9CA8A616A
