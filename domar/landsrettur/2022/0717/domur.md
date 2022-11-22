@@ -1,0 +1,144 @@
+# Lögreglustjórinn á höfuðborgarsvæðinu (Kristmundur Stefán Einarsson aðstoðarsaksóknari) gegn X (Ómar Örn Bjarnþórsson lögmaður)
+
+Mál nr. 717/2022, Landsréttur, 2022-11-22.
+
+Efnisorð: A-liður 1. mgr. 95. gr. laga nr. 88/2008, Einangrun, Gæsluvarðhald, Kærumál
+
+Reifun: Staðfestur var úrskurður héraðsdóms um að X skyldi sæta gæsluvarðhaldi og einangrun á meðan á því stendur.
+
+Heimild: https://island.is/domar/g-8fb782c7-b3b0-4a23-85b6-a0ce90d50a39
+
+---
+
+LANDSRÉTTUR
+Úrskurður þriðjudaginn 22. nóvember 2022.
+Mál nr. 717/2022:
+Lögreglustjórinn á höfuðborgarsvæðinu
+(Kristmundur Stefán Einarsson aðstoðarsaksóknari)
+gegn
+X
+(Ómar Örn Bjarnþórsson lögmaður)
+Lykilorð
+Kærumál. Gæsluvarðhald. A-liður 1. mgr. 95. gr. laga nr. 88/2008. Einangrun.
+Útdráttur
+Staðfestur var úrskurður héraðsdóms um að X skyldi sæta gæsluvarðhaldi og
+einangrun á meðan á því stendur.
+Úrskurður Landsréttar
+Landsréttardómararnir Eiríkur Jónsson , Hervör Þorvaldsdóttir  og Þorgeir Ingi
+Njálsson kveða upp úrskurð í máli þessu.
+Málsmeðferð og dómkröfur aðila
+1 Varnaraðili skaut málinu til Landsréttar með kæru 19. nóvember 2022 , sem barst
+réttinum ásamt kærumálsgögnum 21. sama mánaðar . Kærður er úrskurður
+Héraðsdóms Reykjavíkur 19. nóvember 2022 í málinu nr. R -[…]/2022 þar sem
+varnaraðila var gert að sæta gæsluvarðhaldi allt til föstudagsins 2. desember 2022
+klukkan 16 og einangrun meðan á því stendur. Kæruheimild er í l-lið 1. mgr. 192. gr.
+laga nr. 88/2008 um meðferð sakamála.
+2 Sóknaraðili krefst staðfestingar hins kærða úrskurðar.
+3 Varnaraðili krefst þess aðallega að hinn kærði úrskurður verði felldur úr gildi en til
+vara að gæsluvarðhaldi verði markaður skemmri tími og einangrun aflétt.
+Niðurstaða
+4 Í málinu er til rannsóknar  alvarleg árás hóps manna á þrjá menn á veitingastað í
+miðborg Reykjavíkur að kvöldi fimmtudagsins 17. nóvember síðastliðinn. Í árásinni
+var hnífum beitt. Af gögnum málsins verður ekki annað ráðið en að þeir tæplega 30
+menn sem tilheyrðu hópnum hafi sammæl st um að fara inn á veitingastaðinn í því
+skyni að ráðast að þremenningunum. Allir huldu þeir andlit sín. Rannsókn málsins er
+á byrjunarstigi en ljóst má vera að hún er umfangsmikil, einkum þegar horft er til þess
+fjölda einstaklinga sem grunur beinist að og hvernig þeir leituðust við að koma í veg
+fyrir að kennsl yrðu borin á þá. Þá liggur fyrir að lögregla hefur ekki enn náð til allra
+
+2
+
+þeirra sem grunaðir eru um þátttöku í árásinni. Við þessar aðstæður verður að játa
+lögreglu visst svigrúm til að rannsaka nánar atriði sem lúta að aðkomu hvers og eins
+í hópnum að árásinni og undirbúningi hennar en fyrir liggur að varnaraðili var hluti af
+honum. Að þessu gættu en að öðru leyti með vísan til forsendna hins kærða úrskurðar
+verður hann staðfestur, en þó þykir  rétt að marka gæsluvarðhaldi og einangrun
+varnaraðila þann tíma sem greinir í úrskurðarorði.
+Úrskurðarorð:
+Varnaraðili, X, sæti gæsluvarðhaldi til mánudagsins 28. nóvember 2022 klukkan 16
+og einangrun meðan á því stendur.
+
+Úrskurður Héraðsdóms Reykjavíkur 19. nóvember 2022
+Mál þetta var þingfest og tekið til úrskurðar 19. nóvember 2022.
+
+Sóknaraðili er Lögreglustjórinn á höfuðborgarsvæðinu.
+Varnaraðili er X, kt. […].
+
+Dómkröfur
+Þess er krafist að X, kt. […], sæti gæsluvarðhaldi með úrskurði Héraðsdóms Reykjavíkur, til föstudagsins
+2. desember 2022, kl. 16:00, og verði gert að sæta einangrun á meðan á gæsluvarðhaldi stendur.
+
+Málsatvik
+Embætti lögreglustjórans á höfuðborgarsvæðinu rannsakar nú tilraun til manndráps eða eftir atvikum
+stórfellda líkamsárás gegn A, kt. […], B, kt. […] og C kt. […], á […] að
+[…] í Reykjavík, aðfaranótt föstudagsins 18. nóvember 2022.
+Lögreglu barst tilkynning kl. 23:33 um hnífsstungu að […] og að þrír hafi verið stungnir. Af gögnum
+lögreglu verður ráðið að 27 manna hópur hafi farið inn á skemmtistaðinn umrætt sinn, allir klæddir
+grímum, og ráðist þar á brotaþolana þrjá. Fjöldi manna úr hópnum tók með beinum hætti þátt í árásinni,
+þ.e. með fjölda högga, spörkum og stungum gagnvart brotaþolum. Ljóst er af málsgögnum að árásin var
+fyrirfram skipulögð og allir í fyrrgreindum 27 manna grímuklædda hóp tóku þátt í árásinni með einum eða
+öðrum hætti.
+Árásin er mjög alvarleg og hlutu brotaþolar lífshótandi áverka, s.s. fjöldamörg stungusár. Með hliðsjón af
+gögnum lögreglu er ljóst að kærði er undir rökstuddum grun um að vera einn af gerendum umrætt sinn.
+Lögregla hefur í gær og í dag unnið hörðum höndum að rannsókn málsins, s.s. við handtökur, húsleit ir,
+haldlagningar sönnunargagna, yfirferð á myndefni, skýrslutökur af vitnum og leit að samverkamönnum
+kærða. Rannsókn lögreglu er umfangsmikil og enn á frumstigum og er mikilvægt að koma í veg fyrir að
+kærði geti torveldað rannsókn málsins næstu daga og v ikur, s.s. með því að afmá merki eftir brot, skjóta
+undan munum eða hafa áhrif á samseka og vitni. Mikilvægt er að tryggja að lögregla hafi möguleika á því
+að fá glögga mynd af atvikum og aðstæðum. Að mati lögreglu má ætla að gangi sakborningur laus þá muni
+hann eiga þess kost að torvelda rannsókn málsins sem er á viðkvæmu stigi en í málinu eru fjölmargir
+grunaðir og hefur lögregla ekki náð að hafa uppi á öllum þeim aðilum sem stóðu að árásinni né taka af
+
+3
+
+þeim skýrslur. Þá eru þó nokkuð mörg vitni sem þarf að taka skýrslur af auk þess sem í málinu er umtalsvert
+magn af gögnum á rafrænu formi sem lögregla þarf að komast í gegnum, s.s. fjarskiptasamskipti, símagögn
+og upptökur úr öryggismyndavélum. Þá hafa símar verið haldlagðir og á lögregla eftir að yfirfara  gögn úr
+þeim, m.a. með tilliti til þess hvort til séu frekari upptökur af árásinni og hvort aðilar hafi átt samskipti um
+árásina í aðdraganda hennar eða í kjölfarið. Þá hafa nokkur vopn verið haldlögð og þarf tæknideild lögreglu
+ráðrúm til að rannsaka vop nin m.t.t. fingrafara m.a. Í ljós framangreinds er því afar mikilvægt að krafa
+lögreglu verði tekin til greina. Það er mat lögreglustjóra að uppfyllt séu ákvæði a- liðar 1. mgr. 95. gr. laga
+um meðferð sakamála nr. 88/2008.
+
+Lagarök
+Með vísan til framangr einds og framlagðra gagna krefst lögreglustjóri þess að framangreind krafa verði
+tekin til greina eins og hún er fram sett. Kærði er undir rökstuddum grun um hafa gerst brotlegur við 211.
+gr., sbr. 20. gr. eða eftir atvikum 2. mgr. 218. gr. almennra hegnin garlaga nr. 19/1940. Um heimild til
+gæsluvarðhalds er vísað til a- liðar 1. mgr. 95. gr. og. b. lið 1. mgr. 99. gr. laga um meðferð sakamála nr.
+88/2008.
+
+Niðurstaða
+Lögregla hefur til rannsóknar þau brot sem lýst er í framangreindri greinargerð og fela í sér alvarlega atlögu
+fjölmenns hóps manna að þremur mönnum, en þeir hlutu lífshótandi áverka af hnífstungum við atlöguna.
+Hér telur lögregla vera um að ræða alvarlega líkamsárás og tilraun til manndráps og að brotin varði við 2.
+mgr. 218. gr. og 211. gr., sbr. 20. gr. almennra hegningarlaga nr. 19/1940, en við slíkum brotum liggur allt
+að ævilöng fangelsisrefsing ef sök sannast. Frumrannsókn lögreglu bendir samkvæmt fyrirliggjandi
+gögnum eindregið til þess að varnaraðili hafi verið meðal þeirra sem þar vo ru að verki og hafi tekið þátt í
+árásinni. Hann hefur viðurkennt að hafa þá sparkað í einn brotaþolanna.
+Það er mat lögreglu að gæsluvarðhald varnaraðila sé nauðsynlegt með tilliti til rannsóknarhagsmuna þar
+sem rannsókn málsins er enn á frumstigi. Ætla m egi að gangi sakborningur laus þá muni hann eiga þess
+kost að torvelda rannsókn málsins sem sé á viðkvæmu stigi. Margir séu grunaðir í málinu og lögregla hafi
+ekki náð að hafa uppi á þeim öllum og taka af þeim skýrslur eða að taka skýrslur af öllum hugsanl egum
+vitnum og rannsaka haldlagða muni er sönnunargildi hafi við rannsókn málsins. Það er því mat
+lögreglustjóra að uppfyllt séu ákvæði a- liðar 1. mgr. 95. gr. laga um meðferð sakamála nr. 88/2008 til þess
+að varnaraðili sæti gæsluvarðhaldi og að einnig s éu af sömu ástæðum uppfyllt skilyrði b -liðar 1. mgr. 99.
+gr. sömu laga til að kærði sæti einangrun í gæsluvarðhaldinu.
+Samkvæmt framangreindu og fyrirliggjandi gögnum er varnaraðili undir rökstuddum grun um að hafa gerst
+sekur um brot sem varðað geta fangelsisrefsingu og eru almenn skilyrði 1. mgr. 95. gr. laga nr. 88/2008 til
+að úrskurða megi um gæsluvarðhald því fyrir hendi. Þá verður í ljósi stöðu rannsóknarinnar fallist á það
+með lögreglustjóra að ætla megi að varnaraðili muni torvelda rannsókn málsins, svo sem með því að afmá
+merki eftir brot, skjóta undan munum ellegar hafa áhrif á samseka eða vitni, verði hann látinn laus. Því eru
+skilyrði a-liðar 1. mgr. 95. gr. laganna uppfyllt til þess að ákveðið verði að hann sæti gæsluvarðhaldi svo
+sem krafist er . Loks er fallist á það með lögreglu að af sömu ástæðum sé nauðsynlegt að kærði sæti
+einangrun samkvæmt b. lið 1. mgr. 99. gr. laga nr. 88/2008 meðan á gæsluvarðhaldinu stendur, enda eru
+uppfyllt skilyrði 2. mgr. 98. gr. sömu laga um grundvöll gæsluvarðhaldsins og um tímalengd þess. Verður
+því fallist á kröfu lögreglustjórans og varnaraðila gert að sæta gæsluvarðhaldi og einangrun svo sem krafist
+er.
+Kristrún Kristinsdóttir héraðsdómari kveður upp úrskurð þennan.
+
+Úrskurðarorð
+
+4
+
+Varnaraðili, X, kt. […], skal sæta gæsluvarðhaldi, þó ekki lengur en til föstudagsins 2. desember 2022, kl.
+16:00. Varnaraðili skal sæta einangrun á meðan á gæsluvarðhaldinu stendur.
