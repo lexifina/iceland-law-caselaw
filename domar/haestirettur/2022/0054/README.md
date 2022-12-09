@@ -1,0 +1,7 @@
+Mál nr. 54/2022, Hæstiréttur, dómur 2022-12-09.
+
+Efnisorð: Kærumál, Áfrýjunarstefna, Aðild, Ómerking
+
+Reifun: Kærður var úrskurður Landsréttar þar sem máli A á hendur B hf. var vísað frá Landsrétti. Undir rekstri málsins í héraði höfðu orðið þau mistök að ranglega var skipt um nafn stefnda. Hæstiréttur vísaði til þess að ekki væri við neinar skráðar lagareglur eða fordæmi að styðjast við úrlausn þess hvaða réttarfarslegar afleiðingar þessi augljósu mistök við rekstur málsins í héraði ættu að hafa. Við þessar aðstæður væri rétt að velja þá leið við úrlausn um þennan réttarfarsannmarka sem líklegust væri til að stuðla að því að efnislega rétt niðurstaða fengist. Í dómi Hæstaréttar kom fram að enda þótt útilokað hefði verið að leggja efnisdóm á málið í Landsrétti eftir að framangreind mistök við meðferð málsins voru komin í ljós yrði að líta svo á að þar sem A hefði augljóslega verið réttur aðili málsins fyrir Landsrétti og ekki getað áfrýjað málinu gegn öðru félagi en því sem sýknað var í héraði hefði Landsrétti borið að ómerkja dóm héraðsdóms og málsmeðferðina í héraði frá og með að nafni stefnda var ranglega breytt í B hf. Samkvæmt því voru hinn kærði úrskurður Landsréttar og dómur héraðsdóms ómerktir og málinu vísað heim í hérað til löglegrar meðferðar frá og með þinghaldi 17. desember 2020 og dómsálagningar að nýju.
+
+Heimild: https://island.is/domar/s-AA70AF6B-7406-4803-BB36-D534B11A9899
