@@ -1,0 +1,7 @@
+Mál nr. 37/2022, Hæstiréttur, dómur 2023-02-15.
+
+Efnisorð: Skuldamál, Neytendalán, Samningur, Skuldabréf, Ógilding samnings, EES-samningurinn, Málsástæða
+
+Reifun: Í málinu var deilt um heimild Í til að krefja Ó og M um þóknun við uppgreiðslu á húsnæðisláni sem þau höfðu tekið í júlí 2008 hjá Í. Ágreiningurinn laut einkum að afleiðingum þess að í skilmálum lánssamnings aðila skorti ákvæði um útreikning þóknunarinnar þrátt fyrir lagaskyldu þar um og hvort Ó og M ættu af þeirri ástæðu rétt á endurgreiðslu hennar. Í dómi Hæstaréttar kom fram að uppgreiðslugjaldinu yrði ekki jafnað til vaxta eða annars lántökukostnaðar sem lánveitanda var skylt að veita neytanda upplýsingar um þegar lán var veitt í skilningi 1. mgr. 14. gr. laga nr. 121/1994. Fengi krafa Ó og M  um endurgreiðslu þóknunar vegna uppgreiðslu því ekki stoð í ákvæðinu eða meginreglu þess. Þá kom fram í dóminum að við heildarmat á efni veðbréfsins, stöðu aðila, atvika við samningsgerðina og atvika sem síðar komu til yrði ekki fallist á með Ó og M að það teldist ósanngjarnt eða andstætt góðri viðskiptavenju að Í bæri fyrir sig skilmála veðbréfsins um uppgreiðsluþóknun. Því væru ekki efni til að víkja 5. tölulið skilmála veðbréfsins og samkomulagi aðila um greiðslu uppgreiðsluþóknunar til hliðar á grundvelli 36. gr. laga nr. 7/1936. Var staðfest niðurstaða hins áfrýjaða dóms um sýknu Í af kröfu Ó og M um endurgreiðslu uppgreiðsluþóknunar að öllu leyti eða að hluta og um málskostnað.
+
+Heimild: https://island.is/domar/s-6FC3158E-AA3F-445F-B545-781CFC886053
