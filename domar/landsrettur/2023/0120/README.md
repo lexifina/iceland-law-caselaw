@@ -1,0 +1,7 @@
+Mál nr. 120/2023, Landsréttur, dómur 2023-03-01.
+
+Efnisorð: Ákæra, Endurupptaka, Frávísunarúrskurður staðfestur, Kærumál, Sératkvæði
+
+Reifun: Ákæruvaldið kærði  úrskurð héraðsdóms þar sem vísað var frá dómi ákæru héraðssaksóknara 6. janúar  2023 á hendur X. Héraðssaksóknari ákvað 7. október 2021 að fella niður þann  hluta málsins gegn X er laut að ætluðu broti gegn 2. mgr. 194. gr. almennra  hegningarlaga. Þann 7. september 2022 tilkynnti sækjandi héraðsdómi að  héraðssaksóknari hefði ákveðið að endurupptaka þann hluta málsins með heimild í  145. gr., sbr. 3. mgr. 57. gr., laga um meðferð sakamála. Fram  hefði komið skriflegt samkomulag brotaþola og  ákærða sem teldist nýtt sakargagn eða eftir atvikum leiddi að því líkum að  frekari sakargögn kæmu fram. Í úrskurði Landsréttar var rakið að við beitingu  endurupptökuheimildarinnar yrði sérstaklega að gæta að ákvæði 2. mgr. 4. gr. 7.  viðauka mannréttindasáttmála Evrópu, sbr. 5. tölulið 1. gr. laga nr. 62/1994,  sbr. einnig 1. mgr. 6. gr. mannréttindasáttmálans, en í ákvæðinu væri  sérstaklega vísað til nýrra eða nýupplýstra staðreynda. Þar sem fyrir lá  samkvæmt gögnum málsins að 15. september 2021 hefði lögregla haft vitneskju um  tilvist og efni skjalsins var ekki talið að með framlagningu þess í sakamálinu  hefðu komið fram nýjar eða nýupplýstar staðreyndir. Var hinn kærði úrskurður  því staðfestur.
+
+Heimild: https://island.is/domar/g-bea08b00-0519-449b-8da8-c17b4b2dd1e6
