@@ -1,0 +1,8 @@
+Mál nr. 112/2022, Landsréttur, dómur 2023-03-24.
+
+Efnisorð: Lögbann, Vörumerki
+
+Reifun: NLÍ ehf. og K höfðuðu mál gegn N ehf.  og J og kröfðust þess að staðfest yrði með dómi lögbann sem sýslumaður lagði  við því að N ehf. noti vörumerkið „Northern Light“ í tengslum við  gistiþjónustu. Árið 2006 fékk K vörumerkjaskráningu fyrir orðmerkið „Northern  Light“ meðal annars í flokki 43 fyrir veitinga-og gistiþjónustu. Auk þess fékk  K önnur sambærileg orðmerki skráð í sama flokk. N ehf. hóf árið 2017 að reka  gistiþjónustu undir heitinu „Grótta Northern Lights“. Í dómi Landsréttar vísaði  rétturinn til þess að niðurstaða málsins réðist ekki af 13. gr. laga nr.  45/1997, eins og hinn áfrýjaði dómur byggði á, heldur af 4. gr. sömu laga og  15. gr. a laga nr. 57/2005. Var talið að hið skráða vörumerki hefði takmörkuð  sérkenni fyrir gisti-og veitingaþjónustu í flokki 43 og að gögn málsins bentu  ekki til sérstakrar hættu á ruglingi milli þeirra tveggja auðkenna sem um væri deilt.  Þegar litið var heildstætt til þess munar sem var á auðkennunum og takmarkaðs  sérkennis hins skráða vörumerkis og þýðingar þess við mat á ruglingshættu var  ekki talið að NLÍ ehf. og K hefðu sýnt fram á að hætta á ruglingi væri fyrir  hendi í skilningi 2. töluliðar 4. gr. laga nr. 45/1997. Þá var ekki talið að  notkun N ehf. sem um var deilt gæti leitt til þess að villst yrði á auðkenni hans  og fyrrnefndum skráðum vörumerkjum þannig að brotið væri gegn 5. gr. og 2.  málslið 15. gr. a laga nr. 57/2020. Var hinn áfrýjaði dómur staðfestur um sýknu  N ehf. og Z.
+
+
+Heimild: https://island.is/domar/g-18c1481b-2f84-4ef2-a043-36fe231588c5
