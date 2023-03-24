@@ -1,0 +1,7 @@
+Mál nr. 97/2022, Landsréttur, dómur 2023-03-24.
+
+Efnisorð: Eignarnámsbætur, Friðun, Matsnefnd eignarnámsbóta, Ómerkingarkröfu hafnað, Stjórnsýsla
+
+Reifun: G o.fl., eigendur 76,5625% hluta af jörðinni Reykjahlíð,  kröfðu Í um bætur á grundvelli 3. mgr. 42. gr. laga nr. 60/2013 um náttúruvernd  vegna friðlýsingar umhverfis- og auðlindaráðherra 10. ágúst 2019 á vatnasviði  Jökulsár á Fjöllum. Matsnefnd eignarnámsbóta komst að þeirri niðurstöðu að ekki  væri hægt að ákvarða G o.fl. bætur vegna óvissu um fjárhagsleg áhrif  friðlýsingarinnar á ætlaða framtíðarnýtingu G o.fl. á landsréttindum þeirra og  hafnaði því bótakröfu þeirra. Höfðuðu G o.fl. þá mál gegn Í til ógildingar á  úrskurði matsnefndarinnar. Í dómi Landsréttar var fallist á þá niðurstöðu  matsnefndarinnar að þegar til friðlýsingarinnar kom hefðu verið til staðar  takmarkanir á landsréttindum G o.fl. sem hefðu gert það að verkum að  framtíðarnýting til orkuöflunar hefði hvorki verið raunhæf né líkleg. Því væri  ekki uppfyllt ákvæði 1. mgr. 42. gr. laga nr. 60/2013 um að skerðingin sem  fólst í friðlýsingunni hefði falið í sér skerðingu landsréttinda umfram það sem  teljast mætti til almennra takmarkana eignarréttar. Var fallist á þá niðurstöðu  matsnefndarinnar að ekki væru skilyrði til að ákvarða G o.fl. bætur. Var hinn  áfrýjaði dómur staðfestur um sýknu Í af kröfum G o.fl.
+
+Heimild: https://island.is/domar/g-f693bd64-9aea-402a-8cef-7388499cfb6f
