@@ -1,0 +1,8 @@
+Mál nr. 74/2022, Landsréttur, dómur 2023-05-12.
+
+Efnisorð: Lagaheimild, Reglugerðarheimild, Skaðabótamál, Sóttvarnalög, Stjórnarskrá, Viðurkenningarkrafa
+
+Reifun: A höfðaði mál til viðurkenningar á bótaskyldu Í vegna  fjártjóns sem A taldi sig hafa orðið fyrir er A var gert að loka skemmtistað  sínum vegna sóttvarnaraðgerða stjórnvalda. Byggði krafa A meðal annars á því að  Í hafi skort lagaheimild til þess gera A skylt með stjórnvaldsfyrirmælum að  loka skemmtistað sínum, auk þess sem A taldi að meðalhófs og jafnræðis hefði  ekki verið gætt. Með vísan til forsendna hins áfrýjaða dóms var staðfest sú  niðurstaða að umdeildar sóttvarnaraðgerðir Í ættu sér næga lagastoð í 2. mgr.  12. gr. sóttvarnarlaga nr. 19/1997 sem hefði ekki að geyma tæmandi talningu sóttvarnaraðgerða  sem heimilt væri að grípa til. Þá taldi dómurinn að ráðherra hefði ekki verið  framselt vald umfram heimildir 75. gr. stjórnarskrárinnar nr. 33/1944. Jafnframt  var talið að aðgerðir Í hefðu hvorki gengið lengra en nauðsynlegt var né brotið  gegn jafnræðisreglu. Meðal annars var horft til þess að Í hefði borið  stjórnskipuleg skylda til þess að gera ráðstafnir til að vernda líf og heilsu  almennings með vísan til þess hversu útbreidd smit voru í samfélaginu á því  tímabili sem A var gert að loka skemmtistað sínum. Þá var litið til þess að A  hefði þegið lokunar- og tekjufallsstyrki, auk þess að hafa nýtt sér svokallaða  hlutabótaleið vegna umræddra sóttvarnaraðgerða. Yrði A að bera hallann af  sönnunarskorti um áhrif þessara úrræða á rekstur hans, sbr. 1. mgr. 68. gr.  laga nr. 91/1991 um meðferð einkamála. Var Í því sýknað af kröfum A.
+
+
+Heimild: https://island.is/domar/g-bc8e9472-65e9-4394-a983-654b69c50328
