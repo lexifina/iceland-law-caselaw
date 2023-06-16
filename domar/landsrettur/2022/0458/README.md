@@ -1,0 +1,7 @@
+Mál nr. 458/2022, Landsréttur, dómur 2023-06-16.
+
+Efnisorð: Áfengislagabrot, Ávana- og fíkniefni, Frelsissvipting, Hlutdeild, Hótanir, Líkamsárás, Miskabætur, Ólögmæt nauðung, Rán, Sönnun, Vopnalagabrot
+
+Reifun: Staðfestur var  dómur héraðsdóms þar sem Þ var sakfelldur fyrir frelsissviptingu, líkamsárás og  hótanir samkvæmt 1., sbr. 2. mgr. 226. gr., 2. mgr. 218. gr. og 233. gr.  almennra hegningarlaga nr. 19/1940, með því að hafa í félagi við aðra svipt A  frelsi sínu í um fjórar klukkustundir við ógnvekjandi aðstæður, hótað honum og  beitt hann alvarlegu ofbeldi. M var sakfelld fyrir hlutdeild í frelsissviptingu  A, sbr. 1. mgr. 22. gr. almennra hegningarlaga. Jafnframt var Þ sakfelldur  fyrir nánar tilgreind brot gegn lögum nr. 65/1974 um ávana- og fíkniefni, áfengislagabrot  og vopnalagabrot. Þá var Þ sakfelldur fyrir  ólögmæta nauðung, frelsissviptingu, tilraun til fjárkúgunar og rán gagnvart B,  sbr. 1. mgr. 255. gr., 1. sbr. 2. mgr. 226. gr., 251. gr. sbr. 20. gr. og 252.  gr. almennra hegningarlaga, með því að hafa í félagi við annan mann svipt B  frelsi sínu í um tvær klukkustundir, hótað honum og beitt hann ofbeldi. Var Þ  gert að sæta fangelsi í fjögur ár og greiða A 3.500.000 krónur í miskabætur  óskipt með M ásamt nánar tilgreindum vöxtum og B 1.500.000 krónur í miskabætur  ásamt nánar tilgreindum vöxtum. Var M gert að sæta fangelsi í 12 mánuði en  fullnustu refsingarinnar frestað skilorðsbundið í tvö ár.
+
+Heimild: https://island.is/domar/g-f3dcbf8d-aceb-4e82-a7e1-6f35cd16909d
