@@ -1,0 +1,7 @@
+Mál nr. 71/2023, Landsréttur, dómur 2023-06-23.
+
+Efnisorð: Fíkniefnalagabrot, Upptaka
+
+Reifun: A var sakfelld fyrir stórfellt fíkniefnalagabrot, sbr.  173. gr. a almennra hegningarlaga nr. 19/1940, með því að hafa staðið að  innflutningi á samtals 3800 ml af amfetamínbasa, sem var að styrkleika á bilinu  40-43%, ætluðum til söludreifingar hér á landi í ágóðaskyni, en fíkniefnin  flutti A í fjórum vínflöskum með flugi til landsins. Í dómi Landsréttar var til  þess vísað að frásögn A um það hvernig það hefði komið til að hún tók að sér að  flytja umræddar flöskur til landsins væri um margt óskýr og á honum talsverður  ólíkindablær. Þá samræmdist hann ekki öllu leyti framburði vitnisins B, sem ferðaðist  með A til landsins,  og fékk heldur ekki stoð í rannsóknargögnum. Þótti framburður A í heild sinni  ótrúverðugur. Fyrir lægi að A hefði tekið við flöskunum án þess að ganga úr  skugga um innihald þeirra og því látið sér í léttu rúmi liggja um hvaða efni  væri að ræða. Þótti ljóst að ásetningur hennar stóð til þess að flytja  fíkniefnin til landsins. Með hliðsjón af magni og styrkleika efnanna þótti  jafnframt ljóst að þau hefðu verið ætluð til sölu og dreifingar hér á landi í  ágóðaskyni. Ekki var fallist á með A að meðferð málsins fyrir héraðsdómi hefði  dregist. Með hliðsjón af dómaframkvæmd og magni og styrkleika efnanna var refsing  A ákveðin fangelsi í fjögur ár.
+
+Heimild: https://island.is/domar/g-0cdeae66-49fe-4934-8c0b-c3552eef3e0c
