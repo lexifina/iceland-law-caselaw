@@ -1,0 +1,7 @@
+Mál nr. 418/2023, Landsréttur, dómur 2023-06-23.
+
+Efnisorð: Kærumál, Kjarasamningur, Kröfugerð, Lögvarðir hagsmunir, Uppsögn, Úrskurður héraðsdóms felldur úr gildi
+
+Reifun: H kærði úrskurð héraðsdóms þar sem máli  H gegn A var vísað frá dómi án kröfu, á þeim grundvelli að kröfugerð H eins og  hún væri sett fram, væri í andstöðu við 1. og 2. mgr. 25. gr. laga nr. 91/1991  um meðferð einkamála. Í málinu krafðist H viðurkenningar á því að I hefði verið  óheimilt að binda enda á störf H hjá I á grundvelli tilgreindar greinar í  kjarasamningi Félags íslenskra flugumferðarstjóra og Isavia ohf. þar sem fram  kemur að réttindi flugumferðarstjóra til starfa sinna falli niður í síðasta  lagi við 63 ára aldur. Í úrskurði Landsréttar kom fram að H hefði lögvarða  hagsmuni af úrlausn dómstóla um það hvort starfslok hans hefðu farið í bága við  lög, sem aðila greindi á um, og að úrlausn um það gæti varðað miklu um  réttarsamband þeirra. Var talið eins og þarna stóð á að krafa sóknaraðila um  viðurkenningu á því hvort að I hafi verið óheimilt að binda enda á störf hans  hjá I endurspeglaði nægilega þann ágreining sem væri á milli aðila. Var  viðurkenningakrafan talin uppfylla lágmarksskilyrði 1. og 2. mgr. 25. gr. laga  nr. 91/1991. Hinn kærði úrskurður var því felldur úr gildi og lagt fyrir  héraðsdóm að taka málið til efnismeðferðar.
+
+Heimild: https://island.is/domar/g-4175eb75-b573-4cfd-96aa-eb7f5c997a21
