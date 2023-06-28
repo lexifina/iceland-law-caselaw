@@ -1,0 +1,7 @@
+Mál nr. 5/2023, Hæstiréttur, dómur 2023-06-28.
+
+Efnisorð: Ráðningarsamningur, Uppsögn, Kjarasamningur, Túlkun samnings, Veikindaforföll, Veikindalaun, Stjórnarskrá
+
+Reifun: A krafðist greiðslu launa úr hendi B ehf. í veikindaforföllum. Deila aðila sneri helst að því hvort aðgerð sem A gekkst undir og tilefni hennar félli undir sjúkdómshugtak vinnuréttar og kjarasamnings sem var í gildi þegar hún fór fram eða hvort setning laga nr. 80/2019 um kynrænt sjálfræði hefði leitt til réttindamissis áfrýjanda í þessu tilliti. Dómurinn vísaði til þess að markmið laga nr. 80/2019 hefði verið að mæla fyrir um rétt einstaklinga til að skilgreina kyn sitt sjálfir og þannig tryggja einkalífsréttindi þeirra sem njóta stjórnarskrárverndar. Þannig hefði með lögunum engin afstaða verið tekin til þess hvort kynmisræmi gæti talist veikindi og ekkert í lögunum eða greinargerð með þeim sem benti til að ætlunin hafi verið að skerða réttindi þeirra sem lögin taka til. Í málinu hafði A aflað tveggja læknisvottorða um óvinnufærni sína og í vætti annars læknisins fyrir dómi kom fram að aðgerðin hefði verið aðkallandi til að koma í veg fyrir óvinnufærni A. Þegar B ehf. bárust þessi vottorð kallaði hann hvorki eftir frekari skýringum né freistaði þess að fá þeim hnekkt. Að þessu gættu var talið að A hefði sannað að hann ætti á grundvelli kjarasamnings rétt til launa í veikindaforföllum. Krafa A var því tekin til greina.
+
+Heimild: https://island.is/domar/s-285E4DDA-3554-486C-8249-456DC5C0ADEB
