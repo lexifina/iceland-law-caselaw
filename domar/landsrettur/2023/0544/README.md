@@ -1,0 +1,7 @@
+Mál nr. 544/2023, Landsréttur, dómur 2023-09-12.
+
+Efnisorð: Aðild, Frávísun frá Landsrétti að hluta, Frávísunarúrskurður staðfestur, Kæra, Kærumál, Vanreifun
+
+Reifun: Kærður var úrskurður héraðsdóms þar sem máli A gegn C ehf. o.fl.  var vísað frá dómi. A hafði stefnt C ehf. o.fl. og krafið þá um skaðabætur  vegna tilgreindra fasteignaviðskipta. Í úrskurði Landsréttar kom fram að í kæru  A væri tilgreint að varnaraðilar væru C ehf., D og E. Þar sem kæru málsins var  ekki beint að varnaraðilunum F, G, V hf. og H ehf. var málinu vísað frá  Landsrétti hvað þessa varnaraðila varðaði. Þegar málatilbúnaður A á hendur C  ehf., D og E var metinn heildstætt var talið ljóst að ætluðum bótaskyldum  athöfnum eða athafnaleysi þeirra væri ekki lýst þannig í stefnu að þeir gætu  ráðið af henni hvaða athafnir eða athafnaleysi A teldi að þeir hefðu sýnt af  sér og hvernig þær hefðu valdið henni því tjóni sem hún krafði þá um skaðabætur  fyrir. Þá væri rakið í stefnu að lögmaður A hefði selt tilgreinda íbúð í mars  2020 en ekki væri gerð grein fyrir söluverði íbúðarinnar, ráðstöfun þess eða  útskýrt á hvaða grundvelli lögmaður hennar hygðist greiða varnaraðilum andvirði  íbúðarinnar. Var málatilbúnaður A talinn verulega vanreifaður, sbr. d- og  e-liði 1. mgr. 80. gr. laga nr. 91/1991 um meðferð einkamála. Var hinn kærði  úrskurður því staðfestur.
+
+Heimild: https://island.is/domar/g-d40cf2ba-c465-4077-98f5-4ba455164aec
