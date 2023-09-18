@@ -1,0 +1,7 @@
+Mál nr. 524/2023, Landsréttur, dómur 2023-09-18.
+
+Efnisorð: Ákæra, Frávísunarúrskurður staðfestur, Kærumál, Peningaþvætti, Sératkvæði
+
+Reifun: Ákæruvaldið kærði úrskurð héraðsdóms þar sem ákærukafla  II í ákæru lögreglustjórans á höfuðborgarsvæðinu 21. febrúar 2023 var vísað frá  dómi. Í ákærukaflanum var X gefið að sök peningaþvætti með því að hafa á  tilteknu tímabili tekið við, nýtt, umbreytt og/eða aflað sér ávinnings af sölu  og dreifingu á óþekktu magni ávana- og fíkniefna, og eftir atvikum ávinnings  sem aflað var með öðrum ólögmætum og refsiverðum hætti, samtals 29.225.679  krónur. Í úrskurði Landsréttar kom fram að lýsing á þeirri refsiverðu háttsemi  sem X væri gefin að sök í ákærukaflanum væri afar víðtæk, almenn og valkvæð. Lýsingin  fæli að verulegu leyti í sér upptalningu á verknaðaraðferðum sem nefndar væru í  1. mgr. 264. gr. almennra hegningarlaga, án þess að leitast væri við að afmarka  hana frekar á grundvelli þeirrar rannsóknar sem fram fór. Þá tilgreindi  Landsréttur fleiri atriði sem ykju á óskýrleika. Taldi rétturinn slík tvímæli uppi  um hverjar sakargiftir væru samkvæmt ákærukafla II að ákærða yrði með réttu  talið torvelt að gera sér grein fyrir hvað hann væri sakaður um. Annmarkarnir  væru það verulegir að ekki væri annað fært en að vísa ákærukaflanum frá  héraðsdómi. Var hinn kærði úrskurður því staðfestur.
+
+Heimild: https://island.is/domar/g-63fca44c-5ad4-44e7-a678-6d47f819e06d
