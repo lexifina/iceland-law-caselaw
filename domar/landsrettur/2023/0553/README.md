@@ -1,0 +1,7 @@
+Mál nr. 553/2023, Landsréttur, dómur 2023-10-02.
+
+Efnisorð: Fyrning, Gjaldþrotaskipti, Kærumál, Kröfulýsing, Lán, Þrotabú
+
+Reifun: D höfðaði mál gegn  þrotabúi D ehf. og krafðist þess að viðurkennt yrði að hann ætti almenna  fjárkröfu í þrotabúinu samkvæmt 113. gr. laga nr. 21/1991 um gjaldþrotaskipti  o.fl., að fjárhæð 7.000.000 króna. Krafa D byggði á því að hann hefði lagt  þrotabúi D ehf. til verulega fjármuni í formi bátsins Dísanna, greiðslna fyrir  endurnýjun og viðhald á bátnum og beinna peningagreiðslna sem fæli í sér lán af  hálfu D til þrotabúsins. Við framangreindar ráðstafanir hafi stofnast samsvarandi  skuld þrotabúsins við D. Af hálfu D var byggt á því að um peningalán væri að  ræða en slík krafa fyrnist á tíu árum samkvæmt 2. mgr. 5. gr. laga nr. 150/2007  um fyrningu kröfuréttinda. Þannig hefði D rofið fyrningu kröfunnar með  kröfulýsingu í þrotabúið innan fyrningarfrests. Í úrskurði Landsréttar kom fram  að D hefði lagt bátinn inn í hið gjaldþrota félag án þess að peningagreiðsla  kæmi fyrir en með því hefði hann eignast kröfu á hendur félaginu sem líta yrði  á sem lán með greiðslufresti. Samkvæmt skýrum fyrirmælum 2. mgr. 5. gr. laga  nr. 150/2007 fyrnist slíkar kröfur á fjórum árum, sbr. 3. gr. laganna. Þar sem  meira en fjögur ár liðu frá því að til kröfunnar stofnaðist þar til D lýsti  henni í þrotabúið og í ljósi þess að fyrningu var ekki slitið innan þess tíma,  væri krafa D fyrnd.
+
+Heimild: https://island.is/domar/g-23e7f3de-bfea-41ec-96c4-c31a54fcb96d
