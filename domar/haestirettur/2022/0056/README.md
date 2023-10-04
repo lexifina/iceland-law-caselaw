@@ -1,0 +1,7 @@
+Mál nr. 56/2022, Hæstiréttur, dómur 2023-10-04.
+
+Efnisorð: Endurupptaka, Markaðsmisnotkun, Fjármálafyrirtæki
+
+Reifun: Með úrskurði endurupptökudóms í máli nr. 15/2022 var fallist á beiðni ÍG um endurupptöku á máli nr. 842/2014, sem dæmt var í Hæstarétti 4. febrúar 2016 hvað hann varðar. Í málinu var ÍG, sem forstöðumaður eigin fjárfestinga L hf., ákærður fyrir markaðsmisnotkun sem lýst var í 117. gr. laga nr. 108/2007 um verðbréfaviðskipti. Í dómi Hæstaréttar var lagt til grundvallar að starfshættir deildar eigin fjárfestingar L hf. hefðu gefið eða verið líklegir til að gefa eftirspurn og verð hlutabréfa í L hf. ranglega eða misvísandi til kynna, sbr. 3. tölulið 2. mgr. 17. gr. laga nr. 60/2021 um aðgerðir gegn markaðssvikum, sbr. 15. gr. og i-lið a-liðar 1. mgr. 12. gr. reglugerðar Evrópuþingsins og ráðsins nr. 596/2014, sbr. áður a-lið 1. töluliðar 1. mgr. 117. gr. laga nr. 108/2007. Tekið var fram að eins og málið lægi fyrir réttinum kæmi einungis til álita að sakfella ÍG fyrir það tímabil sem hann hafði verið sakfelldur fyrir í hinum áfrýjaða dómi, það er 29. september til 3. október 2008. Var talið sannað að starfsmenn eigin fjárfestinga hefðu ekki framkvæmt hin umfangsmiklu kaup á eigin bréfum á fyrrnefndu tímabili án vitundar og samþykkis ÍG og að viðskiptin sem um ræddi hefðu verið að undirlagi hans. Var því niðurstaða hins áfrýjaða dóms um sakfellingu ÍG staðfest. Tekið var fram að honum var ekki gerð sérstök refsing í málinu.
+
+Heimild: https://island.is/domar/s-6DBD603D-8879-4FA5-81D8-61A07AF4335D
