@@ -1,0 +1,7 @@
+Mál nr. 234/2022, Landsréttur, dómur 2023-10-06.
+
+Efnisorð: Sérfróður meðdómsmaður, Verksamningur
+
+Reifun: G ehf. sem verktaki og A, N hf., M hf. og T hf.  sem verkkaupar gerðu með sér verksamning í janúar 2018 um gatnagerð og lagningu  fráveitu-, neysluvatns-, raf- og samskiptalagna í Naustahverfi VII á Akureyri.  Í tengslum við verkið lokaði G ehf. fyrir umferð um Kjarnagötu í Naustahverfi  VII í byrjun maí 2018. A krafðist þess í framhaldi að gatan yrði áfram opin  fyrir umferð fram til þess tíma er frekari framkvæmdir ættu að hefjast við  götuna, sem samkvæmt verkáætlun var um miðjan ágúst 2018. Var gatan í kjölfarið  opnuð aftur fyrir umferð. G ehf. krafði A í framhaldi um greiðslu sökum þessa,  á þeim grundvelli að framangreind krafa A fæli í sér breytingu á verkinu í  skilningi ÍST 30:2012 sem A bæri að greiða G ehf. fyrir. Í dómi Landsréttar var  áréttað að ekki væri berum orðum kveðið á um lokanir einstakra gatna í  verkáætlun en hins vegar kvæði hún á um að eftir lok tiltekinna verkþátta í  janúar 2018 ætti ekki að hefja vinnu við götuna að nýju fyrr en um miðjan ágúst  2018. Taldi Landsréttur að A hefði því mátt ganga út frá því að gatan yrði opin  fyrir umferð fram til þess tíma. Óskýrleika í verkáætluninni hvað þetta atriði  varðar yrði að skýra G ehf. í óhag, enda hefði G ehf. annast gerð hennar. Að  þessu gættu en öðru leyti með vísan til forsendna héraðsdóms var A sýknaður af  kröfum G ehf.
+
+Heimild: https://island.is/domar/g-0e8719db-58e4-48e7-a12d-8a8100582069
