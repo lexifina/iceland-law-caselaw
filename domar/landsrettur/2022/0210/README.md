@@ -1,0 +1,7 @@
+Mál nr. 210/2022, Landsréttur, dómur 2023-10-12.
+
+Efnisorð: Gjafsókn, Lán, Samningur, Sönnun, Sönnunarbyrði
+
+Reifun: B höfðaði mál á hendur A, systur sinni, og krafði hana um  greiðslu á 5.688.287 krónum sem hún kvað vera eftirstöðvar fjármuna sem hún  hefði lánað A á tímabilinu frá 2. nóvember 2017 til 3. júní 2019 með samtals 17  millfærslum. A hafnaði því að um lán hefði verið að ræða en kvaðst hafa  framfleytt B og séð um hana á meðan hún bjó hjá A. Byggði A á því að samkomulag  hefði verið í gildi um að B tæki þátt í kostnaði A við framfærslu hennar eftir  að B næði 18 ára aldri. Þá hefði B ekki haft fjárhagslega burði til að lána A  þá fjármuni sem hún krefðist endurgreiðslu á. Í dómi Landsréttar kom fram að engin  haldbær sönnunargögn um slíkt samkomulag hefðu verið lögð fram. Það útilokaði  þó ekki að einhverjar færslur sem deilt væri um mætti rekja til þess að A hafi  lagt út fyrir tilteknum útgjöldum B. Ekki lægju fyrir afdráttarlaus  sönnunargögn um tilefni einstakra færslna. Miðað við framlögð gögn var ekki  talið upplýst að fimm millifærslur væru peningalán. Aftur á móti þótti  nægjanlega fram komið að B hefði lánað A samtals 3.251.000 krónur með 12  millifærslum eða eftir atvikum falið A að varðveita féð um tíma. Til frádráttar  komu 19 greiðslur sem A innti af hendi til B, samtals að fjárhæð 567.000  krónur. Var A því gert að greiða B 2.684.000 krónur en að öðru leyti var A  sýknuð af kröfum B.
+
+Heimild: https://island.is/domar/g-793f2c48-60fb-4052-b439-30672eae28a8
