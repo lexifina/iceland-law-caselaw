@@ -1,0 +1,8 @@
+Mál nr. 338/2022, Landsréttur, dómur 2023-10-20.
+
+Efnisorð: Gjafsókn, Líkamstjón, Óhappatilvik, Skaðabótamál, Vátrygging
+
+Reifun: A höfðaði mál á hendur S hf. og krafðist viðurkenningar á  bótaskyldu vegna líkamstjóns sem hún varð fyrir þegar hárgreiðslustóll, sem hún  hafði sest í, gaf sig með þeim afleiðingum að hún féll í gólfið. Deildu aðilar  um hvort líkamstjón A yrði rakið til saknæmrar háttsemi þannig að hún ætti rétt  á bótum úr frjálsri ábyrgðar­tryggingu hárgreiðslustofunnar B sf. hjá S hf. eða  hvort um óhappatilvik hefði verið að ræða. Í dómi Landsréttar var lagt til  grundvallar að málmfesting á armi undir stólnum hefði brotnað. Ekki lægi fyrir  hvers vegna festingin hefði brotnað og byggði A á því að S hf. yrði að bera  hallann af því að rannsókn í því tilliti hefði ekki farið fram. Landsréttur tók  fram að á B sf. hefði hvílt skylda til að hafa eftirlit með hár­greiðslustólum  og gæta að viðhaldi eftir þörfum, sbr. til hliðsjónar 10. gr. reglugerðar nr.  367/2006 um notkun tækja. Ekki var fallist á að B sf. hefði vanrækt eftirlit  eða viðhald hárgreiðslustóla með saknæmum hætti. Miða yrði við að S hf. hefði ekki  kynnt B sf. kröfu A án ástæðulauss dráttar en þegar það var gert hafði viðgerð  þegar farið fram. Hvað sem því liði væri ekki ágreiningur um aðdraganda  slyssins og væru atvik nægilega upplýst til að unnt væri að slá því föstu að  slysið yrði ekki rakið til saknæmrar háttsemi B sf. Það hefði því ekki þýðingu  þótt ekki hefði verið leitast við að rannsaka sérstaklega ástæðu þess að  málmfestingin brotnaði. Taldi Landsréttur að líkamstjón A yrði rakið til  óhappatilviks og var S hf. því sýknað af kröfu A.
+
+
+Heimild: https://island.is/domar/g-3f54abe5-2ee0-4827-8081-d86a70bc4493
