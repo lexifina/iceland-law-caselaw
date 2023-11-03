@@ -1,0 +1,7 @@
+Mál nr. 811/2022, Landsréttur, dómur 2023-11-03.
+
+Efnisorð: Fjársvik, Sönnun, Sýkna
+
+Reifun: X var ákærður fyrir  fjársvik samkvæmt 248. gr. almennra hegningarlaga nr. 19/1940 með því að hafa í  félagi við Y blekkt starfsmenn Á með því að samþykkja kröfu að tilgreindri  fjárhæð á þeim forsendum að um væri að ræða vangoldin laun X og laun hans á  uppsagnarfresti á tilgreindu tímabili vegna gjaldþrots K ehf. Í dómi  Landsréttar kom fram að V, meðákærði X í héraði, sem hefði verið  framkvæmdastjóri F ehf. við gjaldþrot þess, hefði lýst því við skiptastjóra að  félagið hefði skuldað sölumönnum laun við gjaldþrotið. X hefði ekki verið í  stjórn félagsins og verið 19 ára er hann undirritaði ráðningarsamning við  félagið. Þá hefði hann alla tíð staðhæft að hafa unnið fyrir félagið í stuttan  tíma og ekki fengið greitt fyrir þá vinnu. Vísaði Landsréttur til þess að ekki  fengist séð að X hefði gert reka að því að fá greiddar þær fjárhæðir sem ákæra  málsins tæki til. Þvert á móti lægi fyrir að það hefði verið Y, faðir X og  meðákærði í héraði, sem hefði framvísað tilskyldum gögnum hjá skiptastjóra í  því skyni að launakröfu yrði lýst í þrotabúið fyrir hönd X. Jafnframt hefði  hann gert kröfu um að Á myndi greiða þá kröfu. Samkvæmt þessu og gegn  staðfastri neitun X og í ljósi fullyrðinga hans um raunverulegt vinnuframlag í  þágu F ehf., sem fengi stoð í framburði meðákærða Y, væri uppi slíkur vafi um  sekt X að sýkna bæri hann af sakargiftum í málinu.
+
+Heimild: https://island.is/domar/g-6ac1e3b5-927a-442c-a3fa-be4f1b073c24
