@@ -1,0 +1,7 @@
+Mál nr. 417/2022, Landsréttur, dómur 2023-11-17.
+
+Efnisorð: Líkamstjón, Matsgerð, Skaðabætur, Viðmiðunartekjur
+
+Reifun: B höfðaði mál á hendur A til heimtu skaðabóta  vegna líkamstjóns sem B varð fyrir í starfi sínu sem stuðningsfulltrúi hjá A. Byggði  B á því að hann hefði orðið fyrir tjóni af völdum þjónustuþega A, en af hálfu A  var byggt á því að það væri ósannað að þjónustuþegi A hefði valdið B tjóni með  þeim hætti sem B hafði lýst. Í dómi Landsréttar þótti B hafa tekist sönnun þess  að hann hefði orðið fyrir því vinnuslysi sem hann krefðist bóta fyrir. Þá var  staðfest niðurstaða héraðsdóms um að A bæri ábyrgð á greiðslu skaðabóta til B á  grundvelli ákvæðis 7.4.1 í kjarasamningi Sambands íslenskra sveitarfélaga og  Starfsgreinasambands Íslands. Var jafnframt rakið að undir rekstri málsins í  Landsrétti hefði A aflað matsgerðar dómkvaddra manna, sem hvorugur aðili hefði  leitast við að hnekkja með yfirmati eða sýnt fram á annmarka sem leitt gætu til  þess að horft yrði framhjá matinu. Var matsgerðin því lögð til grundvallar við  útreikning bóta B. Þá var ekki fallist á með A að lækka ætti skaðabætur til B á  grundvelli ákvæði 23. gr. a skaðabótalaga nr. 50/1993. Loks var staðfest  niðurstaða héraðsdóms um að ákvæði 2. mgr. 7. gr. skaðabótalaga skyldi beitt  við ákvörðun skaðabóta til handa B. Voru B því dæmdar 5.997.928 krónur í  skaðabætur auk nánar tilgreindra vaxta, að frádreginni greiðslu úr  slysatryggingu launþega.
+
+Heimild: https://island.is/domar/g-6bc94a1e-b131-4514-886e-210c3bc1d318
