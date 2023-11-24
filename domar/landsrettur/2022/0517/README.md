@@ -1,0 +1,7 @@
+Mál nr. 517/2022, Landsréttur, dómur 2023-11-24.
+
+Efnisorð: Einkahlutafélag, Endurgreiðslukrafa, Lán
+
+Reifun: A ehf. höfðaði mál gegn B og krafðist endurgreiðslu tiltekinnar  fjárhæðar sem hafði verið millifærð af bankareikningum A ehf. á bankareikning B  með fjölmörgum millifærslum. Héraðsdómur féllst á með A ehf. að greiðslurnar hafi  falið í sér ólögmæta lánveitingu til B, sbr. 1. mgr. 79. gr. laga nr. 138/1994  um einkahlutafélög, og var B gert að endurgreiða fjárhæðina. Í dómi héraðsdóms  var meðal annars vísað til þess að umræddar greiðslur hafi runnið af  bankareikningi A ehf. inn á bankareikning B sem hafi ekki tekist að sanna að  hann ætti launakröfur á hendur A ehf. né að greiðslurnar hafi verið vegna  útlagðs kostnaðar. Þá var málsástæðu B um tómlæti hafnað. Fyrir Landsrétti var meðal  annars deilt um hver hafi annast fjármál A ehf. Landsréttur taldi sannað að B  hafi sem starfsmaður A ehf. haft fjármál félagsins á sinni könnu og jafnframt  að hann hafi haft aðgang að bankareikningi þess. Þá taldi Landsréttur sannað að  B hafi fengið greidda umrædda fjármuni og að hann hafi í flestum tilvikum  sjálfur greitt þá fjármuni inn á eigin bankareikning. B hafi ekki axlað  sönnunarbyrði fyrir því að greiðslurnar væru samþykkt rekstrarútgjöld eða fyrir  fram greidd laun. Loks taldi Landsréttur ósannað að B hafi átt kröfu á A ehf.  til skuldajafnaðar. Að öðru leyti var hinn áfrýjaði dómur staðfestur með vísan  til forsendna.
+
+Heimild: https://island.is/domar/g-eb24403f-0d6f-4be2-85de-0a9bccfb4d1d
