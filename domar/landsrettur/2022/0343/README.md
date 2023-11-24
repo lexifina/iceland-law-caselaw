@@ -1,0 +1,7 @@
+Mál nr. 343/2022, Landsréttur, dómur 2023-11-24.
+
+Efnisorð: Heimvísun, Ómerking héraðsdóms, Samning dóms, Skipting sakarefnis
+
+Reifun: A  ehf. höfðaði mál á hendur K ehf. til heimtu nánar tilgreindrar skuldar auk  dráttarvaxta. Héraðsdómari ákvað að skipta sakarefni málsins með stoð í 1. mgr.  31. gr. laga nr. 91/1991 um meðferð einkamála. Í dómi Landsréttar var til þess  vísað að við skiptingu sakarefnisins hefði engin breyting orðið á þeim kröfum  aðila sem settar hefðu verið fram í héraðsstefnu A ehf. og greinargerð K ehf. í  héraði. Í ljósi þeirra forsendna sem héraðsdómari hefði fært fyrir niðurstöðu  sinni í hinum áfrýjaða dómi hefði hann að réttu lagi átt að kveða upp dóm í  málinu þar sem í dómsorði væri tekin efnisleg afstaða til allra krafna  málsaðila, þar með talið kröfu A ehf. um dráttarvexti, sbr. til hliðsjónar dóm  Hæstaréttar 31. maí 2018 í máli nr. 461/2017. Það hefði héraðsdómari aftur á  móti ekki gert. Þá væri í forsendum og dómsorði hins áfrýjaða dóms tekin  efnisleg afstaða til málskostnaðarkrafna aðila sem ekki samrýmdist þeirri  niðurstöðu dómsins að öðru leyti sem birtist í dómsorði. Væri því í hinum  áfrýjaða dómi ekki leyst með viðhlítandi hætti úr málinu á grundvelli  ákvörðunar dómara um skiptingu sakarefnis þess. Dómurinn væri því haldinn  slíkum annmörkum að óhjákvæmilegt væri að ómerkja hann og vísa málinu heim í  hérað til löglegrar meðferðar og dómsálagningar á ný.
+
+Heimild: https://island.is/domar/g-9265b35e-ef1c-4e53-8d2f-712a96511517
