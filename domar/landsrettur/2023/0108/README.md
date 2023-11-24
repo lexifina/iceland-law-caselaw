@@ -1,0 +1,7 @@
+Mál nr. 108/2023, Landsréttur, dómur 2023-11-24.
+
+Efnisorð: Einkaréttarkrafa, Endurupptaka, Frávísun frá Landsrétti að hluta, Líkamsárás, Lögvarðir hagsmunir, Neyðarvörn
+
+Reifun:   Með dómi héraðsdóms var X sakfelldur fyrir líkamsárás samkvæmt 1. mgr. 217. gr. almennra hegningarlaga nr. 19/1940 með því að hafa veist með ofbeldi að A. Með dómi Landsréttar 25. maí 2018 í máli nr. 3/2018 var hinn áfrýjaði dómur staðfestur og X gert að sæta fangelsi í 30 daga en fullnustu refsingarinnar var frestað skilorðsbundið í tvö ár. Þá var X gert að greiða A skaða- og miskabætur. Með úrskurði Endurupptökudóms 23. janúar 2023 var fallist á beiðni X um endurupptöku málsins fyrir Landsrétti. Við hina endurteknu málsmeðferð komst Landsréttur að sömu niðurstöðu og í hinum upphaflega dómi réttarins um að sakfella bæri X. Að gættu ákvæði 5. mgr. 231. gr. laga nr. 88/2008 um meðferð sakamála og þar sem engar upplýsingar lágu fyrir um að X hefði rofið skilorð hins upphaflega dóms var honum ekki gerð frekari refsing. Með vísan til sama lagaákvæðis var einnig talið að X yrði ekki dæmdur til greiðslu hærri skaðabóta en ákveðnar voru með hinum upphaflega dómi. Þar sem ríkissjóður hafði á grundvelli laga nr. 69/1995 um greiðslu ríkissjóðs á bótum til þolenda afbrota greitt A þær bætur sem Landsréttur hafði áður dæmt honum komst Landsréttur að þeirri niðurstöðu að A hefði ekki lögvarða hagsmuni af því að fá dóm um kröfuna í þessu máli. Var bótakröfu A því vísað frá dómi.
+
+Heimild: https://island.is/domar/g-ba230896-730e-42cb-ba7c-c82f4358969f
