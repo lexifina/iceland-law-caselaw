@@ -1,0 +1,8 @@
+Mál nr. 235/2022, Landsréttur, dómur 2023-11-24.
+
+Efnisorð: Frávísun frá héraðsdómi að hluta, Kjaramál, Kjarasamningur, Kröfugerð, Ráðningarsamningur, Viðurkenningarkrafa
+
+Reifun: K höfðaði mál  gegn Í og krafðist þess að viðurkennt yrði annars vegar að launagreiðslur sem  hann fékk frá Í, eftir að hann varð sjötugur, skyldu reiknaðar með sama hætti  og fyrir það tímamark, það er sem laun fyrir fullt starf yfirlæknis, og hins  vegar að hann skyldi njóta allra réttinda sem kjarasamningur LÍ og Í tryggði  læknum. Auk þess krafðist K þess að ógilt yrði ákvæði í ráðningarsamningi um að  hann skyldi fá tímakaup fyrir 100% starf sitt hjá Í. Í dómi Landsréttar kom fram  varðandi þá kröfu K að viðurkennt yrði að hann skyldi njóta allra réttinda sem  kjarasamningur LÍ og Í tryggi honum, að með öllu skorti að tilgreint væri hvaða  tilteknu réttindi væri þar um að ræða. Krafan var ekki talin uppfylla skilyrði  d-liðar 1. mgr. 80. gr. laga nr. 91/1991 og var henni því vísað frá héraðsdómi.  Um ógildingarkröfu K á ákvæði í ráðningarsamningi hans og L kom fram að þar sem  samningurinn væri runninn úr gildi teldist K ekki hafa lögvarða hagsmuni af því  að fá ógilt slíkt ákvæði. Var krafa K talin í andstöðu við 1. mgr. 25. gr. laga  nr. 91/1991 og henni því einnig vísað frá héraðsdómi. Þá var Í sýknað af kröfu  K um viðurkenningu á launagreiðslum sem yfirlæknir enda gegndi K ekki lengur því  starfi. Enn fremur var K ekki talinn geta gert kröfu um að laun hans skyldu  reiknuð á grundvelli reglna sem gilda um fastráðningu starfsmanna hjá Í þar sem  nýtt ráðningarsamband hefði tekið við á grundvelli tímavinnu eftir að K varð  sjötugur.
+
+
+Heimild: https://island.is/domar/g-25f840d7-24d3-4b62-8aaa-026abe7faf31
