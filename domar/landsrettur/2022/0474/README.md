@@ -1,0 +1,7 @@
+Mál nr. 474/2022, Landsréttur, dómur 2023-12-01.
+
+Efnisorð: Líkamstjón, Matsgerð, Örorka, Skaðabætur, Viðmiðunartekjur
+
+Reifun: A höfðaði mál á hendur V til heimtu skaðabóta vegna  umferðarslyss sem A varð fyrir í febrúar 2017. Laut ágreiningur aðila að  útreikningi bóta, en A byggði á því að byggja ætti á 2. mgr. 7. gr.  skaðabótalaga nr. 50/1993 þar sem ástæður hennar hefðu verið óvenjulegar á  viðmiðunarárum samkvæmt 1. mgr. 7. gr. laga nr. 50/1993, en A hafði verið utan  vinnumarkaðar vegna andlegra veikinda í um það bil tvö og hálft ár fyrir  slysdag og notið örorkugreiðslna frá T frá miðju ári 2015. Í dómi Landsréttar  var rakið að á viðmiðunartímabili samkvæmt 1. mgr. 7. gr. laga nr. 50/1993  hefði A aðeins aflað launatekna hluta ársins 2014 og voru tekjur hennar því  undir lágmarksárslaunum samkvæmt 3. mgr. 7. gr. laganna. Hins vegar varð ekki fram  hjá því litið að atvinnuþátttaka A hafði verið mjög takmörkuð allt frá því að  hún lauk háskólanámi. Í ljósi takmarkaðra varanlegra afleiðinga slyssins sem A  varð fyrir varð einnig að taka tillit til þess að A hafði verið utan  vinnumarkaðar eftir slysið. Þótti A því ekki hafa sýnt fram á að skilyrðum  undantekningarreglu 2. mgr. 7. gr. laga nr. 50/1993 væri fullnægt og að annar  mælikvarði á framtíðartekjur hennar væri réttari en lágmarkslaun skv. 3. mgr.  7. gr. laganna. Var V því sýknað af kröfum A.
+
+Heimild: https://island.is/domar/g-1daae567-75ca-480c-917b-c67aeb8d04d7
