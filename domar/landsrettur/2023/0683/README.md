@@ -1,0 +1,7 @@
+Mál nr. 683/2023, Landsréttur, dómur 2023-12-01.
+
+Efnisorð: Kærumál, Nauðasamningur
+
+Reifun: F krafðist  staðfestingar á nauðasamningi á grundvelli samningsfrumvarps sem samþykkt var á  fundi atkvæðismanna 28. júní 2023. PK og Þ kröfðust þess á hinn bóginn að  staðfestingu nauðasamningsins yrði hafnað, þar sem atkvæði þeirra höfðu verið  meðhöndluð sem ágreiningsatkvæði samkvæmt 3. mgr. 50. gr. laga nr. 21/1991 um  gjaldþrotaskipti o.fl. á þeim grundvelli að kröfurnar að baki þeim væru  skilyrtar. Við endanlega atkvæðagreiðslu um nauðasamnings­frumvarpið voru  atkvæði PK og Þ því virt að vettugi í samræmi við 4. mgr. 52. gr. laga nr.  21/1991 og frumvarpið þannig talið samþykkt. Í úrskurði Landsréttar kom fram að  samkvæmt 2. mgr. gr. 31. gr. laga nr. 21/1991 gæti ágreiningur um réttmæti  kröfu ekki breytt því að hún yrði talin til samningskrafna. Þá vísaði  Landsréttur til þess að PK og Þ hefðu lagt fram ýmis gögn til að sýna fram á  tilvist réttarsambands milli þeirra og F og með þeim gögnum fært fram verulegar  líkur fyrir því að kröfur að baki atkvæðum þeirra væru réttar og að þeim hefði  því með réttu átt að fylgja atkvæði um frumvarpið. Þá var ljóst að frumvarp F  hefði ekki hlotið nægileg atkvæði til samþykkis ef atkvæði PK og Þ hefðu verið  talin með. Var úrskurður héraðsdóms um að hafna kröfu F um staðfestingu  nauðasamningsins því staðfestur.
+
+Heimild: https://island.is/domar/g-c69d0de7-c778-4824-8e31-dd46cfc4fdf2
