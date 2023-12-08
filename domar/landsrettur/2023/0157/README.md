@@ -1,0 +1,7 @@
+Mál nr. 157/2023, Landsréttur, dómur 2023-12-08.
+
+Efnisorð: Fíkniefnalagabrot, Hegningarauki, Refsiákvörðun, Upptaka
+
+Reifun: H var sakfelldur fyrir að hafa haft í vörslum sínum samtals  224 töflur af ávana- og fíknilyfinu OxyContin (virkt efni: Oxýkódon) og 321  töflu af ávana- og fíknilyfinu Alprazolam Krka (virkt efni: Alprazolam) sem  lögregla fann við öryggisleit á H og í ruslafötu á salerni. Var háttsemi H  talin varða við 1. mgr. 3. gr., sbr. 4. mgr. sömu greinar, sbr. 5. gr. laga nr.  65/1974 um ávana- og fíkniefni, og 3. gr., sbr. 1. mgr. 14. gr. reglugerðar nr.  233/2001 um ávana- og  fíkniefni og önnur eftirlitsskyld efni. Hins vegar var ekki á það fallist að  háttsemi H varðaði við 2. og 6. gr. sömu reglugerðar. Tók Landsréttur fram að  hvorki Alprazolam né Oxýkódon væru á meðal bannaðra fíknilyfja samkvæmt 2. gr.  reglugerðarinnar og varðaði varsla þeirra því ekki við ákvæðið. Þá ætti 6. gr.  reglugerðarinnar ekki við, enda lyti ákvæðið að inn- og útflutningi,  framleiðslu og sölu í heildsölu á lyfjum, sem merkt eru á tilgreindan hátt í  fylgiskjölum með reglugerðinni, en ekki að vörslu þeirra. Með háttsemi sinni  rauf H skilorð fimm mánaða refsidóms frá nóvember 2021 og var refsing hans  ákveðin með vísan til 60. gr. og 77. gr. almenna hegningarlaga nr. 19/1940. Var  refsing H ákveðin fangelsi í átta mánuði og honum gert að sæta upptöku á  fyrrnefndum ávana- og fíknilyfjum.
+
+Heimild: https://island.is/domar/g-c339cc60-48e5-4d32-b568-ca5622301143
