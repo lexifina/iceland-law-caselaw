@@ -1,0 +1,7 @@
+Mál nr. 53/2023, Hæstiréttur, dómur 2023-12-13.
+
+Efnisorð: Kærumál, Kröfugerð, Málsforræði
+
+Reifun: Kærð var dómsathöfn Landsréttar um að vísa frá héraðsdómi kröfu A að fjárhæð 1.747.350 krónur vegna ætlaðs tjóns hans af búferlaflutningum í tilefni af niðurlagningu stöðu. Í dómi Hæstaréttar var vísað til þess að kröfugerð í einkamálum væri í meginatriðum háð vilja aðila máls og með henni væri sakarefni þess ráðstafað. Hvað sem málatilbúnaði og málsástæðum A leið að öðru leyti var krafa hans um fjártjón sundurliðuð með nákvæmum hætti í stefnu til héraðsdóms með útreikningi á mánaðarlaunum til tuttugu og fjögurra mánaða auk kröfu um miskabætur. Þótt A hafi vísað til þess í stefnu að hann kynni að verða fyrir tjóni vegna búferlaflutninga var þar ekki að finna fjárkröfu sem svaraði til slíks tjóns. Fjárkrafa A sem fyrst var reifuð tölulega í bókun sem lögð var fram í þinghaldi 13. desember 2021, að fjárhæð 1.747.360 krónum, var reist á ætluðum kostnaði sóknaraðila vegna búferlaflutninga en samhliða lækkaði A kröfu um bætur vegna fjárhagslegs atvinnutjóns. Um flutningskostnaðinn var í bókuninni vísað til gagna sem lögð höfðu verið fram og vörðuðu kostnað sem til hafði verið stofnað eftir málshöfðun. Þannig var krafan reist á öðrum atvikum en upphafleg krafa vegna fjárhagslegs atvinnutjóns sem byggðist eingöngu á missi launatekna. Að öllu framangreindu virtu var staðfest ákvæði hins kærða dóms um frávísun kröfunnar frá héraðsdómi.
+
+Heimild: https://island.is/domar/s-D9FDBAE3-573D-4688-9410-EB591481846A
