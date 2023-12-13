@@ -1,0 +1,7 @@
+Mál nr. 12/2023, Hæstiréttur, dómur 2023-12-13.
+
+Efnisorð: Vátrygging, Slysatrygging, Kjarasamningur, Fyrning
+
+Reifun: A krafðist greiðslu bóta úr slysatryggingu launþega frá V hf., vegna tjóns sem leiddi af atviki [...] desember 2013 þegar hann var við störf sem lögreglumaður. Í kjölfar þessa atburðar glímdi A við áfallastreituröskun. Hæstiréttur féllst ekki á það með A að trygging sú sem um væri deilt væri höfuðstólstrygging sem um gilti 10 ára fyrningarfrestur samkvæmt 1. mgr. 125. gr. laga nr. 30/2004 heldur væri um að ræða slysatryggingu. Fyrningarfrestur slíkrar kröfu væri fjögur ár frá þeim tíma er sá sem á kröfuna fékk nauðsynlegar upplýsingar um þau atvik sem krafa hans er reist á, sbr. 2. málslið 1. mgr. 125. gr. laga nr. 30/2004. Hæstiréttur taldi gögn málsins bera með sér að A hefði fundið fyrir umtalsverðum einkennum áfallastreituröskunar sumarið 2014. Af því sem fram kom í málinu væru ástæður þess að meðferð dróst á langinn raktar til þess að A lét hjá líða að leita sér aðstoðar þrátt fyrir að hann hafi hlotið að gera sér grein fyrir að vátryggingaratburðurinn hefði haft þær afleiðingar sem vörðuðu bótaskyldu. Í ljósi lýsinga A sjálfs á líðan sinni og sérfræðigagna í málinu var fallist á það með V hf. að A hafi hlotið að vera ljóst á árinu 2014 að atvikið hefði haft töluverðar andlegar afleiðingar í för með sér. Krafa hans var samkvæmt þessu talin fyrnd þegar málið var höfðað 24. mars 2021, sbr. 1. mgr. 125. gr. laga nr. 30/2004. Var hinn áfrýjaði dómur staðfestur.
+
+Heimild: https://island.is/domar/s-26478E3A-D826-427B-803D-BE99A5187421
