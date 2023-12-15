@@ -1,0 +1,7 @@
+Mál nr. 635/2022, Landsréttur, dómur 2023-12-15.
+
+Efnisorð: Refsiákvörðun, Skjalafals, Útlendingur, Vegabréf
+
+Reifun: A var sakfelldur fyrir  brot gegn 1. mgr. 157. gr. almennra hegningarlaga nr. 19/1940 með því að hafa  við vegabréfabás í Flugstöð Leifs Eiríkssonar framvísað í blekkingarskyni  sænsku kennivottorði á nafni annars manns. A, sem er ríkisborgari Sómalíu,  hefur verið veitt alþjóðleg vernd hér á landi á grundvelli 1. mgr. 37. gr. laga  nr. 80/2016 um útlendinga. Rakin voru tvö skilyrði 1. mgr. 32. gr. sömu laga  fyrir því að umsækjanda um alþjóðlega vernd verði ekki refsað fyrir brot hafi  hann annars vegar komið beint frá landssvæði þar sem hann hafi haft ástæðu til  að óttast um líf sitt eða frelsi eða að hann gæti sætt ofsóknum og hins vegar  gefið sig fram við yfirvöld eins fljótt og unnt er. Þar sem A hafði dvalið 4  mánuði í Grikklandi áður en kom hingað til lands og framvísaði kennivottorði  annars manns á leið úr landi daginn eftir komu til landsins en ekki við komu  til landsins var hvorugu skilyrði 32. gr. laga nr. 80/2016 fullnægt. Við  ákvörðun refsingar var hins vegar litið til þess að A játaði háttsemi sína, var  samstarfsfús við rannsókn málsins og hefur verið veitt dvalarleyfi og alþjóðleg  vernd hér á landi og var ákvörðun refsingar frestað og fellur hún niður að  liðnum tveimur árum frá uppkvaðningu dómsins.
+
+Heimild: https://island.is/domar/g-9ee0f86c-51b5-4377-baf0-d09af66a25f2
