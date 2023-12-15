@@ -1,0 +1,7 @@
+Mál nr. 687/2022, Landsréttur, dómur 2023-12-15.
+
+Efnisorð: Andmælaréttur, Kjarasamningur, Meðalhóf, Miskabætur, Ráðningarsamningur, Rannsóknarregla, Réttmætisregla, Sératkvæði, Stjórnsýsla, Stjórnvaldsákvörðun, Sveitarfélög
+
+Reifun: A krafðist þess að ákvörðun  forstöðumanns hjúkrunarheimilis í júlí 2020 um að breyta starfi hennar yrði  dæmd ógild og að B yrði gert að greiða henni miskabætur. Var störfum A breytt  þannig að í stað umönnunar og  þrifa var henni gert að hafa umsjón með þvottahúsi, annast liðveislu og þrif. Við þetta varð breyting á vinnutíma A og  lækkuðu laun hennar, þó að hún hefði áfram verið í sama launaflokki. Talið var  að ákvörðunin hefði haft slíka þýðingu fyrir stöðu A að um stjórnvaldsákvörðun  hefði verið að ræða. Hefði B því borið að fylgja reglum stjórnsýslulaga nr.  37/1993 við undirbúning og töku ákvörðunarinnar. Talið var að hin umdeilda  ákvörðun hefði verið reist á málefnalegum sjónarmiðum og að breyting á starfi A  hefði ekki verið meira íþyngjandi en efni stóðu til. Þá var talið að  forstöðumaður hjúkrunarheimilisins hefði aflað nægilegra upplýsinga í því skyni  að meta hvort tilefni væri til að bregðast við og að sú rannsókn sem fór fram  hefði, eins og á stóð, fullnægt kröfum 10. gr. stjórnsýslulaga. Að sama skapi  hefði A fengið færi á að koma að andmælum vegna fyrirhugaðrar breytingar á  starfi hennar. Samkvæmt þessu var staðfest niðurstaða hins áfrýjaða dóms um  sýknu B af kröfum A.
+
+Heimild: https://island.is/domar/g-f85ccc7f-823a-4847-9daf-efe7344e5623
