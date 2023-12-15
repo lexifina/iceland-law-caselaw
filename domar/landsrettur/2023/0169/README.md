@@ -1,0 +1,7 @@
+Mál nr. 169/2023, Landsréttur, dómur 2023-12-15.
+
+Efnisorð: Hótun, Sönnun, Sönnunarbyrði, Stjórnarskrá, Sýkna
+
+Reifun: Áfrýjað var dómi  héraðsdóms þar sem X var sakfelld fyrir hótun samkvæmt 233. gr. almennra  hegningarlaga nr. 19/1940 með því að segja við A: „Ég drep þig fokking ógeðslega  tíkin þín“, eða „I'm gonna kill you, you fucking bitch“. Við sönnunarmatið leit  Landsréttur meðal annars til þess að í frásögn vitna bar mikið á milli lýsinga  þeirra á samskiptum X og A og hvað þeim fór á milli. Vitnisburðir hafi til  dæmis stangast á um það hvort samskiptin hafi farið fram á íslensku eða ensku,  hvaða orð hafi verið látin falla og hvort líflátshótanir hafi verið  endurteknar. Við mat á sönnunargildi framburðar vitna leit Landsréttur til  tengsla þeirra við X og A, sbr. 7. mgr. 122. gr. laga nr. 88/2008 um meðferð  sakamála. Taldi Landsréttur að vitni sem báru um ætlaðar líflátshótanir tengdust  A með þeim hætti að áhrif gæti haft á trúverðugleika þeirra. Þá hafi önnur  vitni sem ekki tengdust X  borið um að  þau hefðu ekki heyrt líflátshótanir í samskiptum X og A. Landsréttur taldi  slíkan vafa leika á því sem fram fór á milli X og A umrætt sinn að í raun væri  útilokað að fullyrða að X hafi viðhaft þær hótanir sem hún væri sökuð um. Taldi  Landsréttur að ákæruvaldinu hefði ekki tekist, svo hafið væri yfir skynsamlegan  vafa, sbr. 109. gr. laga nr. 88/2008, að færa sönnur á að X hafi hótað A  lífláti. Var X því sýknuð.
+
+Heimild: https://island.is/domar/g-47e1833d-f798-47eb-92ba-ce7db5d6262a
