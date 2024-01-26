@@ -1,0 +1,7 @@
+Mál nr. 689/2022, Landsréttur, dómur 2024-01-26.
+
+Efnisorð: Samningur, Sönnun
+
+Reifun: I höfðaði mál gegn ÍO  og krafðist þess að ÍO yrði gert að greiða honum 38.061 evru ásamt  dráttarvöxtum. Byggði I kröfu sína á því að hagnaður hafi orðið til hjá ÍO  vegna hagnýtingar uppfinningar hans í skilningi greinar 3.8 í samningi þeirra  um eignarupplýsingar og uppfinningar, þegar ÍO fékk viðbótarstyrk vegna  þátttöku í jarðhitarannsóknarverkefni á vegum Evrópusambandsins.  Viðbótarstyrkurinn var að fjárhæð 457.500 evrur sem byggt hafði verið á  kostnaðaráætlun hans. Þá hafi ÍO fengið greitt 25% álag á þá fjárhæð, eða  114.185 evrur, í samræmi við samning við Evrópusambandið um verkefnið.  Nettóhagnaður af hagnýtingu uppfinningarinnar næmi þeirri fjárhæð og taldi I að  samkvæmt samningi hans við ÍO bæri honum þriðjungshlutur þar af, eða 38.961  evrur. Fyrir Landsrétti féllst ÍO á að prófun skriðtengis hefði falið í sér  hagnýtingu eða aðra nýtingu uppfinningar I en hafnaði því að hafa notið  hagnaðar af uppfinningunni með þátttöku í rannsóknarverkefninu. Í dómi  Landsréttar var komist að þeirri niðurstöðu að I hafi engan veginn sýnt fram á  að nettóhagnaður hafi orðið til hjá ÍO vegna hagnýtingar uppfinningar hans og  því síður að slíkur hagnaður hafði verið að mun meiri en sem nam kostnaði sem  ÍO hafði af henni svo að I ætti rétt á endurgjaldi samkvæmt samningi I og ÍO.  Var því staðfest niðurstaða hins áfrýjaða dóms um sýknu ÍO af kröfu I.
+
+Heimild: https://island.is/domar/g-9ac5b5ef-43c6-4510-87d1-40623a495bac
