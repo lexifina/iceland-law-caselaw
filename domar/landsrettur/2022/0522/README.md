@@ -1,0 +1,7 @@
+Mál nr. 522/2022, Landsréttur, dómur 2024-02-09.
+
+Efnisorð: Byggingarreglugerð, Byggingarstjóri, Fjöleignarhús, Galli, Skaðabætur, Starfsábyrgðartrygging, Tjón
+
+Reifun: H höfðaði mál gegn G, S hf., R ehf., HH ehf. og V hf. til  heimtu skaðabóta vegna tjóns sem hann taldi sig hafa orðið fyrir vegna meintra  galla á sameign fjöleignarhúss. Sakarefni málsins laut að því hvort gallar  hefðu verið á sameigninni og að hvaða marki G, S hf., R ehf., HH ehf. og V hf.  gætu borið ábyrgð á tjóni sem yrði rakið til þeirra. Í dómi Landsréttar var  rakið að frágangur á yfirborði bílageymslu og þaki hennar hefði ekki verið í  samræmi við byggingarreglugerð nr. 112/2012 og að H hefði orðið fyrir tjóni  vegna þessa. Taldi Landsréttur að R ehf. sem eigandi hússins og seljandi íbúða  í húsinu og HH ehf. sem byggingaraðili og byggingarstjóri bæru skaðabótaábyrgð  vegna tjóns H. Aftur á móti voru G sem annar hönnuða hússins og S hf. þar sem  hönnuðurinn var með starfsábyrgðartryggingu sýknaðir af kröfum H þar sem ekki  hafði verið sýnt fram á að G gæti borið sakarábyrgð á tjóni H. Með vísan til  matsgerðar dómkvadds matsmanns, sem ekki hafði verið hnekkt, var R ehf., HH  ehf. og V hf., vegna starfsábyrgðartryggingar byggingarstjóra, gert að greiða  nánar tilgreinda fjárhæð vegna frágangs á þaki og yfirborði bílageymslu. Þá var  R ehf. jafnframt gert að greiða kostnað við úrbætur vegna galla á gólfi  bílageymslu, niðurfalli af þaki og þakbrún.
+
+Heimild: https://island.is/domar/g-853e1a7b-91f9-402d-a518-a21c2e1a34ae
