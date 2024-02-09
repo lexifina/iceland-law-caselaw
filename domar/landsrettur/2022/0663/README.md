@@ -1,0 +1,7 @@
+Mál nr. 663/2022, Landsréttur, dómur 2024-02-09.
+
+Efnisorð: Læknir, Líkamstjón, Málsástæða, Óhappatilvik, Sjúklingatrygging, Skaðabótamál, Viðurkenningarkrafa
+
+Reifun: A höfðaði mál til viðurkenningar skaðabótaskyldu Í vegna  líkamstjóns sem hann varð fyrir í skurðaðgerð á tilgreindu sjúkrahúsi í  nóvember 2017 og við eftirfarandi meðferð á Landspítalanum. Hélt A því fram að starfsmenn,  sem Í bæri ábyrgð á, hefðu sýnt af sér saknæma háttsemi við störf sín sem hefði  leitt til þess að skorið var í görn A við skurðaðgerðina. Þá hafi komið gat á  ristil A þegar dreni var komið fyrir á Landspítalanum eftir að sýkingar varð  vart. Í dómi héraðsdóms, sem staðfestur var í Landsrétti, kom fram að ekki hefði  verið sýnt fram á að starfsmenn sem Í bæri ábyrgð á hefðu sýnt af sér saknæma  háttsemi við þá meðferð A sem um ræddi. Þá yrði ekki séð að meðferðin hefði  verið í ósamræmi við ákvæði laga nr. 34/2012 um heilbrigðisstarfsmenn, laga nr.  74/1997 um réttindi sjúklinga eða önnur ákvæði sem A hefði vísað til. Það væri  þó eigi að síður ljóst að A hefði fengið alvarlega sýkingu í kjölfar  skurðaðgerðarinnar í nóvember 2017 og orðið fyrir líkamstjóni af þeim sökum. Talið  var að óhappatilvik hefði valdið þessari sýkingu sem meta yrði til fylgikvilla  aðgerðarinnar. Vegna þessa hefði A þegar fengið greiddar hámarksbætur samkvæmt  lögum nr. 111/2000 um sjúklingatryggingu. Var Í sýknað af kröfum A.
+
+Heimild: https://island.is/domar/g-806fd32e-5d1e-454e-a2f1-4721df5c1e60
