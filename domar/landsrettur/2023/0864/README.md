@@ -1,0 +1,7 @@
+Mál nr. 864/2023, Landsréttur, dómur 2024-02-09.
+
+Efnisorð: Fjárslit, Kærumál, Opinber skipti, Óvígð sambúð
+
+Reifun: Kærður var úrskurður héraðsdóms þar sem leyst var úr  ágreiningi milli A og B við opinber skipti til slita á óvígðri sambúð. Fyrir  Landsrétti snerist ágreiningur aðila í raun eingöngu um það hvort A ætti rétt á  sérstakri greiðslu úr hendi B við fjárskiptin vegna þess að hann greiddi  útborgun í kaupum aðila á fasteign, meðal annars með fjármunum sem eftir stóðu  af bótum fyrir varanlega örorku sem hann hafði fengið greiddar. Fram kom í  úrskurði Landsréttar að þegar horft væri til tekna aðila á sambúðartímanum yrði  ekki annað ráðið en að framlög þeirra til eignamyndunar og rekstrar heimilisins  á sambúðartímanum hafi almennt verið því sem næst jöfn, fyrir utan bæturnar.  Samkvæmt 3. mgr. 18. gr. skaðabótalaga nr. 50/1993 kæmu bætur fyrir líkamstjón  ekki til skipta við fjárslit milli hjóna að því marki sem telja mætti að þeim  hafi ekki verið eytt. Ættu sjónarmiðin að baki þessari reglu einnig við um  fjárskipti sambúðarfólks. Sannað væri að A hefði lagt til kaupa á fasteign  aðila að minnsta kosti þá fjárhæð af bótunum sem krafa hans tók til en miðað  við kröfugerð hans hefðu um 8,8 milljónir króna af bótum vegna örorku A þegar  runnið inn í sameiginlegan heimilisrekstur aðila án sérstakrar tilgreiningar.  Að öllu framangreindu virtu var krafa A tekin til greina.
+
+Heimild: https://island.is/domar/g-349d4724-82fb-46b7-bc87-0ab67b9bdcc8
