@@ -1,0 +1,7 @@
+Mál nr. 108/2024, Landsréttur, dómur 2024-02-14.
+
+Efnisorð: Gæsluvarðhald, Kærumál
+
+Reifun: Staðfestur var  úrskurður héraðsdóms þar sem X var gert að sæta áframhaldandi gæsluvarðhaldi á  grundvelli 2. mgr. 95. gr. laga nr. 88/2008 um meðferð sakamála.
+
+Heimild: https://island.is/domar/g-8574fe23-f1ea-4cb5-99bf-ee27130419c0
