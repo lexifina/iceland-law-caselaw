@@ -1,0 +1,7 @@
+Mál nr. 732/2022, Landsréttur, dómur 2024-02-16.
+
+Efnisorð: Gjafsókn, Matsgerð, Sérfróður meðdómandi, Sönnun, Vátrygging, Viðurkenningarkrafa, Yfirmatsgerð
+
+Reifun: A höfðaði mál gegn S hf. og krafðist  þess að viðurkenndur yrði með dómi óskertur bótaréttur hans úr afkomutryggingu  hjá S hf. vegna starfsorkuskerðingar sem hann býr við í kjölfar æðabólgusjúkdóms.  Í málinu lá fyrir matsgerð dómkvadds manns og yfirmat tveggja dómkvaddra manna,  þar sem komist var að ólíkri niðurstöðu um starfsorkuskerðingu stefnda. Í hinum  áfrýjaða dómi var yfirmatsgerðin, þar sem starfsorkuskerðing A var metin 55%,  talin haldin annmörkum og niðurstaða undirmatsgerðarinnar, um 75%  starfsorkuskerðingu A, lögð til grundvallar. S hf. taldi að leggja bæri  niðurstöðu yfirmatsgerðarinnar til grundvallar. Í dómi Landsréttar var meðal  annars rakið að það væri dómstóla að leggja mat á sönnunarfærslu málsaðila um  staðreyndir sem um væri deilt. Þegar fyrirliggjandi matsgerðir væru bornar  saman, taldi rétturinn, sem skipaður var sérfróðum meðdómanda, að  undirmatsgerðin væri nákvæmari, vandaðri og betur rökstudd en yfirmatsgerðin,  auk þess sem niðurstöður hennar færu betur saman við fyrirliggjandi  læknisfræðileg gögn og önnur gögn málsins. Hvað verðleika varðaði stæði  undirmatsgerðin þannig mun framar yfirmatsgerðinni og bæri með sér réttari  niðurstöðu miðað við málið í heild sinni. Samkvæmt því en að öðru leyti með  vísan til forsendna hins áfrýjaða dóms var hann staðfestur.
+
+Heimild: https://island.is/domar/g-b9a1f8de-d61c-454b-a337-e9f95bec1d23
