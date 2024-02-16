@@ -1,0 +1,8 @@
+Mál nr. 800/2022, Landsréttur, dómur 2024-02-16.
+
+Efnisorð: Aðfinnslur, Skuldamál, Sönnun
+
+Reifun: A höfðaði mál gegn B og krafðist endurgreiðslu á  eftirstöðvum láns að fjárhæð 2.620.000 krónur sem hann byggði á að hefði verið  tilkomið til að létta greiðslubyrði B og aðstoða hana fjárhagslega. Ekki lá  fyrir lánssamningur milli aðila né önnur sambærileg gögn til stuðnings kröfu A.  Byggði A á því að hann hefði lánað B 2.800.000 krónur og hefði hún einungis  greitt fjórum sinnum inn á skuldina í öllum tilvikum með því að leggja inn á  bankareikning A. Í dómi Landsréttar kom fram að A hefði sönnunarbyrði fyrir  þeirri staðhæfingu að hann hefði lánað B, sem var sambýliskona hans á þeim  tíma, þá fjármuni sem hann krefði hana nú um. Með vísan til forsendna  héraðsdóms var staðfest sú niðurstaða að A hefði ekki axlað þá sönnunarbyrði  sem á honum hvíldi. Byggði sú niðurstaða meðal annars á því að samskipti aðila  sem lögð voru fram í málinu væru ekki nægileg til sönnunar um að millifærsla sú  sem deilt væri um hefði verið lán A til B sem henni bæri að endurgreiða. Þá  hefði A ekki tilgreint neina skýringu í kvittun vegna hinnar umdeildu  millifærslu og var ekki annað ráðið en að aðilar hefðu í sameiningu ákveðið að  verja fjármunum á bankareikningi A til greiðslu skulda í nafni B. Hefði umrædd  ráðstöfun verið til þess gerð að aðilar gætu fjárfest saman í fasteign þótt það  hefði síðan ekki gengið eftir. Þar sem A tókst ekki að færa sönnun fyrir því að  hann hefði lánað B fjármuni sem henni bæri að endurgreiða var B sýknuð af  kröfum A.
+
+
+Heimild: https://island.is/domar/g-7af35d1f-5212-47a5-a223-9bbec2b65c62
