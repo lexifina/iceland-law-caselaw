@@ -1,5 +1,7 @@
-Mál nr. 636/2022, Landsréttur, dómur 2024-05-03.
+Mál nr. 636/2022, Landsréttur, dómur 2024-02-16.
 
-Efnisorð: Friðhelgi einkalífs, Mannréttindasáttmáli Evrópu, Miskabætur, Ómerking ummæla, Stjórnarskrá, Tjáningarfrelsi
+Efnisorð: Hæfi dómara
 
-Heimild: https://island.is/domar/g-5623dba1-ef51-4dde-9b44-049dc3c05af3
+Reifun: Hafnað  var kröfu A, um að landsréttardómararnir Eiríkur Jónsson og Ragnheiður  Harðardóttir yrðu gert að víkja sæti í málinu.
+
+Heimild: https://island.is/domar/g-0f9b58de-70e2-4aa3-9ccb-55b298f0ccbf
