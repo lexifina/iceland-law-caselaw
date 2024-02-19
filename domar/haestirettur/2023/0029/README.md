@@ -1,0 +1,7 @@
+Mál nr. 29/2023, Hæstiréttur, dómur 2024-02-19.
+
+Efnisorð: Húsaleigusamningur, Vanefnd, Áhættuskipti, Force majeure, Túlkun samnings, Brostnar forsendur, Stjórnunarábyrgð, Ógilding samnings
+
+Reifun: Með leigusamningi til 20 ára leigði S ehf. til B hf. fasteignir undir hótelrekstur. Vegna aðstæðna sem rekja mátti til heimsfaraldurs Covid-19 lokaði B hf. hótelinu í mars 2020.  Jafnframt greiddi B hf. 20% af umsaminni leigu á tímabilinu. Í málinu krafði S ehf. B hf. um vangoldnar leigu samkvæmt leigusamningnum, að frátöldum framangreindum innborgunum. Kröfu var jafnframt beint að I hf., sem með áritun á samninginn ábyrgðist greiðslu fjárhæðar sex mánaða leigu. Í dómi Hæstaréttar var lagt til grundvallar að áhættuskipti að gagnkvæmum samningi ættu ekki að hafa áhrif á leigu umrætt tímabil. Skylda til greiðslu peninga hefði ekki fallið niður vegna reglunnar um force majeure. Þá ætti regla um stjórnunarábyrgð sem skuldari bar fyrir sig ekki við í málinu og heldur ekki reglur um brostnar forsendur. Jafnframt hafnaði Hæstiréttur því að efni væru til þess á grundvelli 36. gr. laga nr. 7/1936 um samningsgerð, umboð og ógilda löggerninga að skilyrði væru til þess að víkja til hliðar endurgjaldsákvæði samningsins. Þó var upphafstími dráttarvaxta leiguskuldar miðaður við höfðun máls í héraði en ekki við umsamda gjalddaga. Þá var I hf. dæmdur greiðsluskyldur eftir ábyrgð sinni samkvæmt samningnum og var upphafstími dráttarvaxta dómkröfunnar á hendur honum hinn sami og hjá B hf.
+
+Heimild: https://island.is/domar/s-CF6D84F6-3428-47F4-88EF-7E778C0C0D70
