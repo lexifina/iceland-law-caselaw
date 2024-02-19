@@ -1,0 +1,7 @@
+Mál nr. 33/2023, Hæstiréttur, dómur 2024-02-19.
+
+Efnisorð: Húsaleigusamningur, Vanefnd, Áhættuskipti, Force majeure, Túlkun samnings, Brostnar forsendur, Stjórnunarábyrgð, Ógilding samnings
+
+Reifun: Með leigusamningi til 20 ára leigði Í ehf. til F ehf. fasteign undir hótelrekstur. Vegna aðstæðna sem rekja mátti til heimsfaraldurs Covid-19 lokaði F ehf. hótelinu í apríl 2020. Í málinu krafðist F ehf. að endurgjaldsákvæði leigusamnings aðila yrði breytt á tímabilinu apríl 2020 til mars 2021. Í ehf. krafðist hins vegar greiðslu leigu fyrir tímabilið apríl 2020 til september sama ár. Hæstiréttur féllst ekki á að sjónarmið um áhættuskipti, stjórnunarábyrgð, brostnar forsendur eða regla 36. gr. laga nr. 7/1936 um samningsgerð, umboð og ógilda löggerninga skyldu leiða til breytinga á samningi eða skyldum til greiðslu leigu. Leigusamningurinn hafði að geyma sérstakt ákvæði um force majeure aðstæður sem áhrif gæti haft í tilviki greiðslufalls F ehf. Atvik þóttu vera með þeim hætti að skilyrði samningsákvæðisins voru talin uppfyllt þannig að greiðslufall F ehf. frá 1. apríl 2020 til 31. mars 2021 þóttu ekki hafa falið í sér vanefnd. Á hinn bóginn var fallist á þá niðurstöðu hins áfrýjaða dóms að það leysi F ehf. ekki undan þeirri skyldu að greiða kröfuna eftir að því ástandi lauk. F ehf. var dæmt til að greiða Í ehf. leiguskuldina með dráttarvöxtum frá þeim tíma er efndahindrun samkvæmt samningsákvæðinu lauk.
+
+Heimild: https://island.is/domar/s-AC188192-B55F-45E0-8476-55C7EDD3EDE5
