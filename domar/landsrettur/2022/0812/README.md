@@ -1,0 +1,7 @@
+Mál nr. 812/2022, Landsréttur, dómur 2024-03-01.
+
+Efnisorð: Fasteign, Matsgerð, Sönnun, Vátrygging, Viðurkenningarkrafa
+
+Reifun: R höfðaði mál og krafðist viðurkenningar á skyldu T hf. til að greiða R  bætur úr fasteignatryggingu vegna tjóns sem varð á fasteign hans vegna leka frá  gólfhitalögn baðherbergis á efri hæð árið 2008. R tilkynnti T hf. tjón vegna  leka haustið 2008 en ekki tókst að staðreyna að tjónið væri vegna leka á  lögnunum í húsinu og það því talið vera utan gildissviðs tryggingar sem R hafði  keypt hjá T hf. Leki frá gólfhitalögninni á baðherberginu var síðan staðreyndur  í apríl 2016 og greiddi T hf. bætur úr fasteignatryggingunni í samræmi við  matsgerð sem unnin var vegna tjónsins. R taldi á hinn bóginn að lekinn frá  gólfhitalögninni á baðherberginu hefði verið til staðar allt frá árinu 2008 og  tjón vegna lekans því annað og meira en uppgjör T hf. miðaði við. Í dómi héraðsdóms,  sem staðfestur var í Landsrétti með viðbótarrökstuðningi en að öðru leyti með  vísan til forsendna hans, kom fram að samkvæmt almennum reglum bæri R  sönnunarbyrði fyrir því að hann hefði orðið fyrir tjóni sem félli undir  gildissvið vátryggingarsamnings. Viðbótarmatsgerð sem R aflaði sér á árinu 2021  var ekki talin hnekkja niðurstöðu fyrri matsgerða í málinu og önnur gögn þóttu  ekki renna stoðum undir þann  málatilbúnað R að skemmdir á fasteign hans væri að rekja til leka á  gólfhitalögninni sem hefði verið fyrir hendi frá árinu 2008. Var T hf.  því sýknað af kröfu R í málinu.
+
+Heimild: https://island.is/domar/g-4299aac8-de3f-49b5-b63b-a2dfc3f86700
