@@ -1,7 +1,8 @@
-Mál nr. 566/2022, Landsréttur, dómur 2024-11-28.
+Mál nr. 566/2022, Landsréttur, dómur 2024-03-05.
 
-Efnisorð: Einkahlutafélag, Fjártjón, Skaðabætur, Sýkna, Umboð
+Efnisorð: Hæfi dómara
 
-Reifun: L ehf. höfðaði mál gegn Þ og S til  heimtu skaðabóta vegna fjártjóns sem L ehf. taldi sig hafa orðið fyrir í  viðskiptum með hlutafé í G hf. Með vísan til forsendna hins áfrýjaða dóms var  staðfest niðurstaða hans um að gögn málsins styddu ekki þá fullyrðingu að Þ og  K hefðu með saknæmri og ólögmætri háttsemi í umþrættum lögskiptum valdið L  tjóni svo bótaskyldu varðaði. Var hinn áfrýjaði dómur því staðfestur.
+Reifun: Með vísan til málsatvika og málatilbúnaðar aðila var  talið að fyrir hendi væru réttmætar ástæður til þess að draga í efa óhlutdrægni  dómara við Landsrétt, sbr. g-lið 1. mgr. 5. gr. laga nr. 91/1991 um meðferð  einkamála. Var því öllum dómurum Landsréttar gert að víkja sæti í málinu, sbr. 1.  málslið 2. mgr. 25. gr. laga nr. 50/2016 um dómstóla, sbr. 43. gr. laga nr.  76/2019.
 
-Heimild: https://island.is/domar/g-b9eab0ab-0a1e-4146-b1a4-b775063e210a
+
+Heimild: https://island.is/domar/g-2d1a15ad-38a2-49b1-a26e-7740c5a58ece
