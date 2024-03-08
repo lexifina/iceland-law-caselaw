@@ -1,0 +1,8 @@
+Mál nr. 64/2023, Landsréttur, dómur 2024-03-08.
+
+Efnisorð: Andmælaréttur, Hæfi, Lögmætisregla, Meðalhóf, Miskabætur, Opinberir starfsmenn, Rannsóknarregla, Réttmætisregla, Rökstuðningur, Skaðabætur, Starfsumsókn, Stjórnsýsla
+
+Reifun: A höfðaði mál á hendur Í og krafðist skaða- og miskabóta  vegna ákvörðunar ráðherra um að hætta við að skipa í embætti forstjóra stofnunarinnar  B og auglýsa embættið að nýju laust til umsóknar. Hafði A sótt um stöðuna og verið  eini umsækjandinn sem uppfyllti hæfnisþætti starfsins. Byggði A á því að  ákvörðun ráðherra hefði verið ólögmæt og valdið henni bæði tjóni og miska.  Hefði ráðherra með ákvörðun sinni brotið gegn ákvæðum stjórnsýslulaga nr. 37/1993  og meginreglum stjórnsýsluréttar, bæði hvað varðar efni og málsmeðferð. Í dómi  Landsréttar var rakið að hvorki í lögum nr. 88/2021 um B né öðrum lögum væri  vikið að því á hvaða sjónarmiðum ætti að byggja við skipun í embætti forstjóra  B. Ráðherra hafi því notið ákveðins svigrúms til mats á hæfni umsækjenda. Þá  var talið að stjórnvald nyti sams konar svigrúms þegar tekin væri ákvörðun um  að skipa ekki í auglýst embætti og auglýsa það á ný. Rökstuðningur ráðherra  bæri með sér að ákvörðun hans hafi byggst á því mati ráðuneytisins að A félli  ekki nægilega vel að þeim kröfum sem gera yrði til hæfni forstjóra B. Var  hvorki talið að ákvörðun ráðherra hefði verið tekin á grundvelli ómálefnalegra  sjónarmiða né að meðferð ráðuneytisins við undirbúning ákvörðunarinnar hefði  verið í andstöðu við lög. Var hinn áfrýjaði dómur staðfestur um sýknu Í af  öllum kröfum A.
+
+
+Heimild: https://island.is/domar/g-2932f190-bc47-4fc8-b1e1-7e34b8c66564
