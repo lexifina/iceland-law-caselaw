@@ -1,0 +1,7 @@
+Mál nr. 284/2023, Landsréttur, dómur 2024-03-08.
+
+Efnisorð: Bifreiðar, Endurkrafa, Stórkostlegt gáleysi, Vátrygging
+
+Reifun: A höfðaði mál gegn VÍ  hf. og krafðist endurgreiðslu fjárhæða sem VÍ hf. hafði endurkrafið hann um á  grundvelli 2. mgr. 19. gr. laga nr. 30/2019 um ökutækjatryggingar og skilmála  sem gilda um kaskótryggingar ökutækja hjá VÍ hf. Óumdeilt var í málinu að A varð  valdur að umferðarslysi þegar hann ók aftan á röð bifreiða, en að meðtaldri  bifreið A urðu fjórar bifreiðir fyrir skemmdum. Ágreiningur málsaðila laut að  því hvort stefndi hefði sýnt af sér stórkostlegt gáleysi í skilningi  framangreindra ákvæða er hann varð valdur að framangreindu umferðarslysi. Í  dómi Landsréttar þótti sannað að A hefði ekið á eða yfir leyfðum hámarkshraða  og allt of hratt miðað við aðstæður en á sama tíma beint allri athygli sinni að  farsíma sínum. Hefði A þannig ekki gætt að sér og ekki fylgst með umferð  framundan. Akstur hans hefði verið háskalegur þar sem fram undan hefðu verið  þrenn gatnamót með stuttu millibili og umferð mikil. Hefði hann þannig ekki  gætt að varúðarreglum 1. mgr. og c-liðar 2. mgr. 36. gr. umferðarlaga. Þá var hann  talinn með notkun á farsíma við akstur brotið gegn 1. mgr. 57. gr. sömu laga.  Var þessi háttsemi metin A til stórkostlegs gáleysis og hefði VÍ hf. þar með  öðlast endurkröfurétt á hendur A, sbr. 2. mgr. 19. gr. laga nr. 30/2019 um  ökutækjatryggingar. Var VÍ hf. sýknað af kröfum A.
+
+Heimild: https://island.is/domar/g-15542f58-3d9b-4857-a06f-18bde6872804
