@@ -4,698 +4,6 @@ dánarbúi Jóhannesar Reynissonar, Ásdísi Runólfsdóttur og Sólveigu Þóru
 
 LANDSRÉTTUR
 
-Dómur fimmtudaginn 5. júní 2025.
-
-Mál nr. 767/2022:
-
-Jóhann Kristján Arnarson,
-
-Berglind Kristjánsdóttir og
-
-(Ingvi Hrafn Óskarsson lögmaður)
-
-Reykjanesbær
-
-(Eva Halldórsdóttir lögmaður)
-
-gegn
-
-dánarbúi Jóhannesar Reynissonar,
-
-Ásdísi Runólfsdóttur og
-
-Sólveigu Þóru Jóhannesdóttur
-
-(Einar Gautur Steingrímsson lögmaður)
-
-Lykilorð
-
-Fasteign. Fasteignakaup. Galli. Sprangkrafa. Matsgerð. Gjafsókn.
-
-Útdráttur
-
-JR, Á og S höfðuðu mál á hendur JA, B, R, K, G og I og kröfðust skaðabóta óskipt úr
-
-þeirra hendi vegna ýmissa galla sem þau töldu vera á fasteign þeirra. Fasteignina
-
-höfðu JR, Á og S keypt af K og G, sem höfðu keypt eignina af JA og B, sem jafnframt
-
-höfðu byggt hana. Krafa JR, Á og S á hendur K og G var byggð á hlutlægri ábyrgð
-
-þeirra sem seljenda fasteignarinnar en krafan á hendur JA og B var sprangkrafa og
-
-var reist á því að þau hefðu byggt eignina. Krafa JR, Á og S á hendur R var reist á
-
-ætluðum saknæmum og ólögmætum aðgerðum eða aðgerðarleysi starfsmanna R.
-
-Krafa JR, Á og S á hendur I var byggð á ábyrgð hans sem byggingarstjóra
-
-fasteignarinnar. Fjárhæð kröfu JR, Á og S á hendur öllum stefndu var byggð á
-
-matsgerð dómkvadds matsmanns. Með dómi héraðsdóms var I sýknaður af kröfum
-
-JR, Á og S, en kröfur þeirra á hendur öðrum stefndu voru teknar til greina. JA, B og
-
-R áfrýjuðu málinu til Landsréttar og kröfðust sýknu af kröfum JR, Á og S. R bar því
-
-meðal annars við að ætlaðar kröfur JR, Á og S á hendur honum væru fyrndar. Í dómi
-
-Landsréttar var vísað til þess að byggingarframkvæmdir við fasteignina hófust á
-
-árinu 2007. Flest þeirra ætluðu brota R hafi átt sér stað á því ári og því í tíð laga nr.
-
-14/1905 um fyrningu skulda og annarra kröfuréttinda. Um þá ætluðu saknæmu og
-
-ólögmætu háttsemi R að skrá fasteignina á byggingarstig 7 á haustmánuðum 2016
-
-yrði á hinn bóginn litið til laga nr. 150/2007 um fyrningu kröfuréttinda. Rétturinn
-
-taldi ekki unnt að líta svo á að þessi skráning byggingarstigs hefði verið framkvæmd
-
-í slíku samhengi við atvik á árinu 2007 að unnt væri að leggja til grundvallar að fyrst
-
-eftir eða við fyrrgreint tímamark hafi ætluðum brotum R verið hætt. Var talið að
-
-skaðabótakröfur JR, Á og S á hendur R vegna ætlaðra brota hans á árinu 2007 hefðu
-
-verið fyrndar er málið var höfðað í febrúar 2022. Landsréttur komst að þeirri
-
-2
-
-niðurstöðu að JR, Á og S hefðu, þegar við kaup á fasteigninni í október 2016, mátt
-
-gera ráð fyrir því að hún væri á þeim tíma skráð á byggingarstig 4. Vitneskja þeirra
-
-um skráð byggingarstig þegar við kaup á henni hafi gefið þeim ríkt tilefni til að kynna
-
-sér hvað þar lægi að baki og einnig að afla sér upplýsinga um ástand fasteignarinnar.
-
-Var því talið að skaðabótakröfur JR, Á og S vegna ætlaðra brota hans á árinu 2016
-
-hefðu verið fyrndar við höfðun málsins. Í dómi Landsréttar var talið að JR, Á og S
-
-hefði verið heimilt að hafa uppi kröfu á hendur bæði seljendum og byggjendum
-
-fasteignarinnar á grundvelli heimildar í 45. gr. laga nr. 40/2002 um fasteignakaup.
-
-Talið var sannað með matsgerð dómkvadds matsmanns að tilteknir gallar væru á
-
-fasteigninni og að JA og B bæru skaðabótaábyrgð á tilgreindum hluta gallanna. Voru
-
-JA og B dæmd til að greiða JR, Á og S 10.761.542 krónur ásamt tilgreindum
-
-dráttarvöxtum og málskostnaði en R var sýknaður af kröfum JR, Á og S.
-
-Dómur Landsréttar
-
-Mál þetta dæma landsréttardómararnir Arnfríður Einarsdóttir og Ásgerður
-
-Ragnarsdóttir og Hjalti Sigmundsson byggingatæknifræðingur.
-
-Málsmeðferð og dómkröfur aðila
-
-1 Áfrýjandi, Reykjanesbær, skaut málinu til Landsréttar 4. desember 2022 en
-
-áfrýjendur, Jóhann Kristján Arnarson og Berglind Kristjánsdóttir, skutu málinu til
-
-réttarins 6. sama mánaðar. Áfrýjað er dómi Héraðsdóms Reykjaness 9. nóvember
-
-2022 í málinu nr. E-470/2022.
-
-2 Áfrýjandi, Reykjanesbær, krefst sýknu af kröfum stefndu en til vara að kröfur þeirra
-
-verði lækkaðar. Þá krefst áfrýjandi málskostnaðar í héraði og fyrir Landsrétti.
-
-3 Áfrýjendur, Jóhann Kristján Arnarson og Berglind Kristjánsdóttir, krefjast sýknu af
-
-kröfum stefndu en til vara að kröfur stefndu verði lækkaðar. Þá krefjast áfrýjendur
-
-málskostnaðar í héraði og fyrir Landsrétti.
-
-4 Stefndu krefjast staðfestingar hins áfrýjaða dóms og málskostnaðar fyrir Landsrétti
-
-eins og málið væri ekki gjafsóknarmál.
-
-5 Málið var áður dæmt í Landsrétti 8. mars 2024 en með dómi Hæstaréttar 29. janúar
-
-2025 í máli nr. 32/2024 var dómurinn ómerktur og málinu vísað aftur til Landsréttar
-
-til löglegrar meðferðar.
-
-Málsatvik og sönnunarfærsla
-
-6 Málavöxtum er lýst í hinum áfrýjaða dómi og þar er jafnframt gerð grein fyrir
-
-málsástæðum aðila. Svo sem þar er lýst byggðu áfrýjendur, Jóhann Kristján Arnarson
-
-og Berglind Kristjánsdóttir, hús að Vallarási 15 í Reykjanesbæ á árinu 2007 en
-
-umsókn um byggingarleyfi er undirrituð af Jóhanni Kristjáni 24. apríl 2007.
-
-Ingibjartur Jóhannesson undirritaði umsókn um byggingarstjóraleyfi 5. júní sama ár.
-
-Kristvina Magnúsdóttir og Guðmundur Pétur Meekosha keyptu fasteignina af
-
-3
-
-áfrýjendum, Jóhanni Kristjáni og Berglindi, með kaupsamningi 3. september 2008 og
-
-fór afhending hennar fram 1. sama mánaðar. Samkvæmt efni kaupsamningsins kynntu
-
-kaupendur og seljendur sér bæði skilalýsingu seljenda og söluyfirlit nefndrar
-
-fasteignasölu og er þar sérstaklega tekið fram að litið sé á þessi skjöl sem hluta af
-
-kaupsamningnum. Söluyfirlitið liggur ekki frammi í málinu en samkvæmt
-
-skilalýsingunni var eignin afhent fullbúin að utan og er þar gerð nánari grein fyrir því
-
-hvað í því fólst. Meðal annars er þar lýst frágangi þaks og loftunar. Um lóðina segir
-
-að henni sé skilað grófjafnaðri með steyptri stétt baka til en súla, sem þar sé undir
-
-skyggni, sé flísalögð.
-
-7 Með kaupsamningi 28. október 2016 keyptu Jóhannes Reynisson og stefndu, Ásdís
-
-Runólfsdóttir og Sólveig Þóra Jóhannesdóttir, fasteignina af þeim Kristvinu og
-
-Guðmundi Pétri. Samkvæmt kaupsamningnum höfðu kaupendur kynnt sér áritað
-
-söluyfirlit fasteignasölunnar og er tekið fram í samningnum að yfirlitið skoðist sem
-
-hluti af honum.
-
-8 Í söluyfirlitinu er fylgdi kaupsamningnum 28. október 2016 er kafli með yfirskriftinni
-
-„Gallar“ þar sem gert er ráð fyrir því að fram komi upplýsingar um fyrirhugaðar
-
-framkvæmdir, lóðarréttindi eða kvaðir og byggingarstig samkvæmt Þjóðskrá Íslands.
-
-Að því er varðar byggingarstig er þar skráð: „4 – fokheld bygging. Matsstig samkv.
-
-Þjóðskrá Íslands 7. (Fullg. notaein.)“. Að öðru leyti er ekki gerð grein fyrir
-
-upplýsingum sem gætu samkvæmt framangreindu fallið undir þennan kafla
-
-söluyfirlitsins. Samkvæmt framlögðu yfirliti úr fasteignaskrá Þjóðskrár Íslands, sem
-
-dagsett er 9. nóvember 2016, var skráningin á sama veg þannig að fasteignin var þann
-
-dag sögð vera á byggingarstigi 4 en matsstigi 7. Á hinn bóginn er tilgreint á
-
-veðbandayfirliti frá Þjóðskrá Íslands 19. október sama ár að byggingarstig eignarinnar
-
-sé „7: Fullg. notaein.“
-
-9 Til sönnunar um ástand hússins að Vallarási 15 öfluðu stefndu matsgerðar dómkvadds
-
-matsmanns 15. nóvember 2021 og er efni hennar og niðurstöðum lýst í hinum áfrýjaða
-
-dómi. Samkvæmt matsbeiðni var lagt fyrir matsmanninn að meta hvort staðið hefði
-
-verið að byggingu fasteignarinnar að Vallarási 15 með ófullnægjandi hætti og hvort
-
-það hefði haft áhrif til hins verra á ástand hennar, hvort eigninni væri á einhvern hátt
-
-áfátt miðað við almennar kröfur til gæða og búnaðar sambærilegra eigna en einnig
-
-hvort raki og mygla væru í eigninni og þá hvar slíkt kæmi fram. Sé spurningunum
-
-svarað játandi, er farið fram á að matsmaður meti hverjar séu orsakir vandans, hvað
-
-þurfi að gera til að bæta úr þannig að örugglega sé komist fyrir hann og hvað slíkar
-
-aðgerðir muni kosta sem og að metinn kostnaður verði sundurliðaður.
-
-10 Helstu niðurstöður matsgerðarinnar eru þær að hönnun hússins hafi verið
-
-ófullnægjandi þar sem nauðsynlegt hefði verið að gera fullnægjandi deiliteikningar en
-
-þær vanti með öllu, auk þess sem takmarkaðar upplýsingar sé að finna í
-
-aðaluppdráttum sem varði ýmis „frágangs-deili“ í húsinu. Þá vanti flasningar á
-
-verulegan hluta þakbrúna hússins, frágangur sé ófullnægjandi við skorstein þar sem
-
-4
-
-þétting við þakflöt sé ábótavant og loftun þaks og útveggja sé ábótavant sem og
-
-frágangi þéttinga eða samskeyta með gluggum og útveggjum. Jafnframt sé frágangur
-
-á botnsstykki/krossviði neðst í útveggjum rangur og ófullnægjandi. Þá sé
-
-yfirborðsfrágangur lóðar of hár og hellur nái upp á krossviðarklæðningu sem valdi því
-
-að bleyta liggi stöðugt upp að klæðningu útveggja. Regnvatnslagnir hafi verið lagðar
-
-öfugar eða á hvolfi og virki þess vegna ekki rétt. Jafnframt séu verulegar skemmdir
-
-vegna leka eða raka greinilegar inni í húsinu, meðal annars í stofu/alrými og
-
-hjónaálmu, auk þess sem gólfefni hafi víða af sömu sökum losnað. Loks er því lýst í
-
-matsgerðinni að gerð hafi verið myglugreining á tveimur sýnum úr húsinu sem leitt
-
-hafi í ljós að þar væri mygla. Í hinum áfrýjaða dómi er gerð grein fyrir umfjöllun
-
-matsmanns um kostnaðarmat vegna þeirra ágalla á húsinu sem tilgreindir eru í
-
-matsgerð.
-
-11 Mál þetta var upphaflega höfðað af Jóhannesi Reynissyni, Ásdísi Runólfsdóttur og
-
-Sólveigu Þóru Jóhannesdóttur gegn áfrýjendum og Kristvinu Magnúsdóttur,
-
-Guðmundi Pétri Meekosha og Ingibjarti Jóhannessyni. Fram er komið að Jóhannes
-
-Reynisson lést eftir að málið var höfðað í héraði og hefur dánarbú hans tekið við aðild
-
-að málinu í hans stað.
-
-12 Með hinum áfrýjaða dómi var Ingibjartur Jóhannesson sýknaður af kröfum stefndu en
-
-áfrýjendur sem og Kristvina Magnúsdóttir og Guðmundur Pétur Meekosha dæmd til
-
-að greiða óskipt bætur til stefndu að fjárhæð 40.807.690 krónur með nánar tilgreindum
-
-dráttarvöxtum, auk málskostnaðar. Svo sem áður er gerð grein fyrir krefjast stefndu
-
-staðfestingar hins áfrýjaða dóms og una því niðurstöðu hans um sýknu Ingibjarts. Þá
-
-hafa Kristvina og Guðmundur Pétur ekki áfrýjað héraðsdómi fyrir sitt leyti. Kemur
-
-niðurstaða héraðsdóms að því er varðar skaðabótaábyrgð Ingibjarts, Kristvinu og
-
-Guðmundar Péturs og málskostnað því ekki til endurskoðunar fyrir Landsrétti.
-
-Niðurstaða
-
-Krafa stefndu á hendur áfrýjanda Reykjanesbæ
-
-13 Svo sem hér að framan er rakið kemur fram í kaupsamningi 28. október 2016 milli
-
-Jóhannesar Reynissonar og stefndu, Ásdísar Runólfsdóttur og Sólveigar Þóru
-
-Jóhannesdóttur, sem kaupenda fasteignarinnar að Vallarási 15 í Reykjanesbæ, og
-
-Kristvinu Magnúsdóttur og Guðmundar Péturs Meekosha, sem seljenda eignarinnar,
-
-að kaupendur hafi kynnt sér og áritað söluyfirlit fasteignasölunnar sem teljist vera
-
-hluti af samningnum. Í söluyfirlitinu segir að fasteignin sé á byggingarstigi 4 eða
-
-fokheld bygging en á matsstigi 7 samkvæmt Þjóðskrá Íslands. Þá ber yfirlit úr
-
-fasteignaskrá Þjóðskrár Íslands 9. nóvember 2016 með sér að fasteignin hafi þann dag
-
-verið á byggingarstigi 4 en matsstigi 7. Að því gættu að söluyfirlitið var samkvæmt
-
-efni kaupsamningsins hluti af honum og ber jafnframt með sér að efni þess hafi verið
-
-kunnugt kaupendum, verður að leggja til grundvallar við úrlausn málsins að
-
-kaupendur hafi mátt gera ráð fyrir að fasteignin væri á byggingarstigi 4 þegar kaupin
-
-5
-
-voru gerð. Þykir ekki breyta þeirri niðurstöðu þótt lýsing byggingarstigs í
-
-veðbandayfirliti hafi verið á annan veg.
-
-14 Svo sem greinir í hinum áfrýjaða dómi er bótakrafa stefndu á hendur áfrýjanda reist á
-
-almennri skaðabótareglu utan samninga og almennum reglum skaðabótaréttarins um
-
-bótaábyrgð hins opinbera á því sem stefndu telja vera saknæmar og ólögmætar
-
-aðgerðir eða aðgerðarleysi starfsmanna sveitarfélagsins. Að mati stefndu sé beint
-
-orsakasamband milli aðgerða og aðgerðarleysis áfrýjanda sem hafi leitt til tjóns
-
-stefndu. Í hinum áfrýjaða dómi er gerð nánari grein fyrir málsástæðum stefndu og
-
-þeim ætluðu brotum starfsmanna sveitarfélagsins sem stefndu telja að hafi valdið
-
-þeim tjóni. Af hálfu stefndu er byggt á því að þeir hafi sýnt fram á tjón sitt með
-
-matsgerð dómkvadds matsmanns sem áður hefur verið gerð grein fyrir.
-
-15 Af hálfu áfrýjanda er krafist sýknu af kröfum stefndu en til vara að kröfur þeirra verði
-
-lækkaðar. Eins og gerð er grein fyrir í hinum áfrýjaða dómi byggir áfrýjandi kröfur
-
-sínar á því að hann geti sem stjórnvald með lögbundið eftirlitshlutverk ekki borið
-
-skaðabótaábyrgð á tjóni vegna galla á fasteign stefndu sökum vanrækslu eða mistaka
-
-fagaðila og annarra sem komið hafi að hönnun og byggingu hússins. Þá sé ósannað að
-
-tjón stefndu verði rakið til saknæmra og ólögmætra athafna eða athafnaleysis
-
-áfrýjanda eða starfsmanna hans. Óháð sönnun um ætlaða saknæma og ólögmæta
-
-háttsemi hans, sé ósannað að tjónið sé sennileg afleiðing af þeirri háttsemi sem og að
-
-orsakatengsl séu milli tjóns stefndu og bótaskyldra athafna eða athafnaleysis hans.
-
-Áfrýjandi byggir jafnframt á því að krafa stefndu sé fallin niður vegna fyrningar eða
-
-tómlætis þeirra. Loks vísar áfrýjandi til sjónarmiða um eigin sök stefndu.
-
-16 Í málinu liggur fyrir að byggingarframkvæmdir við Vallarás 15 hófust á árinu 2007.
-
-Svo sem greinir í hinum áfrýjaða dómi áttu flest þeirra ætluðu brota áfrýjanda, sem
-
-stefndu reisa bótakröfur sínar á, sér stað á því ári og því í tíð laga nr. 14/1905 um
-
-fyrningu skulda og annarra kröfuréttinda. Um þá ætluðu saknæmu og ólögmætu
-
-háttsemi áfrýjanda að skrá fasteignina á byggingarstig 7 á haustmánuðum 2016 verður
-
-á hinn bóginn litið til ákvæða laga nr. 150/2007 um fyrningu kröfuréttinda sem tóku
-
-gildi 1. janúar 2008, sbr. 28. gr. laganna.
-
-17 Ekki verður litið svo á að skráning fasteignarinnar á byggingarstig 7 á haustmánuðum
-
-2016 hafi verið framkvæmd í slíku samhengi við atvik þau á árinu 2007, sem stefndu
-
-telja áfrýjanda bera skaðabótaábyrgð á, að unnt sé að leggja til grundvallar við úrlausn
-
-málsins að fyrst eftir eða við fyrrgreint tímamark hafi ætluðum brotum áfrýjanda verið
-
-hætt. Fyrir liggur að Kristvina og Guðmundur Pétur, sem keyptu fasteignina af
-
-áfrýjendum, Jóhanni Kristjáni og Berglindi, bjuggu í húsinu um árabil. Verður ekki
-
-annað ráðið en að með breytingu á skráningu byggingarstigs á árinu 2016 hafi verið
-
-um leiðréttingu skráningar að ræða, óháða þeirri háttsemi áfrýjanda á árinu 2007 sem
-
-stefndu telja saknæma og ólögmæta. Skortur á gerð úttekta þykir ekki fá breytt þeirri
-
-niðurstöðu en fallast verður á þá ályktun hins áfrýjaða dóms að ekki hvíli
-
-6
-
-frumkvæðisskylda á byggingarfulltrúa sveitarfélags um gerð áfangaúttekta eða
-
-lokaúttektar á fasteignum.
-
-18 Samkvæmt 4. gr. laga nr. 14/1905 fyrnast skaðabótakröfur á 10 árum og telst
-
-fyrningarfrestur frá þeim degi þegar krafa verður gjaldkræf, sbr. 5. gr. laganna. Fallist
-
-er á það með héraðsdómi að miða skuli við að skaðabótakrafa stofnist þegar bótaskyld
-
-háttsemi á sér stað og að gjalddagi kröfu miðist við sama tímamark. Samkvæmt öllu
-
-framangreindu verður því að fallast á það með áfrýjanda, að skaðabótakröfur stefndu
-
-vegna ætlaðra brota hans á árinu 2007 hafi verið fyrndar þegar málið var höfðað á
-
-hendur honum 10. febrúar 2022.
-
-19 Í 1. mgr. 9. gr. laga nr. 150/2007 segir að krafa um skaðabætur fyrnist á fjórum árum
-
-frá þeim degi er tjónþoli fær nauðsynlegar upplýsingar um tjónið og þann sem ábyrgð
-
-ber á því eða beri að afla sér slíkra upplýsinga. Hér að framan hefur verið komist að
-
-þeirri niðurstöðu að leggja beri til grundvallar að stefndu hafi, þegar við kaup á
-
-fasteigninni í október 2016, mátt gera ráð fyrir því að hún væri á þeim tíma skráð á
-
-byggingarstig 4. Svo sem áður segir bera gögn málsins með sér að breyting á
-
-skráningu byggingarstigs úr 4 í 7 hafi átt sér stað í nóvember sama ár og því eftir að
-
-kaupsamningur var gerður. Vitneskja stefndu um skráð byggingarstig fasteignarinnar
-
-þegar við kaup á henni gaf þeim ríkt tilefni til að kynna sér hvað þar lægi að baki og
-
-einnig til að afla sér upplýsinga um ástand fasteignarinnar, teldu þau slíka skráningu
-
-vera ákvörðunarástæðu fyrir kaupunum eða að hún væri röng og ólögmæt. Að þessu
-
-gættu verður að fallast á það með áfrýjanda að skaðabótakröfur stefndu vegna ætlaðra
-
-brota hans á árinu 2016 vegna skráningar á byggingarstigi fasteignarinnar hafi verið
-
-fyrndar þegar málið var höfðað á hendur honum.
-
-20 Vísun stefndu til 7. gr. laga nr. 14/1905 getur engu um þetta breytt. Í lagaákvæðinu
-
-segir að ef skuldari dregur sviksamlega dul á, eða vanrækir að skýra frá atvikum, er
-
-krafan byggist á, eða veldur því, að hún verður gjaldkræf, og skuldaranum bar skylda
-
-til að segja frá, þá fyrnist skuldin ekki, hvað sem öðru líður, fyrr en fjögur ár eru liðin
-
-frá þeim degi, er kröfueigandinn fékk vitneskju um þessi atvik, eða eitt ár er liðið frá
-
-dánardegi skuldunauts. Um rökstuðning fyrir þessu vísuðu stefndu við munnlegan
-
-málflutning fyrir Landsrétti til skjals með yfirskriftinni: „Yfirlit yfir helstu
-
-málsástæður í héraðsdómsmálinu nr. E-470/2022 Jóhannes Reynisson o.fl. gegn
-
-Reykjanesbæ o.fl.“ sem lagt var fram í héraði. Þar er vikið að atriðum sem stefndu
-
-telja að leiði til þess að háttsemi áfrýjanda verði metin honum til sakar. Þá kemur þar
-
-fram að fyrningarfrestur gagnvart meðal annars áfrýjanda hafi ekki byrjað að líða fyrr
-
-en mat dómkvadds matsmanns lá fyrir og að þetta gildi um „þá verknaði, óbeint
-
-athafnaleysi og hreint athafnaleysi“ sem hafi átt sér stað fyrir 1. janúar 2008, þótt
-
-tjónsatburður hafi átt sér stað síðar. Hvað sem þessu líður hafa stefndu ekki fært fram
-
-haldbær rök fyrir því að háttsemi áfrýjanda hafi verið sviksamleg eða að öðru leyti
-
-slík að ákvæði framangreindrar 7. gr. eigi við í málinu og hafi þýðingu við mat á því
-
-hvort krafa stefndu sé fyrnd.
-
-7
-
-21 Með vísan til framangreindrar niðurstöðu er skaðabótakrafa stefndu á hendur
-
-áfrýjanda fyrnd og verður hann þegar af þeirri ástæðu sýknaður af kröfum stefndu. Að
-
-því gættu eru engin efni til að fjalla frekar um málsástæður þessara málsaðila.
-
-Krafa stefndu á hendur áfrýjendum Jóhanni Kristjáni og Berglindi
-
-22 Svo sem fram kemur í hinum áfrýjaða dómi beina stefndu kröfum sínum að
-
-áfrýjendum á grundvelli heimildar í 45. gr. laga nr. 40/2002 um fasteignakaup. Eins
-
-og rakið er í héraðsdómi er kaupanda samkvæmt lagaákvæðinu heimilt að beina kröfu
-
-vegna galla að fyrri eiganda eða öðrum fyrri samningsaðila í sama mæli og seljandi
-
-gæti haft uppi slíka kröfu og er þá um að ræða sprangkröfu, eins og hún er nefnd í
-
-athugasemdum með frumvarpi því er varð að lögum nr. 40/2002. Við þær aðstæður
-
-gengur kaupandinn inn í réttarstöðu seljandans og er þá skilyrði að hinn síðarnefndi
-
-hafi í reynd öðlast kröfu vegna galla á hendur fyrri eiganda, sbr. til hliðsjónar dóm
-
-Hæstaréttar 24. maí 2018 í máli nr. 543/2017. Þá er það skilyrði að kaupandi tilkynni
-
-viðkomandi aðila um kröfuna innan þess frests sem gildir um sömu kröfu á hendur
-
-seljanda og í síðasta lagi innan þess frests sem gildir í réttarsambandi seljanda og fyrri
-
-samningsaðila, sbr. 2. mgr. 45. gr. laga nr. 40/2002.
-
-23 Í 45. gr. laga nr. 40/2002 er ekki tekið fram berum orðum að kaupandi fasteignar geti,
-
-að öðrum skilyrðum 1. mgr. lagaákvæðisins uppfylltum, gert kröfu á hendur bæði fyrri
-
-eiganda og seljanda óskipt vegna sama gallans. Í athugasemdum við ákvæðið í
-
-frumvarpi sem varð að lögum nr. 40/2002 er ekki heldur tekið afdráttarlaust af skarið
-
-hvað þetta álitaefni varðar. Þar kemur fram að í reglum greinarinnar felist lögbundið
-
-framsal kröfu frá seljanda til kaupanda. Þá er því jafnframt lýst að framsalshafinn,
-
-kaupandinn, geti aldrei öðlast meiri rétt en framseljandi og að fyrri seljandi eða annar
-
-samningsaðili geti ekki borið ríkari skyldur en hann hefði borið gagnvart viðsemjanda
-
-sínum. Kaupandinn geti því í raun ekki sett fram sína eigin kröfu á hendur fyrri
-
-eiganda eða öðrum fyrri samningsaðila, því hann þurfi að sæta þeim takmörkunum
-
-sem ekki sé víst að hafi átt við um kröfu hans á hendur seljanda. Þá segir að krafa
-
-kaupanda á hendur viðsemjendum seljanda sé hin sama og seljandi hefði átt, hvorki
-
-rýmri né þrengri.
-
-24 Á hinn bóginn segir einnig í athugasemdum með frumvarpinu að ákvæði 45. gr. um
-
-sprangkröfu gangi lengra en ólögfestar reglur í fasteignakaupum hafi heimilað fram
-
-að lögfestingu lagaákvæðisins. Réttur kaupanda aukist því verulega og réttarstaða
-
-hans batni. Um sé að ræða réttarbót fyrir kaupanda þar eð hann þurfi ekki að sæta
-
-þeirri meginreglu að eiga einvörðungu kröfu á hendur viðsemjanda sínum. Þó sé ekki
-
-gengið svo langt með lögfestingu lagaákvæðisins að auka við skyldur fyrri eiganda
-
-eða annarra fyrri samningsaðila.
-
-25 Í ljósi þess, sem hér að framan hefur verið rakið um þann tilgang með lögfestingu 45.
-
-gr. laga nr. 40/2002 um sprangkröfu að auka rétt kaupanda og bæta réttarstöðu hans,
-
-en að öðru leyti með vísan til forsendna hins áfrýjaða dóms, verður fallist á þá
-
-niðurstöðu hans að stefndu hafi, með stoð í framangreindu lagaákvæði, verið heimilt
-
-8
-
-að hafa uppi kröfur á hendur áfrýjendum. Þá verður með vísan til forsendna hins
-
-áfrýjaða dóms jafnframt staðfest sú niðurstaða hans að hafna beri málsástæðum
-
-áfrýjenda sem lúta að því að stefndu hafi ekki tilkynnt þeim um galla á fasteigninni
-
-innan lögbundins tímafrests hverju sinni eða sýnt af sér tómlæti eftir að þau urðu vör
-
-við gallana. Með sömu rökum verður einnig staðfest sú niðurstaða héraðsdóms að
-
-kröfur stefndu á hendur áfrýjendum séu ófyrndar.
-
-26 Hér að framan er gerð grein fyrir helstu niðurstöðum matsgerðar dómkvadds
-
-matsmanns um galla á fasteigninni að Vallarási 15. Matsgerðinni hefur ekki verið
-
-hnekkt og verður hún því lögð til grundvallar við úrlausn málsins. Með vísan til
-
-forsendna hins áfrýjaða dóms verður fallist á að áfrýjendur, Jóhann Kristján og
-
-Berglind, beri skaðabótaábyrgð samkvæmt þeim ákvæðum laga nr. 40/2002 sem þar
-
-er vísað til, á tilteknum göllum á fasteigninni sem leiddir hafa verið í ljós með
-
-framlagðri matsgerð svo sem nánar verður vikið að.
-
-27 Fyrir liggur að þegar Guðmundur Pétur og Kristvina keyptu fasteignina af áfrýjendum
-
-var hún enn á byggingarstigi 4. Höfðu hin fyrrnefndu umsjón með yfirborðsfrágangi
-
-lóðarinnar. Samkvæmt matsgerð er meginskýringu á ástandi útveggja að rekja til þess
-
-hvernig yfirborðsfrágangi var háttað. Báru áfrýjendur ekki ábyrgð á þeirri framkvæmd
-
-og verður þeim því ekki gert að greiða bætur vegna tjóns sem af þessu leiðir. Að virtri
-
-matsgerð og kostnaðarmati telur rétturinn, sem skipaður er sérfróðum
-
-meðdómsmanni, að leggja verði til grundvallar að tjón á veggjum og gólfum verði
-
-rakið til áðurgreinds yfirborðsfrágangs. Þar undir falla kostnaðarliðir 2.0 og 4.0 í
-
-matsgerð, að undanskildum kostnaði að fjárhæð 704.000 krónur vegna einangrunar
-
-þaks, rakavarnar, raflagnagrindar og plötuklæðningar í hjónaálmu. Samkvæmt því
-
-nemur kostnaður vegna þess tjóns sem rakinn verður til yfirborðsfrágangs samtals
-
-32.696.499 krónum. Eftir standa þá kostnaðarliðir 1.0 og 3.0 að fjárhæð samtals
-
-9.763.000 krónur, auk fyrrgreindra 704.000 króna, sem áfrýjendur bera
-
-skaðabótaábyrgð á. Þá verður að líta svo á að kostnaður vegna vinnupalla og varna
-
-sem og við hönnun og eftirlit samkvæmt kostnaðarliðum 5.0 og 6.0 falli til vegna
-
-úrbóta sem bæði áfrýjendur og fyrri eigendur bera ábyrgð á. Þykir rétt að sá kostnaður
-
-skiptist til helminga og nemur hlutur áfrýjenda því 1.650.000 krónum. Samtals bera
-
-áfrýjendur því ábyrgð á tjóni stefndu sem nemur 12.117.000 krónum. Svo sem greinir
-
-í hinum áfrýjaða dómi áttu stefndu kost á endurgreiðslu 100% virðisaukaskatts af
-
-vinnu á verkstað er mál þetta var höfðað. Að því gættu ber að draga 1.355.458 krónur
-
-frá 12.117.000 krónum.
-
-28 Í ljósi alls framangreinds verður áfrýjendum, Jóhanni Kristjáni Arnarsyni og Berglindi
-
-Kristjánsdóttur, gert að greiða stefndu skaðabætur að fjárhæð 10.761.542 krónur
-
-óskipt með stefndu í héraði, Guðmundi Pétri Meekosha og Kristvinu Magnúsdóttur,
-
-með dráttarvöxtum samkvæmt 1. mgr. 6. gr. laga nr. 38/2001 um vexti og
-
-verðtryggingu frá 1. janúar 2022 til greiðsludags.
-
-9
-
-29 Rétt þykir að málskostnaður milli áfrýjandans Reykjanesbæjar og stefndu í héraði og
-
-fyrir Landsrétti falli niður, sbr. 3. mgr. 130. gr. laga nr. 91/1991 um meðferð
-
-einkamála. Áfrýjendum, Jóhanni Kristjáni og Berglindi, verður gert að greiða stefndu
-
-málskostnað að hluta í héraði óskipt með stefndu í héraði, Guðmundi Pétri og
-
-Kristvinu, með þeim hætti sem greinir í dómsorði. Þá verður þessum áfrýjendum gert
-
-að greiða óskipt stefndu hluta málskostnaðar fyrir Landsrétti, sem rennur í ríkissjóð,
-
-eins og í dómsorði greinir.
-
-30 Stefndu njóta gjafsóknar fyrir Landsrétti, sbr. gjafsóknarleyfi 23. janúar 2024, og fer
-
-um gjafsóknarkostnað þeirra eins og í dómsorði greinir.
-
-Dómsorð:
-
-Áfrýjandi, Reykjanesbær, er sýkn af kröfum stefndu, dánarbús Jóhannesar
-
-Reynissonar, Ásdísar Runólfsdóttur og Sólveigar Þóru Jóhannesdóttur.
-
-Áfrýjendur, Jóhann Kristján Arnarson og Berglind Kristjánsdóttir, greiði stefndu
-
-óskipt með stefndu í héraði, Guðmundi Pétri Meekosha og Kristvinu Magnúsdóttur
-
-10.761.542 krónur með dráttarvöxtum samkvæmt 1. mgr. 6. gr. laga nr. 38/2001 um
-
-vexti og verðtryggingu frá 1. janúar 2022 til greiðsludags.
-
-Málskostnaður milli áfrýjanda, Reykjanesbæjar, og stefndu í héraði og fyrir Landsrétti
-
-fellur niður.
-
-Áfrýjendur, Jóhann Kristján og Berglind, greiði stefndu óskipt með stefndu í héraði,
-
-Guðmundi Pétri og Kristvinu, 1.600.000 krónur í málskostnað í héraði. Þessir
-
-áfrýjendur greiði óskipt 300.000 krónur í málskostnað fyrir Landsrétti sem renna í
-
-ríkissjóð.
-
-Allur gjafsóknarkostnaður stefndu fyrir Landsrétti greiðist úr ríkissjóði, þar með talin
-
-þóknun lögmanns þeirra, Einars Gauts Steingrímssonar lögmanns, 900.000 krónur.
-
-10
-
-LANDSRÉTTUR
-
 Dómur föstudaginn 8. mars 2024.
 
 Mál nr. 767/2022:
@@ -772,7 +80,7 @@ eftir eða við fyrrgreint tímamark hafi ætluðum brotum R verið hætt. Var t
 
 skaðabótakröfur JR, Á og S á hendur R vegna ætlaðra brota hans á árinu 2007 hefðu
 
-11
+2
 
 verið fyrndar er málið var höfðað í febrúar 2022. Landsréttur komst að þeirri
 
@@ -850,7 +158,7 @@ kaupendur og seljendur sér bæði skilalýsingu seljenda og söluyfirlit nefndr
 
 fasteignasölu og er þar sérstaklega tekið fram að litið sé á þessi skjöl sem hluta af
 
-12
+3
 
 kaupsamningnum. Söluyfirlitið liggur ekki frammi í málinu en samkvæmt
 
@@ -932,7 +240,7 @@ frágangi þéttinga eða samskeyta með gluggum og útveggjum. Jafnframt sé fr
 
 yfirborðsfrágangur lóðar of hár og hellur nái upp á krossviðarklæðningu sem valdi því
 
-13
+4
 
 að bleyta liggi stöðugt upp að klæðningu útveggja. Regnvatnslagnir hafi verið lagðar
 
@@ -1014,7 +322,7 @@ almennri skaðabótareglu utan samninga og almennum reglum skaðabótaréttarins
 
 bótaábyrgð hins opinbera á því sem stefndu telja vera saknæmar og ólögmætar
 
-14
+5
 
 aðgerðir eða aðgerðarleysi starfsmanna sveitarfélagsins. Að mati stefndu sé beint
 
@@ -1096,7 +404,7 @@ er á það með héraðsdómi að miða skuli við að skaðabótakrafa stofnis
 
 háttsemi á sér stað og að gjalddagi kröfu miðist við sama tímamark. Samkvæmt öllu
 
-15
+6
 
 framangreindu verður því að fallast á það með áfrýjanda, að skaðabótakröfur stefndu
 
@@ -1178,7 +486,7 @@ framsal kröfu frá seljanda til kaupanda. Þá er því jafnframt lýst að fra
 
 kaupandinn, geti aldrei öðlast meiri rétt en framseljandi og að fyrri seljandi eða annar
 
-16
+7
 
 samningsaðili geti ekki borið ríkari skyldur en hann hefði borið gagnvart viðsemjanda
 
@@ -1260,7 +568,7 @@ köflum 2.0 og 4.0, að undanskildum kostnaði að fjárhæð 704.000 krónur ve
 
 einangrunar þaks, rakavarnar, raflagnagrindar og plötuklæðningar í hjónaálmu.
 
-17
+8
 
 Samkvæmt því nemur kostnaður vegna þess tjóns sem um ræðir samtals 32.696.499
 
@@ -1332,13 +640,15 @@ Dómur Héraðsdóms Reykjaness 9. nóvember 2022:
 
 Mál þetta var höfðað 9., 10. og 15. febrúar 2022 og dómtekið 14. september. Stefnendur eru
 
-Jóhannes Reynisson, Ásdís Runólfsdóttir og Sólveig Þóra Jóhannesdóttir, [...]. Stefndu eru Reykjanesbær,
+Jóhannes Reynisson, Ásdís Runólfsdóttir og Sólveig Þóra Jóhannesdóttir, [...], Reykjanesbæ. Stefndu eru
 
-18
+Reykjanesbær, [...], Reykjanesbæ, Jóhann Kristján Arnarson og Berglind Kristjánsdóttir, [...],
 
-[...], Reykjanesbæ, Jóhann Kristján Arnarson og Berglind Kristjánsdóttir, [...], Kristvina Magnúsdóttir og
+9
 
-Guðmundur Pétur Meekosha, [...] og Ingibjartur Jóhannesson, [...].
+Reykjanesbæ, Kristvina Magnúsdóttir og Guðmundur Pétur Meekosha, [...], Reykjanesbæ og Ingibjartur
+
+Jóhannesson, [...], Akureyri.
 
 Stefnendur krefjast þess að stefndu verði dæmd óskipt til greiðslu 47.273.499 króna skaðabóta
 
@@ -1426,11 +736,11 @@ neðanskráða löggilta iðnmeistara, sem ráðnir hafi verið til verksins, ti
 
 samkvæmt og staðfesti þeir ábyrgð sína með áritun á tilkynninguna. Þar fyrir neðan staðfestir stefndi
 
-19
-
 Ingibjartur að hann sé húsasmíðameistari að verkinu, Hjálmar Sverrisson að hann sé múrarameistarinn,
 
 Jónas Helgi Ólafsson að hann sé pípulagningameistarinn og Birgir Egilsson að hann sé rafvirkjameistarinn.
+
+10
 
 III.
 
@@ -1544,11 +854,11 @@ hafa fengið tvo smiði úr Vogum til að hjálpa við að reisa þak hússins e
 
 leyti byggt af Jóhanni og vinnufélögum hans.
 
-20
-
 Jóhann kvaðst ekki muna hvort hann hafi fengið formlegt byggingarleyfi í hendur en sagði
 
 byggingarleyfi örugglega hafa verið gefið út. Hann kvaðst ekki hafa séð skilríki frá byggingarfulltrúa til
+
+11
 
 staðfestingar á því að meðstefndi Ingibjartur væri skráður byggingarstjóri hússins. Jóhann kvaðst sjálfur
 
@@ -1638,11 +948,11 @@ sérstaklega tilgreint í yfirlitinu.
 
 VI.
 
-21
-
 Í málinu liggur fyrir útprentun úr fasteignaskrá ÞÍ, sem ber með sér að hafa verið sótt 9. nóvember
 
 2016. Segir þar um Vallarás 15 að fasteignin hafi þann dag borið skráninguna byggingarstig 4 og matsstig
+
+12
 
 7. Í skýringum með skráðu byggingarstigi segir að það miðist við samþykkt byggingarstig frá
 
@@ -1734,11 +1044,11 @@ október var Sigurður Hafsteinsson byggingatæknifræðingur og húsasmíðamei
 
 staðreyna hvort fasteignin að Vallarási 15 hafi verið byggð í samræmi við ákvæði laga og gildandi
 
-22
-
 byggingarreglugerðar, hvort eignin væri haldin göllum, m.a. vegna raka og myglu, hverjar væru orsakir
 
 meintra galla og hver væri kostnaður við að bæta úr þeim.
+
+13
 
 Matsmaður skilaði matsgerð 15. nóvember 2021. Þar segir að matsmaður hafi fengið staðfest hjá
 
@@ -1834,11 +1144,11 @@ muna mikið eftir þessu máli en svaraði því almennt til að umsækjandi um 
 
 teikningar og síðan sé byggingarleyfi gefið út þegar samþykki sveitarstjórnar liggur fyrir. Áður en slíkt
 
-23
-
 leyfi sé gefið út þurfi að liggja fyrir starfsábyrgðartrygging byggingarstjóra. Þá þurfi byggingarstjóri að
 
 skila inn gögnum til byggingarfulltrúa; bæði umsókn um byggingarstjóraleyfi og vottorðum um
+
+14
 
 löggildingu í sinni iðngrein og séu öll samskipti við byggingarstjóra „skráð inn í málið sjálft.“ Nánar
 
@@ -1952,9 +1262,9 @@ Krafan á hendur stefnda Reykjanesbæ er reist á almennu skaðabótareglunni ut
 
 almennum reglum skaðabótaréttarins um bótaábyrgð hins opinbera á saknæmum og ólögmætum aðgerðum
 
-24
-
 og aðgerðarleysi starfsmanna sinna og eigin stjórnvaldsákvörðunum. Beint orsakasamband sé á milli
+
+15
 
 aðgerða og aðgerðarleysis stefnda sem leiddi til staðreynds tjóns stefnenda samkvæmt matsgerð.
 
@@ -2046,8 +1356,6 @@ aldrei komið til þess tjóns sem matsgerð staðreyni.
 
 A.3.
 
-25
-
 Stefnendur byggja í þriðja lagi á því að stefndi Reykjanesbær hafi með saknæmum og ólögmætum
 
 hætti skráð fasteignina Vallarás 15 sem fokhelda á byggingarstigi 4 í tölvukerfi fasteignamats þrátt fyrir
@@ -2057,6 +1365,8 @@ takmarkaðar og ólögmætar áfangaúttektir, án þess að fyrir lægju nauðs
 og án þess að byggingarfulltrúi tæki eignina út með tilliti til faglegs mats á því hvort hún teldist fokheld í
 
 skilningi laga. Slík úttekt hafi aldrei farið fram. Sömu athafnir og athafnaleysi stefnda hafi leitt til þess að
+
+16
 
 fasteignin hafi verið skráð fokheld í fasteignaskrá og veðmálabækur, fyrir sakir vísvitandi blekkingar og
 
@@ -2142,8 +1452,6 @@ Að því er varðar ábyrgð stefndu utan samninga byggja stefnendur á því a
 
 sé á milli vitneskju og sök stefndu um atvik sem lágu að baki ólögmætri byggingu einbýlishússins og
 
-26
-
 ólögmætri skráningu þess á byggingarstig 4 og 7, sbr. tilgreindar málsástæður í A.1. til A.4. að framan.
 
 Þannig hafi stefndu sem húsbyggjendur borið beina ábyrgð á því að húsið var byggt með þeim ranga hætti
@@ -2157,6 +1465,8 @@ yfirstjórn hans, án aðkomu iðnmeistara, án þess að fyrir lægju séruppdr
 að lögskyldar úttektir færu fram. Í þeim framburði stefnda felist bindandi ráðstöfun á sakarefni, sbr. 45. og
 
 1. mgr. 50. gr. einkamálalaga og beri að leggja hann til grundvallar. Stefndu hafi þannig verið bersýnilega
+
+17
 
 uppvís að saknæmum og ólögmætum aðgerðum og aðgerðarleysi, sem leitt hafi til staðreynds tjóns
 
@@ -2240,8 +1550,6 @@ tjón samkvæmt hinum nýju lögum fyrnist á 20 árum og miðist upphaf þess f
 
 verknaðarstund og aldrei fyrr en kröfuhafi gat fyrst haft kröfu sína uppi samkvæmt 1. mgr. 10. gr. laganna,
 
-27
-
 þ.e. þegar matsgerð lá fyrir. Telja stefnendur að síðastgreind regla gildi um stefndu alla, óháð því hvort um
 
 sé að tefla skaðabótaskyldu innan eða utan samninga.
@@ -2257,6 +1565,8 @@ Stefnendur miða dráttarvaxtakröfu við þann dag er mánuður var liðinn fr�
 verðtryggingu. Um málskostnað vísa stefnendur til XXI. kafla laganna um meðferð einkamála, einkum
 
 129. og 130. gr.
+
+18
 
 XI.
 
@@ -2334,8 +1644,6 @@ ströngu sakarmati um ábyrgð stefnda sem opinbers eftirlitsaðila.
 
 B.
 
-28
-
 Stefndi byggir hér nánar á því að hvorki málsmeðferð hans né aðkoma starfsmanna hans að
 
 leyfisveitingu og byggingu einbýlishússins að Vallarási 15 brjóti gegn ákvæðum byggingarlaga og -
@@ -2359,6 +1667,8 @@ samþykktinni skuli lögð fram til kynningar á fundi skipulags- og byggingarne
 gerðarbók, en ekki tekin þar til annarrar afgreiðslu, en skulu hljóta afgreiðslu bæjarstjórnar með sama
 
 hætti. Í gerðarbók samráðsfundar komi fram nafn meðstefnda Jóhanns sem umsækjanda um leyfi til að
+
+19
 
 byggja nýtt einbýlishús að Vallarási 15. Sú fundargerð hafi verið tekin fyrir og samþykkt á fundi
 
@@ -2434,8 +1744,6 @@ byggingarreglugerðar hvíli sú ábyrgð á byggingarstjóra að gera byggingar
 
 úttektarskyldra verkþátta og skuli byggingarstjóri vera viðstaddur slíkar úttektir. Jafnframt skuli hann
 
-29
-
 tilkynna viðkomandi meisturum og hönnuðum hvenær úttekt hafi verið ákveðin og geti þeir sem þess óska
 
 þá verið viðstaddir.
@@ -2459,6 +1767,8 @@ Samkvæmt síðastgreindu verði það hvorki talin saknæm og ólögmæt hátts
 fleiri úttektir hafi ekki verið gerðar né heldur verði það virt stefnda til sakar þótt byggingarstjóri hafi ekki
 
 undirritað úttektarmiðana.
+
+20
 
 Að því er varðar skráningu byggingarstigs Vallaráss 15 mótmælir stefndi því að fasteignin hafi
 
@@ -2534,8 +1844,6 @@ húsbyggjanda og seljenda. Þá liggi ekki fyrir önnur gögn um hvaða áhrif m
 
 borið ábyrgð á þeim verkþáttum sem ekki hafi verið beðið um úttekt á. Að öllu gættu skorti beinlínis þau
 
-30
-
 skilyrði fyrir bótaskyldu stefnda að fyrir hendi séu sönnuð orsakatengsl og að tjón stefnenda sé sennileg
 
 afleiðing af saknæmri og ólögmætri háttsemi stefnda.
@@ -2561,6 +1869,8 @@ Stefndi vísar til þess að 1. janúar 2008 hafi tekið gildi lög nr. 15/2007 
 Stefnendur byggi mál sitt einnig á atvikum sem áttu sér stað eftir þann dag, m.a. að stefndi hafi skráð
 
 Vallarás 15 á byggingarstig 7 áður en stefnendur keyptu eignina af meðstefndu Kristvinu og Guðmundi og
+
+21
 
 að stefnendur hefðu ekki gengið til samninga nema því aðeins að eignin væri skráð á byggingarstigi 7.
 
@@ -2628,8 +1938,6 @@ hallann af þessu og þeirri óvissu sem þeir þannig hafi skapað um orsök og
 
 F.
 
-31
-
 Verði ekki fallist á sýknukröfu stefnda byggir hann á því til vara að lækka beri dæmdar
 
 skaðabætur úr hendi stefnda og byggir þá kröfu á sömu sjónarmiðum og í aðalsök. Er í því sambandi
@@ -2659,6 +1967,8 @@ XII.
 Í greinargerð stefndu Jóhanns og Berglindar er aðalkrafa um sýknu reist á fjórum
 
 meginmálsástæðum. Í fyrsta lagi séu ekki uppfyllt þau skilyrði skaðabótaskyldu utan samninga að sýnt
+
+22
 
 hafi verið fram á saknæma og ólögmæta háttsemi af hálfu stefndu og að orsakasamband sé á milli háttsemi
 
@@ -2724,8 +2034,6 @@ hafa löggildingu, þeir áriti teikningar sínar og ábyrgist að hönnun sé f
 
 reglur, sbr. 17. gr. þágildandi byggingareglugerðar. Í ljósi sömu atriða blasi við að stefndu geti ekki borið
 
-32
-
 ábyrgð á grundvelli skaðabótareglna utan samninga, enda skorti allar grunnforsendur fyrir slíkri ábyrgð, þ.e.
 
 saknæma og ólögmæta háttsemi, orsakatengsl og sennilega afleiðingu.
@@ -2761,6 +2069,8 @@ og ólögmæta háttsemi. Stefndu hafi þvert á móti talið húsið í góðu 
 byggingu þess og enginn rætt um galla fyrr en tæpum 14 árum eftir byggingu hússins þegar lögmaður stefnenda
 
 hafi haft samband og krafið stefndu um skaðabætur vegna meintra galla á eigninni.
+
+23
 
 C.
 
@@ -2820,8 +2130,6 @@ Hæstaréttar í sambærilegum málum staðfesti þá beitingu reglunnar að kom
 
 varð eigandi umræddrar eignar geti hann ekki neytt heimildar til að hafa uppi sprangkröfu, sbr. til
 
-33
-
 hliðsjónar hæstaréttardóm nr. 543/2017. Í öðru lagi blasi við að meginreglur um tómlæti og fyrningu hljóti
 
 að eiga við í þessu máli. Í þriðja lagi sé það grunnforsenda fyrir heimild til sprangkröfu að meðstefndu
@@ -2857,6 +2165,8 @@ byggingarlaga og byggingarreglugerðar. Um málskostnað vísa stefndu til 129. 
 um meðferð einkamála og um virðisaukaskatt af málflutningsþóknun til laga nr. 50/1988 um
 
 virðisaukaskatt.
+
+24
 
 XIII.
 
@@ -2918,8 +2228,6 @@ skaðabótakröfu á hendur meðstefndu Reykjanesbæ, Jóhanni og Berglindi og I
 
 höfða sérstakt dómsmál til greiðslu skaðabóta úr hendi þeirra. Að því er sérstaklega varðar ábyrgð
 
-34
-
 meðstefndu Jóhanns og Berglindar byggja stefndu á því að meðstefndu hafi ýmist veitt rangar og/eða
 
 villandi upplýsingar um fasteignina í viðskiptum sínum við stefndu á árinu 2008 og þau hvorki upplýst um
@@ -2959,6 +2267,8 @@ væri fyrir hendi, án starfsábyrgðartryggingar byggingarstjóra og án þess 
 í bréfi byggingarfulltrúa til meðstefnda Jóhanns 8. maí 2007. Byggja stefndu á því að samkvæmt 1. málslið
 
 2. mgr. 25. gr. skaðabótalaga stofnist ekki skaðabótaréttur gagnvart þeim vegna tjóns sem
+
+25
 
 ábyrgðartrygging nær til nema atvik séu á þann veg sem greinir í 2. mgr. 19. gr. sömu laga og ef ábyrgð
 
@@ -3020,8 +2330,6 @@ verið án veðurkápu og rakavarnarlags eftir að stefnendur opnuðu útveggi �
 
 við raka. Þannig hafi spónaplötur í útveggjum verið óvarðar fyrir veðri og vindum í rúmlega sex mánuði
 
-35
-
 áður en niðurstaða matsmanns lá fyrir. Telja stefndu að þetta kunni að hafa leitt þess að rakaskemmdir
 
 urðu umfangsmeiri en ella.
@@ -3059,6 +2367,8 @@ skaðabótaábyrgðar hans á þeim göllum sem frá greini í matsgerð dómkva
 Stefndi telur jafn ljóst að húsið hafi verið reist í óleyfi og það alfarið á ábyrgð meðstefndu
 
 Reykjanesbæjar og Jóhanns og Berglindar. Færir stefndi fyrir því frekari rök og nefnir m.a. að án
+
+26
 
 byggingarleyfis hafi ekki mátt hefja byggingarframkvæmdir og án skráðs byggingarstjóra hafi meðstefnda
 
@@ -3120,8 +2430,6 @@ Um önnur lagarök vísar stefndi almennt til laga nr. 73/1997, sbr. nú laga nr
 
 mannvirki og til byggingarreglugerðar nr. 441/1998. Um málskostnað vísar stefndi til 1. mgr. 130. gr. og
 
-36
-
 131. gr. laga nr. 91/1991 og um virðisaukaskatt af málflutningsþóknun til laga nr. 50/1998 um nr. 91/1991.
 
 Varðandi málskostnað úr hendi stefnenda er sérstaklega á því byggt að stefnda hafi verið stefnt til ábyrgðar
@@ -3159,6 +2467,8 @@ Jóhanns og Berglindar (C.) og loks meint ábyrgð stefndu Kristvinu og Guðmund
 niðurstöðu um ábyrgð stefndu, eins eða fleiri, hvort heldur á grundvelli reglna skaðabótaréttar utan eða
 
 innan samninga, verður fjallað um það í hverjum hluta fyrir sig hvort ábyrgð sé fallin niður fyrir sakir
+
+27
 
 fyrningar, tómlætis eða af öðrum sökum. Loks verður í sérstökum kafla fjallað um bótafjárhæðir og
 
@@ -3216,8 +2526,6 @@ frá ákvæðum laganna um meðferð umsókna um byggingarleyfi og verksvið byg
 
 samþykkt og að fenginni staðfestingu ráðherra.
 
-37
-
 Í málinu liggur fyrir samþykkt um afgreiðslu byggingarfulltrúa Reykjanesbæjar samkvæmt
 
 skipulags- og byggingarlögum nr. 73/1997 með síðari breytingum, sem hlaut staðfestingu ráðherra 5. apríl
@@ -3261,6 +2569,8 @@ annist hann úttektir og eftirlit einstakra þátta byggingarframkvæmda eftir �
 um að öll gögn sem ákvarðarnir byggingarnefndar byggi á séu tryggilega varðveitt, sbr. grein 9.5. Loks
 
 veiti hann Fasteignamati ríkisins upplýsingar, sbr. lög um skráningu og mat fasteigna.
+
+28
 
 Í 13. gr. er nánar fjallað um útgáfu byggingarleyfis og segir þar m.a. að byggingarleyfi skuli vera
 
@@ -3314,8 +2624,6 @@ helst að skoða 31. og 33. gr. byggingarreglugerðar nr. 441/1998. Þar segir m
 
 byggingarstjóri skuli framvísa til byggingarfulltrúa yfirlýsingu eða samningi við húsbyggjanda um að
 
-38
-
 hlutaðeigandi byggingarstjóri hafi verið ráðinn til viðkomandi verks og skal byggingarfulltrúi í framhaldi
 
 láta byggingarstjóra í té staðfestingu á því að hann sé byggingarstjóri við umræddar framkvæmdir, að
@@ -3361,6 +2669,8 @@ verklagsreglan hafi verið sú að umsækjandi um byggingarstjóraleyfi sækti u
 og væri í framhaldi skráður inn í kerfið sem byggingarstjóri viðkomandi framkvæmda. Áður en til þess
 
 kæmi þyrfti hlutaðeigandi að leggja fyrir byggingarfulltrúa staðfestingu á starfsábyrgðartryggingu. Undir
+
+29
 
 Sigmund var borin umsókn meðstefnda Ingibjarts um byggingarstjóraleyfi 5. júní 2007, sem frá greinir í
 
@@ -3412,8 +2722,6 @@ tengslum við byggingu húsa. Á þetta er ekki fallist. Komi sannanlega í ljó
 
 af slíkri háttsemi er ekkert í byggingarlögum, byggingarreglugerð eða reglum skaðabótaréttar utan
 
-39
-
 samninga sem leysir stefnda undan bótaskyldu. Hin almenna sakarregla gildir hér sem endranær gagnvart
 
 athöfnum sveitarfélaga enda fæli önnur niðurstaða í sér að þær reglur, sem gilda í störfum sveitarfélaga og
@@ -3464,6 +2772,8 @@ Byggingarfulltrúi stefnda fer í veigamiklum atriðum með þetta hlutverk og s
 
 því að allar framkvæmdir við húsbyggingar séu í samræmi við samþykkta uppdrætti, annast úttektir og
 
+30
+
 eftirlit einstakra byggingarþátta, eftir því sem nauðsyn krefur, svo og lokaúttekt fullbyggðs mannvirkis,
 
 sbr. 2. mgr. 40. gr. laganna og grein 9.4. byggingarreglugerðar nr. 441/1988. Þótt á byggingarfulltrúa hvíli
@@ -3511,8 +2821,6 @@ varðveitt í skránni. Sú skráning skal fela í sér nýjustu upplýsingar se
 og 5. gr. Samkvæmt 11. gr. er þjóðskrá heimilt að fela sveitarfélögum að fullskrá upplýsingar í
 
 fasteignaskrá og er viðkomandi sveitarstjórn ábyrg gagnvart þjóðskrá fyrir slíkri skráningu, sbr. 1. mgr.
-
-40
 
 19. gr. Þá segir í 2. mgr. að sveitarstjórn skuli að jafnaði fela byggingarfulltrúa að upplýsa þjóðskrá um
 
@@ -3566,6 +2874,8 @@ bygging“ og matsstig „7. (Fullg. Notaein.)“. Í veðbandayfirliti, útpren
 
 til í kaupsamningi aðilanna, sagði hins vegar að byggingarstigið væri „7: Fullg. Notaein.“ Fyrir dómi
 
+31
+
 kvaðst stefnandi Jóhannes hafa treyst því að húsið væri skráð á byggingarstig 7 og að byggingarferli
 
 hússins væri þannig í lagi. Stefndi Guðmundur, fyrri eigandi hússins, kvað starfsmann byggingarfulltrúa
@@ -3614,8 +2924,6 @@ hafi tilgreint byggingarstigið 4 eins og stefndi bendir á verður ekki framhj�
 
 söluyfirliti var einnig ritað ,,Matsstig skv. Þjóðskrá Íslands: 7. (Fullg. Notaein.)“. Getur umrætt söluyfirlit
 
-41
-
 að mati dómsins því ekki haft úrslitaáhrif við mat á því hvort stefndi teljist hafa staðið með réttum hætti
 
 að skráningu byggingarstigs fasteignarinnar greint sinn.
@@ -3639,8 +2947,6 @@ tilgreiningar í söluyfirlitinu, sem samkvæmt framansögðu var í ósamræmi 
 fasteignarinnar, mátt vera ljóst að lögbundnar úttektir hefðu ekki farið fram á eigninni, að hún væri
 
 ófullkláruð eða að slíkir ágallar hefðu verið á framkvæmdinni og síðar komu í ljós.
-
-42
 
 A.7.
 
@@ -3667,6 +2973,8 @@ byggingarstjóra nyti við. Þótt á byggingarfulltrúa hafi sem fyrr greinir e
 afgreiðslu byggingarleyfisumsóknar, aðkomu byggingarstjóra að framkvæmdum og gerð uppdrátta, að
 
 ganga á eftir því að úr yrði bætt áður en Vallarás 15 var skráð á byggingarstig 4. Þá bar honum, er ákveðið
+
+32
 
 var að breyta skráningu byggingarstigs fasteignarinnar árið 2016, að gera reka að því að framkvæma
 
@@ -3742,8 +3050,6 @@ deiliteikningar, sem sýni frágang loftunar á þaki og útveggjum, hafi skort.
 
 leggja til grundvallar að stefnandi hafi fært fyrir því fullnægjandi sönnur að hefði stefndi Reykjanesbær
 
-43
-
 staðið með réttum hætti að gerð fokheldis- og lokaúttektar, tryggt að byggingarstjóri væri við verkið og
 
 sinnt öðrum eftirlitsskyldum sem á honum hvíldu samkvæmt framansögðu, hefði mátt koma í veg fyrir
@@ -3769,6 +3075,8 @@ A.8.
 Samkvæmt öllu framansögðu er það mat dómsins að fullnægt sé þeim skilyrðum sakarreglunnar
 
 að um ólögmæta og saknæma háttsemi starfsmanna stefnda Reykjanesbæjar hafi verið að ræða og að tjón
+
+33
 
 stefnenda, sem staðreynt hefur verið með fyrrnefndri matsgerð, sé sennileg afleiðing af þeirri háttsemi. Ber
 
@@ -3842,8 +3150,6 @@ Með sömu röksemdum og að framan greinir er varakröfu stefndu hafnað og auk
 
 málsástæðu að tjónsfjárhæð stefnenda, sem samkvæmt framansögðu byggir á niðurstöðum matsgerðar
 
-44
-
 dómkvadds matsmanns, sé vanreifuð. Vísast í þeim efnum einnig til framangreindrar umfjöllunar um
 
 ábyrgð stefnda og þeirra orsakatengsla á milli háttsemi hans og tjóns stefnenda sem dómurinn hefur slegið
@@ -3871,6 +3177,8 @@ sakarreglunni og 51. gr. laga nr. 73/1997.
 Fyrir liggur að þann 5. júní 2007, sama dag og umsókn stefnda Jóhanns um byggingarleyfi var
 
 tekin fyrir á fundi bæjarstjórnar stefnda Reykjanesbæjar, undirritaði stefndi Ingibjartur umsókn um
+
+34
 
 byggingarstjóraleyfi vegna framkvæmda að Vallarási 15. Undirritaði stefndi sama dag ásamt meðstefnda
 
@@ -3934,8 +3242,6 @@ borið bótaábyrgð á því tjóni sem stefnendur hafa orðið fyrir vegna gal
 
 A.8. Þegar af þeirri ástæðu verður stefndi sýknaður af kröfum stefnenda.
 
-45
-
 C.
 
 Stefnendur beina kröfum sínum einnig að stefndu Jóhanni og Berglindi. Þau munu ekki hafa verið
@@ -3973,6 +3279,8 @@ Kröfur stefnenda á hendur stefndu Jóhanns og Berglindar eru sem fyrr greinir 
 vegar almennu sakarreglunni og hins vegar ákvæðum 18., 19., 26. og 27. gr. laga nr. 40/2002. Hvað hið
 
 fyrrnefnda varðar vísar stefnandi til þess að stefndu beri ábyrgð á að eignin hafi verið byggð í andstöðu
+
+35
 
 við gildandi reglur og skráð á byggingarstig án tilefnis. Um ábyrgð samkvæmt fyrrgreindum lögum vísar
 
@@ -4034,8 +3342,6 @@ athugasemdum um 29. gr. í fyrrgreindu frumvarpi að í 1. mgr. sé mælt fyrir 
 
 að kaupandi geti ekki borið fyrir sig galla sem hann þekki til eða ætti að þekkja til þegar kaupsamningur
 
-46
-
 sé gerður. Ástæða sé til að taka fram að það sé skilyrði að kaupandi hafi þekkt eða átt að þekkja til gallans.
 
 Þetta verði að skýra svo að hann hafi vitað um gallann eða átt að vita um hann og skilið hver áhrif hann
@@ -4075,6 +3381,8 @@ nægjanleg. Fyrir einföld minni þök á íbúðarhúsum skal loftað loftbil a
 einangrun og skal loftunarop inn og út úr hverju loftbili vera minnst 1.000 mm2 fyrir hvern m2 þakflatar
 
 nema sýnt sé fram á annan jafngóðan frágang.
+
+36
 
 Í matsgerð dómkvadds matsmanns kemur fram við þakbrúnir Vallaráss 15 séu 32 mm rör, eitt í
 
@@ -4134,8 +3442,6 @@ að úttektir hafi skort, veiti ekki réttar upplýsingar um úttektir á byggin
 
 stefndi þá skyldu 19. gr. byggingarreglugerðar að leggja fram og fá samþykkta séruppdrætti og í framhaldi
 
-47
-
 af því að hlutast til um að fasteignin væri byggð í samræmi við þá uppdrætti, lög og byggingarreglugerð,
 
 sbr. umfjöllun í kafla A.5. Loks verður að mati dómsins ekki annað ráðið af framburðum vitna, m.a.
@@ -4177,6 +3483,8 @@ vör í kjölfar leka við svalahurð í upphafi árs 2021. Gegn andmælum stefn
 sýnt fram á það eða gert sennilegt að viðsemjendur stefnenda hafi mátt verða gallans vör við skoðun
 
 fasteignarinnar árið 2008.
+
+37
 
 C.3.
 
@@ -4234,8 +3542,6 @@ Kemur þá til skoðunar hvort tímafrestir sem tilgreindir eru í 2. mgr. 45. g
 
 verið uppfylltir í máli þessu. Í greininni er kveðið á um tvenns konar tímafresti vegna tilkynningarskyldu
 
-48
-
 kaupanda um kröfu á hendur fyrri eigenda eða öðrum fyrri samningsaðilum. Annars vegar þarf kaupandi
 
 að tilkynna um kröfu sína innan þess frests sem gildir um sömu kröfu á hendur seljanda. Hins vegar verður
@@ -4279,6 +3585,8 @@ verður hafnað þeirri málsástæðu stefndu að stefnendur hafi ekki tilkynnt
 sýnt af sér tómlæti eftir að þau urðu gallans vör.
 
 C.4.
+
+38
 
 Af hálfu stefndu er á því byggt að 45. gr. verði ekki beitt í málinu þar sem galli hafi fyrst komið
 
@@ -4327,8 +3635,6 @@ Er kröfu um lækkun bótafjárhæðar hafnað með sömu röksemdum og áður g
 Af framangreindri niðurstöðu um bótaskyldu stefndu innan samninga leiðir að ekki telst þörf á að
 
 leysa úr málsástæðum stefnenda tengdum bótaskyldu utan samninga.
-
-49
 
 D.
 
@@ -4380,6 +3686,8 @@ dómkvaðningar matsmanns og var mál þetta höfðað í þremur mánuðum sí�
 
 hafði sent stefndu kröfubréf vegna meintra galla 25. nóvember 2021. Verður samkvæmt þessu ekki fallist
 
+39
+
 á það með stefndu að stefnendur hafi ekki sinnt tilkynningarskyldu sinni samkvæmt fyrrgreindu ákvæði
 
 eða með öðrum hætti sýnt af sér tómlæti við að halda fram rétti sínum.
@@ -4427,8 +3735,6 @@ Dómkrafa stefnenda byggir á niðurstöðu matsgerðar þar sem viðgerðarkost
 46.463.499 krónur og tjón vegna húsaleigu meðan á framkvæmdum stendur 810.000 krónur. Niðurstöðu
 
 matsgerðarinnar um viðgerðarkostnað hefur ekki verið hnekkt og verður hún því lögð til grundvallar.
-
-50
 
 Hvorki er hins vegar í stefnu né matsgerð rökstuddur sá liður matsgerðarinnar er lýtur að afnotamissi
 
@@ -4479,6 +3785,8 @@ Stefndu, Reykjanesbær, Jóhann K. Arnarsson, Berglind Kristjánsdóttir, Kristv
 og Guðmundur Pétur Meekosha, greiði óskipt málskostnað stefnenda, sem ákveðinn er 5.200.000 krónur
 
 að meðtöldum virðisaukaskatti.
+
+40
 
 Stefnendur greiði málskostnað stefnda, Ingibjarts Jóhannessonar, 1.200.000 krónur að
 
