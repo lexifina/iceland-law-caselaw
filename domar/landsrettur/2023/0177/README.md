@@ -1,0 +1,7 @@
+Mál nr. 177/2023, Landsréttur, dómur 2024-03-15.
+
+Efnisorð: Samningur, Túlkun samnings, Vanefnd
+
+Reifun: E ehf. höfðaði mál þetta og krafði S ehf. um greiðslu  9.548.000 króna. Ágreiningur aðila laut að því hvort S ehf. bæri að inna af  hendi greiðslur til E ehf. á grundvelli þjónustusamnings sem aðilar höfðu  undirritað. Með hinum áfrýjaða dómi var fallist á kröfu E ehf. en 836.530  krónur dregnar frá höfuðstólnum vegna ógreiddrar húsaleigu sem E ehf. samþykkti  að koma skyldi til frádráttar. Í dómi Landsréttar kom fram að lagt yrði til  grundvallar, að virtum ákvæðum þjónustusamningsins, að S ehf. hefði skuldbundið  sig til að greiða E ehf. fasta fjárhæð í hverjum mánuði sem miðaðist við 80  vinnustundir. Ekki var fallist á þá málsástæðu S ehf. að E ehf. hefði vanefnt  þjónustusamninginn og því fyrirgert rétti til greiðslna samkvæmt honum. Að sama  skapi hefði S ehf. ekki sýnt fram á að E ehf. hefði á tilgreindum fundi afsalað  sér kröfu um greiðslu á grundvelli samningsins. Loks féllst Landsréttur ekki á  varakröfu S ehf. um að ógreiddar leigugreiðslur E ehf. til S ehf. „kæmu að  fullu til frádráttar kröfu E ehf.“, enda hefði S ehf. ekki skýrt málatilbúnað  sinn, svo sem með sundurliðun kröfunnar eða með nákvæmri tilgreiningu á þeirri  fjárhæð sem hann teldi að koma skyldi til frádráttar. Staðfesti Landsréttur því  niðurstöðu hins áfrýjaða dóms.
+
+Heimild: https://island.is/domar/g-15d94b7b-45ba-481d-993f-4c7a61779eed
