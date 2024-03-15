@@ -1,0 +1,7 @@
+Mál nr. 365/2023, Landsréttur, dómur 2024-03-15.
+
+Efnisorð: Líkamstjón, Óhappatilvik, Skaðabætur, Sönnun, Vátrygging, Vinnuslys
+
+Reifun: A höfðaði mál á hendur B og T og krafðist viðurkenningar  á óskiptri skaðabótaskyldu B og T vegna líkamstjóns sem hún hafi orðið fyrir við  vinnu sína hjá B, er hún rann til í hálku og féll þegar hún var að fara út með  rusl af vinnustaðnum. Í niðurstöðu Landsréttar var rakið að A hefði unnið á  vinnustaðnum um árabil og þekkti aðstæður, en það hafi verið hluti af starfi  hennar að fara með rusl í ruslagám í lok vinnudags. Þá hefði A borið fyrir  héraðsdómi um að það hefði oftast komið í hlut hennar og annars starfsmanns að  annast hálkuvarnir á hlutaðeigandi svæði.  Ekki var talið hafa áhrif á sönnunarfærslu í  málinu þótt Vinnueftirlitinu hefði ekki verið tilkynnt um slysið tímanlega, en  óumdeilt var að tildrög slyssins væru þau að A rann til í hálku og féll. Að  virtum gögnum málsins og framburði A og vitna fyrir dómi þótti A á hinn bóginn  ekki hafa tekist að sanna að slysið sem hún varð fyrir yrði rakið til saknæmrar  og ólögmætrar háttsemi fyrirsvarsmanna eða starfsmanna B, heldur var lagt til  grundvallar að um óhappatilvik hefði verið að ræða. Hefði hvorki verið sýnt  fram á að aðstæður á vinnustaðnum hefðu farið í bága við ákvæði laga nr.  46/1980 um aðbúnað, hollustuhætti og öryggi á vinnustöðum, né aðrar reglur sem  A byggði á. Var því staðfest niðurstaða héraðsdóms um sýknu B og T af kröfum A.
+
+Heimild: https://island.is/domar/g-1da42a0f-e50d-434d-b89e-b9035d7c8c26
