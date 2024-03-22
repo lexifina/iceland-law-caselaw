@@ -1,0 +1,8 @@
+Mál nr. 164/2023, Landsréttur, dómur 2024-03-22.
+
+Efnisorð: Gjafsókn, Líkamstjón, Matsgerð, Orsakatengsl, Skaðabótaábyrgð, Sönnun, Vátrygging, Viðurkenningarkrafa
+
+Reifun: A höfðaði mál og krafðist viðurkenningar á bótaskyldu úr  húseigendatryggingu B ehf. hjá S hf. vegna líkamstjóns er hann varð fyrir í  slysi þegar hann féll í tröppum við húsnæði B ehf. og lenti á gangstétt. Í dómi  Landsréttar kom fram að tröppurnar hefðu frá því þær voru byggðar aldrei  uppfyllt reglur þar um. Þá hefðu þær heldur ekki uppfyllt almennar faglegar  kröfur um byggingu stiga og trappa. Þá skipti máli að í húsi B ehf. var rekinn  veitingastaður og vínveitingahús er atvik áttu sér stað. Í dómaframkvæmd hefði  ítrekað verið slegið föstu að slíkri starfsemi fylgdu sérstakar skyldur á  húseiganda eða rekstraraðila fasteignar til að gæta vel að öllum aðstæðum og  öryggi gesta, meðal annars að því er varðar stiga og tröppur. Af þessu leiddi  að margvíslegur vanbúnaður hefði verið á umræddum tröppum á slysdegi sem aukið  hefði á hættueiginleika þeirra. Var tryggingataki, B ehf., talinn bera ábyrgð á  þeim vanbúnaði. Þá var því hafnað að slysið hefði verið óhappatilviljun eða mætti  eftir atvikum rekja til aðgæsluleysis A sjálfs. Þótt því yrði ekki slegið föstu  hvað nákvæmlega olli því að A hefði fallið var það álit dómsins að  langlíklegast væri að slysið yrði rakið til hættueiginleika trappanna í neðra  hluta þeirra. Að því gættu mætti slá því föstu að þeir ágallar hefðu verið  meginorsök þess að A féll í tröppunum. Krafa A var því tekin til greina.
+
+
+Heimild: https://island.is/domar/g-17676efe-d252-4117-88bb-e2d87867ec52
