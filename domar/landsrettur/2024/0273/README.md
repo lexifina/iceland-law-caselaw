@@ -1,0 +1,7 @@
+Mál nr. 273/2024, Landsréttur, dómur 2024-04-08.
+
+Efnisorð: Kærumál, Nauðungarvistun
+
+Reifun: Staðfestur var úrskurður héraðsdóms þar sem hafnað var kröfu  A um að felld yrði úr gildi ákvörðun sýslumanns um að nauðungarvista hana á  sjúkrahúsi í allt að 21 sólarhring.
+
+Heimild: https://island.is/domar/g-f773315c-f330-4cdb-9837-651d5e4bf1f7
