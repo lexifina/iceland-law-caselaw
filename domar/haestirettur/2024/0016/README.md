@@ -1,0 +1,7 @@
+Mál nr. 16/2024, Hæstiréttur, dómur 2024-04-19.
+
+Efnisorð: Kærumál, Hæfi dómara, Vanhæfi
+
+Reifun: Staðfestur var úrskurður Landsréttar þar sem öllum dómurum réttarins var gert að víkja sæti í máli. Hæstiréttur vísaði til þess að í Landsrétti væri náið samstarf á milli allra dómara réttarins. Hæstiréttur tók fram að vanhæfi eins dómara við áfrýjunardómstól leiddi ekki sjálfkrafa til þess að aðrir dómarar teldust vanhæfir. Samkvæmt f-lið 5. gr. laga nr. 91/1991 ylli það vanhæfi dómara ef hann tengdist eða hefði tengst vitni í máli með sama hætti og segði í d-lið sömu greinar. Rökin að baki þessari hæfisreglu væru að dómari gæti þurft að leggja mat á trúverðugleika framburðar vitnis og slík tengsl dómarans við vitni væru hlutlægt séð til þess fallin að efast mætti með réttu um óhlutdrægni hans við það mat. Í málinu væri landsréttardómarinn vitni og í greinargerðum fyrir Landsrétti væri vísað til framburðar dómarans og skjala sem voru talin stafa frá honum. Hæstiréttur taldi að þótt ekki væri augljóst að við úrlausn málsins myndi reyna á að dómarar Landsréttar þyrftu að leggja mat á sönnunargildi og trúverðugleika framburðar landsréttardómarans væri ekki unnt að útiloka það. Með vísan til raka að baki vanhæfisreglu g-liðar 5. gr. laga nr. 91/1991 og grunnraka að baki reglu f-liðar sömu greinar var talið að sú aðstaða að einn dómari Landsréttar hefði verið vitni í málinu í héraði væri til þess fallin að draga mætti óhlutdrægni annarra dómara við Landsrétt með réttu í efa.
+
+Heimild: https://island.is/domar/s-B4BF7B4A-45B4-48B3-8D96-E45D69AA5E90
