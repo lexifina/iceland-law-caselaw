@@ -1,0 +1,7 @@
+Mál nr. 386/2023, Landsréttur, dómur 2024-05-10.
+
+Efnisorð: Manndráp, Miskabætur, Skaðabætur, Tilraun
+
+Reifun: S var ákærður fyrir tilraun til manndráps með því að hafa  ítrekað lagt til A með vasahníf með þeim afleiðingum að A hlaut fimm stunguáverka,  þar af einn sem náði inn í kviðarhol og í gegnum milta svo fjarlægja þurfti  miltað og annan sem olli loftbrjósti. S kannaðist við að hafa stungið A einu  sinni en hefði þó ekki haft ásetning til að bana honum. Kvaðst S hafa brugðist  við í nauðvörn við árás A og annars manns. Í dómi Landsréttar var vísað til  þess að S hefði gengist við því að hafa haft hníf í vörslum sínum nóttina sem  atvik málsins áttu sér stað. A hefði verið stunginn fimm sinnum en í málinu  hefði ekkert komið fram um að annar maður en S hefði veitt A stunguáverkana.  Var staðfest sú niðurstaða hins áfrýjaða dóms að S hefði veist að A með þeim  hætti sem lýst var í ákæru og að S hafi hlotið að vera ljóst að langlíklegast  væri að bani hlytist af atlögunni. Þá var fallist á það með héraðsdómi að  verknaður S gæti ekki helgast af neyðarvörn. Við ákvörðun refsingar S var litið  til 1., 3. og 6. töluliðar 1. mgr. 70. gr. almennra hegningarlaga nr. 19/1940  en ekki voru talin efni til að beita ákvæði 3. mgr. 218. gr. c sömu laga til  refsilækkunar. Var refsing S ákveðin fangelsi í fimm ár. Loks var S gert að  greiða A skaða- og miskabætur og viðurkennd skaðabótaskylda S vegna líkamstjóns  A.
+
+Heimild: https://island.is/domar/g-07260add-7f77-4402-af77-426fb70f4d43
