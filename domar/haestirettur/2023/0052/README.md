@@ -1,0 +1,7 @@
+Mál nr. 52/2023, Hæstiréttur, dómur 2024-05-15.
+
+Efnisorð: Viðurkenningarkrafa, Vinnutími, Ráðgefandi álit, EES-samningurinn
+
+Reifun: E höfðaði mál gegn Í þar sem hann krafðist þess að viðurkennt yrði með dómi að nánar tilgreindar stundir sem hann varði í ferðir á vegum S teldust vinnutími í skilningi 1. töluliðar 52. gr. laga nr. 46/1980 um aðbúnað, hollustuhætti og öryggi á vinnustöðum. Undir rekstri málsins var leitað eftir ráðgefandi áliti EFTA-dómstólsins um túlkun vinnutímahugtaks 2. gr. tilskipunar 2003/88/EB. Í niðurstöðu EFTA-dómstólsins kom fram að tíma sem varið væri í ferðalög utan hefðbundins vinnutíma, eins og í tilviki E, til annars áfangastaðar en hefðbundinnar starfsstöðvar, í því skyni að inna af hendi störf eða skyldur, að kröfu vinnuveitanda, teldist vinnutími í skilningi 1. töluliðar 2. gr. tilskipunar 2003/88/EB. Hæstiréttur taldi Í ekki hafa teflt fram neinum þeim rökum sem haft gætu þau áhrif að ekki yrði byggt á ráðgefandi áliti í málinu. Þvert á móti væri álitið í samræmi við niðurstöður í öðrum sambærilegum málum. Samkvæmt þessu yrði í samræmi við 3. gr. laga nr. 2/1993 að skýra hugtakið „vinnutími“ í skilningi 1. töluliðar 52. gr. laga nr. 46/1980 í samræmi við samhljóða ákvæði í 1. tölulið 2. gr. tilskipunar 2003/88/EB eins og það hefur verið túlkað af EFTA-dómstólnum. Af því leiddi að ferðatími E í umræddum vinnuferðum á vegum S teldist vinnutími í skilningi ákvæðisins.
+
+Heimild: https://island.is/domar/s-CDC3EF5B-6E88-4B16-A886-5644E6987EC1
