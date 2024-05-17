@@ -1,0 +1,7 @@
+Mál nr. 547/2023, Landsréttur, dómur 2024-05-17.
+
+Efnisorð: Áfrýjunarkostnaður, Fjárdráttur, Frávísunarkröfu hafnað, Hegningarauki, Refsiákvörðun
+
+Reifun: L var ákærð fyrir að hafa sem þáverandi fyrirsvarsmaður félagsins A ehf.  dregið sér 945.000 krónur með því að millifæra fjárhæðina með einni færslu af  bankareikningi félagsins inn á persónulegan bankareikning sinn. L var sakfelld  í héraði fyrir brot gegn 1. mgr. 247. gr. almennra hegningarlaga nr. 19/1940 og  gert að sæta fangelsi í tvo mánuði sem bundið var skilorði til tveggja ára. L  byggði á því að henni hefði skort ásetning til auðgunar og að tilgangur  millifærslunnar hefði verið í því skyni að greiða verktökum og starfsmönnum G  ehf. vegna vinnu þeirra í tilefni af vatnstjóni í búð og á fasteign félagsins.  Landsréttur taldi skýringar L ótrúverðugar og ekki fá stoð í framburði vitna  sem gáfu skýrslu fyrir réttinum að undanskildu einu. Var niðurstaða héraðsdóms  staðfest um sakfellingu L fyrir umrædda háttsemi. Þá var L gerður hegningarauki  samkvæmt 78. gr. almennra hegningarlaga en að virtum sakarferli hennar og  atvika að öðru leyti var L ekki gerð sérstök refsing. Með vísan til 1. mgr.  238. gr. laga nr. 88/2008 um meðferð sakamála var ákveðið að L yrði gert að  greiða helming áfrýjunarkostnaðar málsins en að öðru leyti yrði  áfrýjunarkostnaður greiddur úr ríkissjóði.
+
+Heimild: https://island.is/domar/g-8f5908d2-ce40-4ec0-bc68-0ce64981b6e2
