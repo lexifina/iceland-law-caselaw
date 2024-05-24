@@ -1,0 +1,7 @@
+Mál nr. 329/2023, Landsréttur, dómur 2024-05-24.
+
+Efnisorð: Ábyrgðartrygging, Líkamstjón, Ökutæki, Orsakatengsl, Sönnun, Umferðarslys, Vátrygging, Viðurkenningarkrafa
+
+Reifun: Deilt var um hvort líkamstjón sem A varð fyrir eftir að hann  féll af reiðhjóli hafi hlotist af notkun tilgreindrar bifreiðar þannig að  bótaskylt væri úr ábyrgðartryggingu bifreiðarinnar, sbr. 4. og 8. gr. laga nr. 30/2019  um ökutækjatryggingar. Í dómi Landsréttar kom fram að ósannað væri að fall A af  hjólinu hefði hlotist af notkun bifreiðarinnar. Þá var heldur ekki talið að  líkamstjón það sem A varð fyrir í kjölfar fallsins, þegar hann rann eftir  veginum og utan í bifreiðina, teldist hafa hlotist af notkun bifreiðarinnar í  skilningi 1. mgr. 4. gr. laganna. Þrátt fyrir að bifreiðin hefði ekki verið  kyrrstæð yrði ekki talið að ákoma stefnda á hana hafi hlotist af akstri hennar  eða hreyfingu né sérstökum búnaði hennar eða eiginleikum sem ökutækis. Væri til  þess að líta að hún var á mjög lítilli ferð og var hvorki ekið á A né varð þess  valdandi að hann datt af hjóli sínu, heldur hefði A runnið, af orsökum ótengdum  bifreiðinni, eftir veginum og lent á hlið hennar. Yrði eins og atvikum væri  háttað að telja þátt bifreiðarinnar áþekkan því þegar hjólað væri á kyrrstæða  bifreið. Hefði A ekki sýnt fram á að líkamstjón hans hefði hlotist af notkun  bifreiðarinnar í skilningi ákvæðisins og var S því sýknað af kröfu hans.
+
+Heimild: https://island.is/domar/g-128ddd65-ae9f-44dd-8480-ffcf137e0e4c
