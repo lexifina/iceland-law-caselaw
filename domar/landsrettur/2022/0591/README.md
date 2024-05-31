@@ -1,0 +1,8 @@
+Mál nr. 591/2022, Landsréttur, dómur 2024-05-31.
+
+Efnisorð: Einkahlutafélag, Fjártjón, Skaðabætur, Sýkna, Umboð
+
+Reifun: Á höfðaði mál gegn S fyrir hönd dánarbús K til heimtu  skaðabóta vegna fjártjóns sem Á taldi sig hafa orðið fyrir vegna kostnaðar sem hún  hefði greitt sem hluthafi í B ehf. vegna rekstrarkostnaðar G hf. fram til 8.  janúar 2008. Hélt Á því fram að K heitinn hefði blekkt hana til að greiða  skuldbindingar hans vegna G hf. í kjölfar yfirtöku GB hf. á félaginu með nánar  tilgreindu samkomulagi. Í dómi Landsréttar kom fram að K hefði notið trausts  eigenda varðandi daglegan rekstur B ehf. K hefði haft umboð til undirritunar  samkomulagsins. Ekki yrði annað ráðið en að þegar áfrýjandi gaf umboð sitt, hefði  hún haft allar upplýsingar og forsendur til að átta sig til hlítar á þeim  skuldbindingum sem í samkomulaginu fólust. Hefði hún engan fyrirvara gert þegar  hún veitti samþykki sitt. Ekkert lægi fyrir í málinu um að K hefði við  undirritun umboðsins og um þátttöku Á í greiðslu umrædds kostnaðar blekkt Á og  þannig valdið henni fjártjóni með saknæmum og ólögmætum hætti, þannig að það  ylli bótaskyldu. Þá hélt Á því fram að K hefði blekkt sig til þess að greiða  kröfu vegna kaupa B ehf. á hlutum í Á hf. Í dómi Landsréttar kom fram að ekki lægi  annað fyrir en að Á hefði haft aðgang að öllum nauðsynlegum gögnum og  upplýsingum til að meta forsendur og þýðingu þessara gjörninga. Gögn málsins styddu  ekki þá fullyrðingu Á að K hefði blekkt hana til að inna þessa greiðslu af  hendi og þar með valdið henni tjóni með saknæmum og ólögmætum hætti svo  bótaskyldu varðaði. Var S því sýknuð af kröfum Á.
+
+
+Heimild: https://island.is/domar/g-96f0a3dc-b216-47ba-9e6e-ec43d28278e4
