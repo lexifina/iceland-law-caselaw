@@ -1,0 +1,8 @@
+Mál nr. 625/2023, Landsréttur, dómur 2024-05-31.
+
+Efnisorð: Eignaspjöll, Líkamsárás, Líkamstjón, Miskabætur, Skilorð, Sönnun
+
+Reifun: G var ákærður fyrir hegningarlagabrot í tveimur  ákæruliðum. Með þeim fyrri voru G gefin að sök eignaspjöll, sbr. 1. mgr. 257.  gr. almennra hegningarlaga nr. 19/1940, með því að hafa kýlt í bílstjórahurð tilgreindrar  bifreiðar. Samkvæmt síðari lið ákærunnar var G gefið að sök að hafa veist með  ofbeldi að A, bílstjóra bifreiðarinnar, hrint henni og slegið til hennar með  þeim afleiðingum að A hlaut marblett á vinstri upphandlegg, eymsli á vinstri  úlnlið og stífleika í baki, sbr. 1. mgr. 217. gr. sömu laga. Játaði G háttsemi  þá sem honum var gefin að sök samkvæmt fyrri ákærulið og var hann í héraði  sakfelldur fyrir þá háttsemi sem þar greindi. Þá var G sakfelldur fyrir að hafa  hrint A með þeim afleiðingum að A hlaut stífleika í baki en sýknaður af öðrum  sakargiftum samkvæmt sama ákærulið. Var G gert að sæta skilorðsbundnu fangelsi  í einn mánuð og greiða A 400.000 krónur í miskabætur ásamt tilgreindum  vöxtum. G áfrýjaði niðurstöðu héraðsdóms um sakfellingu samkvæmt framangreindum  ákærulið og krafðist sýknu. Í dómi Landsréttar kom fram að sannað þætti að G  hefði umrætt sinn veist að A með þeim hætti sem lýst væri í ákæru að teknu  tilliti til sakargifta sem hann var sýknaður af samkvæmt verknaðarlýsingu í  ákæru. Þá var staðfest niðurstaða héraðsóms um heimfærslu háttseminnar til  refsiákvæða. Loks var staðfest ákvæði hins áfrýjaða dóms um ákvörðun refsingar,  sakarkostnað og fjárhæð miskabóta.
+
+
+Heimild: https://island.is/domar/g-229beae6-b5c0-44dc-aca0-40df3d146268
