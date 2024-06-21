@@ -1,0 +1,7 @@
+Mál nr. 228/2024, Landsréttur, dómur 2024-06-21.
+
+Efnisorð: Ávana- og fíkniefni, Fíkniefnalagabrot, Játningarmál, Refsiákvörðun, Upptaka
+
+Reifun: A var sakfelldur fyrir stórfellt fíkniefnalagabrot, sbr. 173.  gr. a almennra hegningarlaga  nr.  19/1940   með  því  að   hafa  staðið  að   innflutningi  á  1.176,33 g af kókaíni með 78-89% styrkleika,  ætluðum til söludreifingar hér á landi í ágóðaskyni, en fíkniefnin flutti A til  landsins sem farþegi í flugi falin innvortis. Við meðferð málsins fyrir  héraðsdómi játaði A skýlaust brot sitt og var farið með málið sem játningarmál  samkvæmt heimild í 1. mgr. 164. gr. laga nr. 88/2008 um meðferð sakamála. Við  ákvörðun refsingar var til þess litið að A hefði ekki áður sætt refsingu. Jafnframt  var skírskotað til þess að hann hefði ekki verið eigandi nefndra fíkniefna eða  tekið þátt í skipulagningu á kaupum og innflutningi þeirra til Íslands en aðeins  hafa samþykkt að flytja efnin til landsins gegn greiðslu. Þá var horft til þess  að hann hefði játað sök skýlaust í málinu, sem og þess að hann var samvinnufús  við lögreglu við rannsókn málsins. Á hinn bóginn horfði til refsiþyngingar að  um hefði verið að ræða umtalsvert magn af kókaíni til landsins til  söludreifingar í ágóðaskyni og væri þáttur hans  ómissandi liður í því ferli að koma  efnunum í dreifingu hér á landi. Refsing A var ákveðin fangelsi í 18 mánuði.  Jafnframt voru fíkniefnin gerð upptæk.
+
+Heimild: https://island.is/domar/g-f94e87b5-28d1-4869-9810-60ca68243395
