@@ -1,0 +1,7 @@
+Mál nr. 625/2024, Landsréttur, dómur 2024-08-30.
+
+Efnisorð: Dómkvaðning matsmanns, Kærumál, Matsbeiðni
+
+Reifun: Kærður var  úrskurður héraðsdóms þar sem hafnað var beiðni A ehf. um dómkvaðningu matsmanns.  Með matsbeiðninni leitaði A ehf. svara við því hvert væri áætlað hlutfallslegt  söluvirði jarðarinnar C annars vegar og D hins vegar af heildarkaupverði í  samþykktu gagntilboði, svo og hvert væri hlutfallslegt söluvirði greiðslumarks  mjólkur og sauðfjár af heildarkaupverði í sama gagntilboði. Jafnframt óskaði A  ehf. eftir svari við áætluðu tapi á árlegum tekjum matsbeiðanda við að verða af  greiðslum fyrir námugröft úr árfarvegi í landi jarðanna og af greiðslum fyrir  útleigu lands og mannvirkja á jörðunum. Í úrskurði Landsréttar kom fram að ágreiningur  um hlutfallslegt verðmæti jarðanna og ætlað tekjutap A ehf. af landi og gæðum  jarðanna væri ekki meðal þeirra ágreiningsefna sem skiptastjóri hefði beint til  héraðsdóms til úrlausnar. Væri sú matsgerð sem A ehf. hygðist afla því  bersýnilega tilgangslaus til sönnunar í málinu, sbr. 3. mgr. 46. gr. laga nr.  91/1991 um meðferð einkamála, en eins og á stæði hefði ekki verið leyst úr  ágreiningi um ætlaðan forkaupsrétt B að jörðinni C. Var því staðfest niðurstaða  hins kærða úrskurðar um að hafna kröfu A ehf. um dómkvaðningu matsmanna  samkvæmt matsbeiðni hans.
+
+Heimild: https://island.is/domar/g-4744820d-50ea-4cc4-ac5d-e69260207861
