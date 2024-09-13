@@ -1,0 +1,7 @@
+Mál nr. 564/2024, Landsréttur, dómur 2024-09-13.
+
+Efnisorð: Frávísun frá héraðsdómi staðfest, Kærumál, Viðurkenningarkrafa
+
+Reifun: A höfðaði mál gegn T hf., S, Í, L og SÍ.  Krafðist hann þess að viðurkennt yrði að hann ætti rétt á bótum úr hendi T hf.  „á grundvelli 5. gr. laga nr. 111/2000, sbr. lög nr. 176/2000, vegna  líkamstjóns sem [hann] varð fyrir vegna meðferðar með lyfinu Cordarone á árunum  2012-2017“ Þá krafðist hann þess til vara að viðurkennt yrði að Í, L, T hf. og  S bæru „óskipt skaðabótaábyrgð á líkamstjóni sem [hann] varð fyrir vegna  meðferðar með lyfinu Cordarone á árunum 2012-2017“. Loks krafðist hann þess að úrskurður  úrskurðarnefndar velferðarmála 2. febrúar 2022, þar sem synjun SÍ á umsókn hans  um bætur samkvæmt lögum nr. 111/2000 um sjúklingatryggingu var staðfest, yrði  felldur úr gildi. Með hinum kærða úrskurði var málinu vísað frá dómi. Í  úrskurði Landsréttar kom fram að A hefði ekki aflað matsgerðar í samræmi við  reglur IX. kafla laga nr. 91/1991 um meðferð einkamála eða fært önnur haldbær sönnunargögn  því til stuðnings að líkur væru á að hann hefði orðið fyrir tjóni sem rekja  mætti til inntöku lyfsins. Þá var fallist á með héraðsdómi að það skorti  verulega á að fjallað væri með fullnægjandi hætti um ætlaðan bótagrundvöll  gagnvart hverjum og einum varnaraðila með vísan til viðeigandi lagaraka, þar  með talið vegna kröfu sem sett væri fram til þrautavara gegn SÍ. Var niðurstaða  hins kærða úrskurðar því staðfest.
+
+Heimild: https://island.is/domar/g-145dcf83-1441-4b11-be3e-d8232f0ab122
