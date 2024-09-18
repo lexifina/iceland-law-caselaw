@@ -1,0 +1,7 @@
+Mál nr. 3/2024, Hæstiréttur, dómur 2024-09-18.
+
+Efnisorð: Viðurkenningarkrafa, Hópuppsagnir, Uppsögn, Ráðgefandi álit, EFTA-dómstóllinn, EES-samningurinn, Opinberir starfsmenn, Málsástæða
+
+Reifun: V,  S  og  L  höfðuðu  mál  fyrir  hönd  félagsmanna  sinna og kröfðust þess að viðurkennt yrði að ákvörðun  Í  um  að  segja  upp  samningum um yfirvinnu á föstum forsendum við starfsmenn á stoðeiningum Landspítala hefði falið í sér hópuppsagnir í skilningi laga nr. 63/2000 um hópuppsagnir. Undir  rekstri  málsins  fyrir  Landsrétti var leitað  ráðgefandi  álits  EFTA-dómstólsins  um  hvernig  bæri  að  túlka  tilskipun  ráðsins  98/59/EB  um samræmingu laga aðildarríkjanna um hópuppsagnir, sem var innleidd í íslenskan rétt með lögum nr. 63/2000. Í áliti EFTA-dómstólsins kom meðal annars fram að það væri uppsögn í skilningi a-liðar 1. mgr. 1. gr. tilskipunarinnar þegar vinnuveitandi, einhliða og starfsmanni í óhag, gerði verulegar breytingar á meginþætti ráðningarsamnings af ástæðum sem tengdust ekki hlutaðeigandi launþegum. Hæstiréttur komst að þeirri niðurstöðu að lög nr. 63/2000 veittu opinberum starfsmönnum einnig réttarvernd fyrir hópuppsögnum. Þær  breytingar sem urðu á starfskjörum umræddra starfsmanna hefðu hins vegar ekki falið í sér verulegar breytingar á meginþætti ráðningarsamnings þeirra og því ekki um hópuppsagnir að ræða. Samkvæmt framangreindu var kröfum V, S og L hafnað.
+
+Heimild: https://island.is/domar/s-AA66B28B-932D-4FB6-AEB0-1C57ACCB7513
