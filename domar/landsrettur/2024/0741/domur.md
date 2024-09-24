@@ -1,0 +1,311 @@
+# Lögreglustjórinn á Suðurnesjum (Daníel Reynisson aðstoðarsaksóknari)
+ gegn 
+X (Leó Daðason lögmaður)
+
+LANDSRÉTTUR
+
+Úrskurður þriðjudaginn 24. september 2024.
+
+Mál nr. 741/2024:
+
+Lögreglustjórinn á Suðurnesjum
+
+(Daníel Reynisson aðstoðarsaksóknari)
+
+gegn
+
+X
+
+(Leó Daðason lögmaður)
+
+Lykilorð
+
+Kærumál. Gæsluvarðhald. Útlendingur.
+
+Útdráttur
+
+Staðfestur var úrskurður héraðsdóms um að X skyldi sæta gæsluvarðhaldi á
+
+grundvelli laga nr. 80/2016 um útlendinga.
+
+Úrskurður Landsréttar
+
+Landsréttardómararnir Kristinn Halldórsson, Ragnheiður Bragadóttir og Símon
+
+Sigvaldason kveða upp úrskurð í máli þessu.
+
+Málsmeðferð og dómkröfur aðila
+
+1 Varnaraðili skaut málinu til Landsréttar með kæru 21. september 2024, sem barst
+
+réttinum ásamt kærumálsgögnum 23. sama mánaðar. Kærður er úrskurður
+
+Héraðsdóms Reykjaness 19. september 2024 í málinu nr. […]/2024 þar sem
+
+varnaraðila var gert að sæta áfram gæsluvarðhaldi, þó ekki lengur en til
+
+miðvikudagsins 2. október 2024, klukkan 16. Kæruheimild er í l-lið 1. mgr. 192. gr.
+
+laga nr. 88/2008 um meðferð sakamála.
+
+2 Sóknaraðili krefst þess að hinn kærði úrskurður verði staðfestur.
+
+3 Varnaraðili krefst þess að hinn kærði úrskurður verði felldur úr gildi en til vara að
+
+vægari úrræðum verði beitt. Þá er krafist þóknunar til handa skipuðum verjanda fyrir
+
+Landsrétti.
+
+Niðurstaða
+
+4 Samkvæmt gögnum málsins sætir varnaraðili nálgunarbanni gagnvart dætrum sínum
+
+á grundvelli ákvarðana sóknaraðila 28. ágúst 2024.
+
+5 Með úrskurðum Landsréttar 28. ágúst 2024 í máli nr. 682/2024 og 10. september 2024
+
+í máli nr. 710/2024 var því slegið föstu að uppfyllt væru skilyrði b-liðar 1. mgr. 115.
+
+gr. laga nr. 80/2016 um útlendinga til þess að gera varnaraðila að sæta gæsluvarðhaldi.
+
+Er ekkert fram komið í málinu um að skilyrði ákvæðisins séu ekki lengur uppfyllt og
+
+þykja vægari úrræði en gæsluvarðhald ekki vera tæk. Svo sem vísað var til í
+
+2
+
+fyrrgreindum úrskurðum Landsréttar gilda tímatakmarkanir 3. mgr. 115. gr. laga nr.
+
+80/2016 ekki um úrræði samkvæmt b-lið 1. mgr. sömu greinar.
+
+6 Sóknaraðili hefur lagt fyrir Landsrétt upplýsingaskýrslu ríkislögreglustjóra þar sem
+
+rakin er vinna heimferða- og fylgdadeildar embættisins frá 7. ágúst 2024 við að
+
+framkvæma ákvörðun Útlendingastofnunar frá 29. júlí sama ár í máli varnaraðila. Í
+
+niðurlagi skýrslunnar kemur fram að áformað sé að flytja varnaraðila úr landi 26.
+
+september næstkomandi. Þegar það og efni skýrslunnar að öðru leyti er virt og í ljósi
+
+allra atvika málsins verður ekki talið að beiting gæsluvarðhalds nú feli í sér
+
+ósanngjarna ráðstöfun gagnvart varnaraðila í skilningi 4. mgr. 115. gr. laga nr.
+
+80/2016.
+
+7 Með vísan til alls framangreinds verður hinn kærði úrskurður staðfestur.
+
+8 Samkvæmt 1. mgr. 38. gr. laga nr. 88/2008, sbr. 1. mgr. 13. gr. laga nr. 80/2016,
+
+greiðist úr ríkissjóði þóknun skipaðs verjanda varnaraðila fyrir Landsrétti, sem
+
+ákveðin verður að meðtöldum virðisaukaskatti eins og í úrskurðarorði greinir.
+
+Úrskurðarorð:
+
+Hinn kærði úrskurður er staðfestur.
+
+Þóknun skipaðs verjanda varnaraðila, Leós Daðasonar lögmanns, 161.200 krónur,
+
+greiðist úr ríkissjóði.
+
+Úrskurður Héraðsdóms Reykjaness 19. september 2024
+
+Mál þetta var þingfest og tekið til úrskurðar 19. september 2024.
+
+Sóknaraðili er Lögreglustjórinn á Suðurnesjum.
+
+Varnaraðili er X, kt. […].
+
+Dómkröfur
+
+Þess er krafist að X, kt. […], sæti áframhaldandi gæsluvarðhaldi með úrskurði Héraðsdóms Reykjaness,
+
+til miðvikudagsins 2. október 2024, kl. 16:00.
+
+Málsatvik
+
+Í greinargerð sóknaraðila er atvikum lýst svo: Varnaraðili kom til landsins þann 2. október 2017 og sótti
+
+um alþjóðlega vernd. Þann 20. mars 2019 var varnaraðila birt ákvörðun þess efnis að honum væri veitt
+
+alþjóðleg vernd hér á landi og veitt dvalarleyfi á Íslandi til fjögurra ára.
+
+Þann 19. ágúst 2020 barst lögreglu erindi frá […] um lögreglurannsókn á brotum varnaraðila gegn […]
+
+barnungum dætrum sínum hér á landi og víðar, þ.e. áður en þau komu til landsins. Börnin hafa verið vistuð
+
+utan heimilis varnaraðila og móður frá því í ágúst 2020.
+
+3
+
+Varnaraðili var úrskurðaður til að sæta nálgunarbanni í júlí 2021. Hann hefur sætt samfelldu
+
+gæsluvarðhaldi og afplánun dóma frá 26. október 2021. Varnaraðili hefur þrívegis hlotið fangelsisdóma
+
+vegna brota gegn almennum hegningarlögum nr. 19/1940, ákvæðum 218. gr. b., 232. gr. og 232. gr. a,
+
+samtals refsingu í tvö ár og níu mánuði.
+
+Þann 29. apríl 2024 tók Útlendingastofnun ákvörðun um að afturkalla alþjóðlega vernd varnaraðila og
+
+honum synjað um dvalarleyfi. Þá var tekin ákvörðun um brottvísun frá landinu á grundvelli c. liðar 1. mgr.
+
+99. gr. laga um útlendinga og honum ákveðið endurkomubann hingað til lands í tíu ár. Varnaraðili kærði
+
+þá ákvörðun til kærunefndar Útlendingamála. Þann 2. ágúst sl. var kveðinn upp úrskurður kærunefndar
+
+Útlendingamála í máli varnaraðila og var þar ákvörðun Útlendingastofnunar staðfest.
+
+Varnaraðili lauk afplánun dóma sinna þann 11.7.2024 kl. 08:00 og var handtekinn á ný þar sem hann er
+
+ólöglegur í landinu og á grundvelli þess að hann teljist ógn við almannaöryggi og allsherjarreglu og
+
+sérstaklega hættulegur […] dætrum sínum. Varnaraðili hefur frá þeim tíma sætt gæsluvarðhaldi, sbr.
+
+úrskurði héraðsdóms Reykjaness og Landsréttar þess efnis. Nú síðast var úrskurður héraðsdóms staðfestur
+
+af Landsrétti í máli nr. 710/2024.
+
+Vísast að öðru leiti til meðfylgjandi gagna málsins.
+
+Lagarök
+
+Í greinargerð er krafa sóknaraðila rökstudd þannig: Varnaraðili sætir nálgunarbanni gagnvart […] dætrum
+
+sínum allt til 28. ágúst. 2025. Landsréttur staðfesti nálgunarbannið með úrskurðum sínum þann 17.
+
+september sl.
+
+Varnaraðili hefur ítrekað gerst sekur um ítrekuð og alvarleg ofbeldisbrot og önnur brot í nánu sambandi,
+
+s.s. umsáturseinelti og brot á nálgunarbanni gegn dætrum sínum sem og brot gegn fyrrum eiginkonu sinni.
+
+Þegar hefur sýnt sig að varnaraðili láti þvingunarúrræði eins og nálgunarbönn ekki stöðva sig í því að setja
+
+sig í samband við brotaþola og nálgast þá með öðrum hætti.
+
+Varnaraðili er í ólöglegri dvöl hér á landi, honum hefur verið brottvísað frá landinu og gert að sæta 10 ára
+
+endurkomubanni. Liggur nú fyrir endanleg niðurstaða íslenskra yfirvalda þess efnis, sbr. fyrirliggjandi
+
+niðurstöðu, sbr. úrskurð kærunefndar Útlendingamála frá 2. ágúst sl.
+
+Sóknaraðili telur að skilyrði 4. mgr. 105. gr., sbr., b. og g. liða 1. mgr. 115. gr. laga um útlendinga nr.
+
+80/2016. Til vara byggir sóknaraðili jafnframt á að d. liðar 1. mgr. 95. gr. laga um meðferð sakamála nr.
+
+88/2008 séu einnig uppfyllt, þ.e. að varnaraðili hafi sýnt af sér hegðun sem gefi til kynna að hann ógni
+
+allsherjarreglu og almannahagsmunum og gæsluvarðhald sé nauðsynlegt til að verja börn sakbornings fyrir
+
+árásum hans og skaða. Þá sé gæsluvarðhald nauðsynlegt til að tryggja framkvæmd ákvörðunar um að
+
+útlendingur skuli yfirgefa landið enda liggur fyrir ákvörðun Útlendingastofnunar þess efnis, sem nú hefur
+
+verið staðfest af kærunefnd Útlendingamála sem fyrr segir. Í þessu sambandi vísa sóknaraðili til
+
+umfjöllunar Landsréttar í máli nr. 710/2024.
+
+Vinna við framkvæmd brottvísunar varnaraðila hefur verið í fullum gangi hjá Heimferða- og fylgdardeildar
+
+Ríkislögreglustjóra, en varnaraðili hefur tvöfalt ríkisfang og óskaði eftir að vera fluttur til […]. Þann 28.
+
+ágúst sl dró varnaraðili til baka samþykki sitt um að fara sjálfviljugur til baka til […] og því er nú unnið
+
+að þvinguðum flutningi hans til […]. Ljóst er að undirbúningur og framkvæmd ferðar og fylgdar
+
+varnaraðila frá landinu til […] mun taka einhvern tíma til viðbótar, en nú er sú vinna vel á veg komin og
+
+stendur til að flytja varnaraðila af landi brott þann 26. september 2024. Vísast til upplýsingaskýrslu frá
+
+embætti Ríkislögreglustjóra dags. 17.9.2024.
+
+4
+
+Þá ber að vísa til þess að þegar lögregla birti varnaraðila ákvarðanir um áframhaldandi nálgunarbann
+
+gagnvart dætrum hans þann 30. ágúst sl. vildi hann sérstaklega taka það fram að hann hefði sagt ósatt um
+
+samkynhneigð sína við umsókn um alþjóðlega vernd, hann og kona hann hefðu eingöngu sagt þetta í því
+
+skyni að auðvelda honum að fá vernd á Íslandi.
+
+Með vísan til fyrri háttsemi varnaraðila og ítrekaðra og alvarlegra brota, einkum gegn barnungum dætrum
+
+sínum og þeim skaða sem hann hefur valdið þeim séu vægari úrræði ekki möguleg sbr. 114. gr. laga um
+
+útlendinga.
+
+Með vísan til alls framangreinds er það mat lögreglu að skilyrði 4. mgr. 105. gr., sbr. b. og g. liða 1. mgr.
+
+115. gr. laga um útlendinga nr. 80/2016 en til vara byggir sóknaraðili kröfu sína á d. lið 1. mgr. 95. gr. laga
+
+um meðferð sakamála nr. 88/2008 séu uppfyllt og því sé nauðsynlegt að varnaraðila verði með úrskurði
+
+dómsins gert að sæta gæsluvarðhaldi til miðvikudagsins 2. október 2024, kl. 16:00.
+
+Niðurstaða
+
+Eins og rakið er í greinargerð sóknaraðila hefur varnaraðila verið brottvísað frá landinu og gert að sæta 10
+
+ára endurkomubanni með úrskurði kærunefndar Útlendingamála frá 2. ágúst sl.en með þeim úrskurði var
+
+úrskurður kærunefndar Útlendingamála í máli varnaraðila staðfestur.
+
+Að auki sætir varnaraðili nálgundarbanni gegn […] dætrum sínum. Var sú niðurstaða staðfestt í Landsréttur
+
+þann 17. september sl. Varnaraðili hefur ítrekað gerst sekur um alvarleg ofbeldisbrot og hefur nú afplánað
+
+refsidóma vegna þess.
+
+Vinna við framkvæmd brottvísunar varnaraðila hefur verið í fullum gangi hjá Heimferða- og fylgdardeildar
+
+Ríkislögreglustjóra, en varnaraðili hefur tvöfalt ríkisfang og óskaði eftir að vera fluttur til […]. Þann 28.
+
+ágúst sl dró varnaraðili til baka samþykki sitt um að fara sjálfviljugur til baka til […] og því er nú unnið
+
+að þvinguðum flutningi hans til […]. Ljóst er að undirbúningur og framkvæmd ferðar og fylgdar
+
+varnaraðila frá landinu til […] mun taka einhvern tíma til viðbótar, en nú er sú vinna vel á veg komin og
+
+stendur til að flytja varnaraðila af landi brott þann 26. september 2024.
+
+Samkvæmt 3. mgr. 115. gr. laga nr. 80/2016 skal gæsluvarðhald vegna brottflutnings að jafnaði ekki vara
+
+lengur en í tvær vikur. Varnaraðila var síðast gert að sæta gæsluvarðhaldi þann 5. september sl. til dagsins
+
+í dag. Samkvæmt lokamálslið 3. mgr. 115. gr. laga nr. 80/2016 má því aðeins framlengja gæsluvarðhaldi
+
+ef útlendingur fer ekki sjálfviljugur úr landi og líkur séu á að hann muni annars koma sér undan framkvæmd
+
+ákvörðunar sbr. 3. mgr. 105. gr. sömu laga. Fyrir liggur að varnaraðili hefur dregið til baka ósk sína um að
+
+fara sjálfviljugur til […] og eins og að framan er rakið hófst þá vinna við að koma varnaraðila til […].
+
+Varnaraðili mótmælir kröfunni og krefst þess að henni verði hafnað og til vara að vægari úrræðum verði
+
+beitt.
+
+Til að vernda framangreinda hagsmuni, m.a. vegna nálgunarbanns sem enn er í gildi gagnvart dætrum
+
+varnaraðila þykir ekki nægilegt að beita vægara úrræði.
+
+Þá gilda tímatakmarkanir 3. mgr. 115. gr. laganna ekki um úrræði samkvæmt b-lið 1. mgr. sömu greinar.
+
+Eru skilyrði 4. mgr. 105. gr., sbr., b. og g. liða 1. mgr. 115. gr. laga um útlendinga nr. 80/2016 uppfyllt.
+
+Með vísan til þessa og greinargerðar sóknaraðila verður krafan tekin til greina eins og segir í úrskurðarorði.
+
+Þá skal þóknun skipaðs verjanda varnaraðila, Leós Daðasonar lögmanns, 130.000 krónur að meðtöldum
+
+virðisaukaskatti, greidd úr ríkissjóði.
+
+Úrskurðarorð
+
+Varnaraðili, […], kt. […], skal sæta áframhaldandi gæsluvarðhaldi, þó ekki lengur en til miðvikudagsins
+
+2. október 2024, kl. 16:00.
+
+Þóknun skipaðs verjanda varnaraðila, Leós Daðasonar, 130.000 krónur, skal greidd úr ríkissjóði.
