@@ -1,0 +1,8 @@
+Mál nr. 237/2023, Landsréttur, dómur 2024-09-26.
+
+Efnisorð: Aðild, Lögvarðir hagsmunir, Samkeppni, Stjórnvaldsákvörðun
+
+Reifun: S hf. höfðaði mál gegn SE til  ógildingar á úrskurði áfrýjunarnefndar samkeppnismála í máli 1/2021 þar sem  kæru S hf. var vísað frá áfrýjunarnefndinni. Kæra S hf. til nefndarinnar sneri  að ákvörðun SE sem fólst í gerð sáttar SE og E hf. en með sáttinni skuldbatt E  hf. sig meðal annars til þess að hætta viðskiptalegu sambandi við S hf., væri  það til staðar. Með hinum áfrýjaða dómi var úrskurður áfrýjunarnefndarinnar  felldur úr gildi. Í dómi Landsréttar kom fram að aðilar að samráðsmáli sem til  rannsóknar væri og ekki hefðu viðurkennt brot, eins og átti við um S hf., gætu  ekki talist aðilar að sátt málsaðila sem viðurkennt hefði brot. Ætti það bæði  við um þau skilyrði sem viðkomandi aðili undirgengist með sáttinni og greiðslu  sektar. Aðild að stjórnsýslumáli er varðaði ólögmætt samráð sem væri lokið  gagnvart einum aðila gæti ekki sjálfkrafa leitt til aðildar annarra málsaðila  að þeirri úrlausn, enda beindust þau málalok að þeim sem gengist undir sáttina.  Landsréttur vísaði til þess að við rannsókn SE á ætluðum brotum S hf. hefði  félagið átt þess kost að koma að sínum sjónarmiðum, meðal annars varðandi  skuldbindingar E hf. samkvæmt sátt E hf. við SE og áhrif sáttarinnar á hagsmuni  S hf. Var S hf. því ekki talið hafa sýnt fram á að félagið hefði lögvarða  hagsmuni af úrlausn um hvaða skuldbindingu E hf. gekkst undir gagnvart SE með  sátt þeirra á milli. S hf. var því ekki talið njóta kæruaðildar fyrir  áfrýjunarnefnd samkeppnismála vegna þeirrar ákvörðunar SE sem fólst í gerð  sáttarinnar. Var SE því sýknað af kröfum S hf.
+
+
+Heimild: https://island.is/domar/g-4cb58f82-f423-48cc-a152-638ad1b400f5
