@@ -4,376 +4,6 @@ A (Fjölnir Vilhjálmsson lögmaður)
 
 LANDSRÉTTUR
 
-Dómur fimmtudaginn 6. mars 2025.
-
-Mál nr. 334/2024:
-
-Lloyd‘s Insurance Company S.A.
-
-(Hannes J. Hafstein lögmaður)
-
-gegn
-
-A
-
-(Fjölnir Vilhjálmsson lögmaður)
-
-Lykilorð
-
-Vátrygging.
-
-Vátryggingarsamningur.
-
-Líkamstjón.
-
-Sönnun.
-
-Sönnunargögn.
-
-Sönnunarbyrði. Matsbeiðni. Gagnaöflun. Málshraði. Dómkvaðning matsmanns.
-
-Útdráttur
-
-A krafðist bóta úr vátryggingu útgefinni af L vegna líkamstjóns sem hann taldi sig
-
-hafa orðið fyrir er hann féll úr stiga við vinnu sína. L hafnaði bótaskyldu einkum
-
-sökum þess að A hefði vanrækt verulega upplýsingaskyldu samkvæmt 1. mgr. 82. gr.
-
-laga nr. 30/2004 um vátryggingasamninga með því að upplýsa ekki um atvik sem A
-
-vissi, eða hefði mátt vita, að hefðu verulega þýðingu fyrir mat á áhættu. Þá hefði
-
-ástæða þess að A féll úr stiga ekki verið vegna utanaðkomandi aðstæðna og því ekki
-
-um slys að ræða auk þess sem ósannað væri að A hafi vegna þessa atviks verið ófært
-
-með öllu að gegna sínu fyrra starfi. Í dómi Landsréttar var ekki fallist á að A hefði
-
-með sviksamlegum hætti vanrækt upplýsingaskyldu sína en í umsókn um
-
-vátrygginguna hefði A upplýst að hann hefði þjáðst af brjósklosi, tognað í baki eða
-
-fundið fyrir öðrum vandamálum „tengdum hrygg/mænu“. Þá veitti A umboð til að
-
-afla frekari upplýsinga frá læknum og heilsugæslu með sérstakri yfirlýsingu sem var
-
-að finna í umsókninni. Hefði L því verið í lófa lagið að kalla eftir frekari upplýsingum
-
-um vandamál tengd baki A sem L teldi að gætu haft þýðingu. Með vísan til forsendna
-
-hins áfrýjaða dóms var sú niðurstaða staðfest að leggja bæri til grundvallar að A
-
-hefði orðið fyrir slysi er hann féll úr stiga við vinnu auk þess sem L var látinn bera
-
-hallann af sönnunarskorti um að A væri ekki varanlega óvinnufær til að gegna sínu
-
-fyrra starfi vegna slyssins. Samkvæmt því en að öðru leyti með vísan til forsendna hins
-
-áfrýjaða dóms var hann staðfestur.
-
-Dómur Landsréttar
-
-Mál þetta dæma landsréttardómararnir Aðalsteinn E. Jónasson, Jón Höskuldsson og
-
-Kristbjörg Stephensen.
-
-Málsmeðferð og dómkröfur aðila
-
-1 Áfrýjandi skaut málinu til Landsréttar 19. apríl 2024. Áfrýjað er dómi Héraðsdóms
-
-Reykjaness 26. mars 2024 í málinu nr. E-[…]/2023.
-
-2
-
-2 Áfrýjandi krefst þess að hinum áfrýjaða dómi verði hrundið og hann sýknaður af
-
-kröfum stefnda. Þá krefst hann málskostnaðar í héraði og fyrir Landsrétti.
-
-3 Stefndi krefst þess að hinn áfrýjaði dómur verði staðfestur og málskostnaðar eins og
-
-málið væri eigi gjafsóknarmál.
-
-4 Málið var flutt um formhlið 17. september 2024, sbr. 2. mgr. 161. gr. laga nr. 91/1991
-
-um meðferð einkamála.
-
-5 Með úrskurði Landsréttar 26. september 2024 var dómur héraðsdóms ómerktur og
-
-málinu vísað heim í hérað til löglegrar meðferðar.
-
-6 Með dómi Hæstaréttar 9. desember 2024 í máli nr. 51/2024 var úrskurður Landsréttar
-
-felldur úr gildi og lagt fyrir dóminn að taka málið til meðferðar á ný.
-
-Niðurstaða
-
-7 Málsatvik eru skilmerkilega rakin í hinum áfrýjaða dómi en svo sem þar kemur fram
-
-varðar ágreiningur málsins það álitaefni hvort fallast beri á kröfu stefnda um greiðslu
-
-vátryggingarbóta á grundvelli vátryggingarskírteinis 20. nóvember 2019. Er krafan
-
-vegna líkamstjóns sem stefndi varð fyrir er hann féll úr stiga við vinnu 18. mars 2021.
-
-8 Sýknukrafa áfrýjanda er einkum á því reist að stefndi hafi vanrækt verulega
-
-upplýsingaskyldu
-
-samkvæmt
-
-1.
-
-mgr.
-
-82.
-
-gr.
-
-laga
-
-nr.
-
-30/2004
-
-um
-
-vátryggingarsamninga þar sem meðal annars kemur fram að vátryggingartaki, eða
-
-eftir atvikum vátryggður, skuli að eigin frumkvæði veita upplýsingar um sérstök atvik
-
-sem hann veit, eða má vita, að hafi verulega þýðingu fyrir mat félagsins á áhættu.
-
-Byggir áfrýjandi á að stefndi hafi með sviksamlegum hætti vanrækt þessa lögbundnu
-
-upplýsingaskyldu og beri áfrýjandi því ekki ábyrgð á ætluðum vátryggingaratburði,
-
-sbr. 1. mgr. 83. gr. sömu laga. Hafi áfrýjanda þannig verið heimilt að fara með
-
-trygginguna eins og hún hefði aldrei verið tekin, synja um greiðslu bóta og
-
-endurgreiða iðgjöld. Til stuðnings þessari málsástæðu vísar áfrýjandi til þess að í
-
-sjúkraskrá stefnda komi fram að hann hafi dvalið á sjúkrahúsi 16. til 20. mars 2015
-
-vegna alvarlegra bakverkja og að sterk verkjalyf hafi verið notuð til að verkjastilla
-
-hann. Einnig hafi verið skráð koma á heilsugæslu 17. janúar 2017 vegna bakverkja og
-
-þá tekið fram að stefndi hefði lengi verið með mjóbaksverki og farið í sjúkraþjálfun.
-
-Honum hafi verið ávísað verkjastillandi og bólgueyðandi lyfjum til að lina verki. Þá
-
-hafi stefndi beðið 22. ágúst 2019 um verkjastillandi og bólgueyðandi lyf vegna
-
-bakverkja og fram komi að hann hafi lengi tekið það lyf.
-
-9 Auk framangreinds byggir áfrýjandi sýknukröfu sína á því að ástæða þess að stefndi
-
-féll í stiga 18. mars 2021 hafi ekki verið vegna utanaðkomandi aðstæðna og hafi því
-
-ekki verið um slys að ræða. Þá sé ósannað að stefnda sé vegna þess atviks ófært með
-
-öllu að gegna starfi skiltagerðarmanns sem hann gegndi á þeim tíma.
-
-10 Svo sem nánar er rakið í hinum áfrýjaða dómi upplýsti stefndi í umsókn sinni um
-
-vátrygginguna að hann hefði þjáðst af brjósklosi, tognað í baki eða fundið fyrir öðrum
-
-3
-
-vandamálum „tengdum hrygg/mænu“. Þá kom þar jafnframt fram að er stefndi var 12
-
-ára hefðu tveir hryggjaliðir lagst saman auk þess sem hann hefði dottið af vinnupalli
-
-árið 1999, verið frá vinnu í tvær vikur vegna baks og þurft að sækja nokkra tíma í
-
-sjúkraþjálfun.
-
-11 Sé horft til framangreindra upplýsinga sem stefndi veitti í umsókn sinni um
-
-vátrygginguna verður ekki fallist á að hann hafi með sviksamlegum hætti vanrækt
-
-upplýsingaskyldu sína samkvæmt 1. mgr. 82. gr. laga nr. 30/2004. Er þá horft til þess
-
-að þær upplýsingar úr sjúkraskrá stefnda sem áfrýjandi vísar til og raktar eru í
-
-efnisgrein 8 samræmast þeim upplýsingum sem fram komu í umsókn stefnda um að
-
-hann hefði glímt við ýmis vandamál tengd baki. Þá veitti stefndi áfrýjanda umboð til
-
-að afla frekari upplýsinga frá læknum og heilsugæslu með sérstakri yfirlýsingu sem
-
-var að finna í umsókninni. Var áfrýjanda samkvæmt því í lófa lagið að kalla eftir
-
-frekari upplýsingum um vandamál tengd baki stefnda, teldi hann að þær gætu haft
-
-þýðingu fyrir mat á þeirri áhættu sem fylgdi því að samþykkja umsóknina. Mátti
-
-stefndi að fyrra bragði ætla að það yrði gert teldi áfrýjandi það nauðsynlegt. Verður
-
-samkvæmt þessu ekki fallist á að áfrýjandi beri ekki ábyrgð vegna þess að stefndi hafi
-
-sviksamlega vanrækt upplýsingaskyldu sína, sbr. 1. mgr. 83. gr. laga nr. 30/2004.
-
-Hefur engin áhrif á þessa niðurstöðu þótt fram hafi komið í umsókn stefnda um
-
-vátrygginguna að fyrrgreindum tveimur tilvikum, sem áttu sér stað er hann var 12 ára
-
-og árið 1999, hefðu ekki fylgt nein eftirmál. Er þá einkum horft til þess að gögn
-
-málsins bera ekki annað með sér en að stefndi hafi, þrátt fyrir þessi tilvik, getað
-
-stundað vinnu án vandræða allt þar til hann féll úr stiganum 18. mars 2021. Svo sem
-
-rakið er í efnisgrein 15 liggur auk þess ekki annað fyrir en að óvinnufærni stefnda sé
-
-vegna verkja frá vinstri öxl og hálsi en ekki baki. Af sömu ástæðu og að framan greinir
-
-verður ekki fallist á að efni séu til að fella ábyrgð áfrýjanda niður í heild eða að hluta
-
-með stoð í 2. mgr. 83. gr. laga nr. 30/2004, sbr. 3. mgr. sömu greinar.
-
-12 Með vísan til forsendna hins áfrýjaða dóms verður sú niðurstaða staðfest að leggja
-
-beri til grundvallar að stefndi hafi orðið fyrir slysi er hann féll úr stiga við vinnu 18.
-
-mars 2021.
-
-13 Samkvæmt 1. mgr. 46. gr. laga nr. 91/1991 hafa málsaðilar einkamála forræði á
-
-sönnunarfærslu og ráða því þar með hvernig þeir færa sönnur á atvik sem um er deilt.
-
-Stefndi kaus að fara þá leið að afla einhliða álitsgerðar læknis um afleiðingar slyssins
-
-og hvort hann hefði orðið með öllu óvinnufær vegna þess. Byggist krafa hans á
-
-álitsgerð læknis 24. ágúst 2023 en ekki er þar um að ræða álit samkvæmt 10. gr.
-
-skaðabótalaga nr. 50/1993 eða matsgerð samkvæmt IX. kafla laga nr. 91/1991. Í
-
-álitsgerðinni er því slegið föstu að stefndi hefði orðið varanlega óvinnufær til að gegna
-
-starfi skiltagerðarmanns vegna slyssins.
-
-14 Tildrög þess að álitsgerðarinnar var aflað eru að í héraðsdómsstefnu, sem þingfest var
-
-12. apríl 2023, kom fram að til stæði af hálfu stefnda að afla einhliða álitsgerðar þar
-
-sem lagt yrði mat á þá áverka sem hann teldi sig hafa orðið fyrir 18. mars 2021. Kom
-
-4
-
-þar jafnframt fram áskilnaður um rétt til að óska eftir dómkvaðningu matsmanna til
-
-að meta starfsorkuskerðingu stefnda ef síðar kæmu fram mótmæli af hálfu áfrýjanda
-
-við álitsgerðinni. Álitsgerðin var lögð fram í héraði 4. september 2023 en af gögnum
-
-máls verður ráðið að áfrýjanda gafst kostur á að koma sínum sjónarmiðum á framfæri
-
-við vinnslu hennar. Var málinu frestað til frekari gagnaöflunar og tekið fyrir á ný 26.
-
-október 2023. Var þá aftur bókað að málsaðilar tækju sér frest til að kynna sér gögn
-
-málsins og afla frekari sönnunargagna. Gagnaöflun var svo lýst lokið í fyrirtöku 16.
-
-nóvember sama ár. Ágreiningslaust er að álitsgerðinni var ekki mótmælt af hálfu
-
-áfrýjanda í fyrrgreindum fyrirtökum. Þá var því ekki mótmælt af hálfu áfrýjanda að
-
-læknirinn gæfi skýrslu um álitsgerðina við aðalmeðferð málsins í héraði 22. febrúar
-
-2024.
-
-15 Samkvæmt 1. mgr. 44. gr. laga nr. 91/1991 sker dómari úr hverju sinni eftir mati á
-
-þeim gögnum sem hafa komið fram í máli hvort staðhæfing um umdeilt atvik teljist
-
-sönnuð. Í álitsgerðinni sem krafa stefnda er reist á er heilsufarssaga stefnda fyrir slysið
-
-18. mars 2021 rakin. Er þar að finna umfjöllun um fyrrgreind bakvandamál sem hann
-
-hefði glímt við allt frá því hann varð 12 ára gamall er tveir hryggjaliðir lögðust saman.
-
-Þá er þar að finna umfjöllun um fyrrgreint slys sem hann lenti í 2005 er hann datt af
-
-vinnupalli og þursabit sem hann fékk árið 2015 sem leiddi til þess að hann var lagður
-
-inn á bráðamóttöku. Er haft eftir stefnda að hann hefði aldrei verið frá vinnu vegna
-
-bakverkjanna og getað unnið sína vinnu sem skiltagerðarmaður allt fram að slysinu
-
-18. mars 2021. Í álitsgerðinni er næst vikið að slysinu og þeim skoðunum og
-
-greiningum sem gerðar voru á stefnda í kjölfar þess. Þá er fjallað um líkamsskoðun
-
-læknisins á stefnda. Er komist að þeirri niðurstöðu að afleiðingar slyssins séu að
-
-stefndi sé ófær um að vinna sem skiltagerðarmaður vegna verkja frá vinstri öxl og
-
-hálsi. Sem fyrr segir gaf læknirinn skýrslu við aðalmeðferð málsins í héraði þar sem
-
-hann svaraði spurningum frá lögmönnum beggja málsaðila. Af hálfu áfrýjanda voru
-
-engin gögn lögð fram við meðferð málsins fyrir héraðsdómi sem hnekkja eða draga
-
-úr sönnunargildi álitsgerðarinnar.
-
-16 Sé horft til alls framangreinds verður áfrýjandi látinn bera hallann af sönnunarskorti
-
-um að stefndi sé ekki varanlega óvinnufær til að gegna starfi skiltagerðarmanns vegna
-
-slyssins 18. mars 2021. Freistaði áfrýjandi þess fyrst við meðferð máls hér fyrir dómi
-
-að afla matsgerðar á grundvelli IX. kafla laga nr. 91/1991 til að renna stoðum undir
-
-þá málsástæðu sína. Var beiðninni hafnað með ákvörðun Landsréttar 19. desember
-
-2024 á þeim grunni að hann hefði vanrækt að nýta þá ríflegu fresti sem hann naut við
-
-meðferð málsins fyrir héraðsdómi til að bregðast við framlagningu álitsgerðarinnar.
-
-Hefði sú vanræksla stangast á við þá meginreglu einkamálaréttarfars að málsaðilum
-
-beri að tefla fram þeim sönnunargögnum sem þeir hafa í hyggju að reisa málatilbúnað
-
-sinn á svo fljótt sem kostur er, sbr. til hliðsjónar dóm Hæstaréttar 23. febrúar 2015 í
-
-máli nr. 104/2015. Þá taldi dómurinn, með vísan til þeirra atvika sem rakin eru í
-
-efnisgrein 14, að beiðni um öflun matsgerðar fyrst hér fyrir dómi væri til þess fallin
-
-5
-
-að raska verulega þeim grundvelli máls sem lagður var af hálfu málsaðila við meðferð
-
-þess fyrir héraðsdómi.
-
-17 Samkvæmt framangreindu en að öðru leyti með vísan til forsendna hins áfrýjaða dóms
-
-verður hann staðfestur, þar með talið um málskostnað.
-
-18 Verður áfrýjanda gert að greiða stefnda málskostnað vegna meðferðar málsins fyrir
-
-Landsrétti sem greiðist í ríkissjóð. Um gjafsóknarkostnað vegna reksturs málsins hér
-
-fyrir dómi fer samkvæmt því sem í dómsorði greinir.
-
-Dómsorð:
-
-Hinn áfrýjaði dómur skal vera óraskaður.
-
-Áfrýjandi, Lloyd‘s Insurance Company S.A., greiði stefnda, A, 832.000 krónur í
-
-málskostnað fyrir Landsrétti sem greiðist í ríkissjóð.
-
-Gjafsóknarkostnaður stefnda fyrir Landsrétti greiðist úr ríkissjóði, þar með talin
-
-málflutningsþóknun lögmanns hans, Fjölnis Vilhjálmssonar, 832.000 krónur.
-
-LANDSRÉTTUR
-
 Úrskurður fimmtudaginn 26. september 2024.
 
 Mál nr. 334/2024:
@@ -414,8 +44,6 @@ hluta með stoð í 2. mgr. sömu lagagreinar skuli litið til þess hvaða þý
 
 upplýsingaskylda vátryggðs hafi haft fyrir mat félagsins á áhættu, hve sökin er mikil
 
-6
-
 og fleira. Taldi rétturinn að þótt ljóst væri að mat á þessu væri atviksbundið og kallaði
 
 ekki undantekningalaust á sérfræðiþekkingu væri byggt á því af hálfu L að
@@ -446,11 +74,11 @@ kafla laga nr. 91/1991 um meðferð einkamála.
 
 Höskuldsson og Kristbjörg Stephensen.
 
+2
+
 Málsmeðferð og dómkröfur aðila
 
-1
-
-Áfrýjandi skaut málinu til Landsréttar 19. apríl 2024. Áfrýjað er dómi Héraðsdóms
+1 Áfrýjandi skaut málinu til Landsréttar 19. apríl 2024. Áfrýjað er dómi Héraðsdóms
 
 Reykjaness 26. mars 2024 í málinu nr. E-[…]/2023.
 
@@ -492,8 +120,6 @@ sem hann veit, eða má vita, að hafi verulega þýðingu fyrir mat félagsins 
 
 stefndi með sviksamlegum hætti vanrækt þessa lögbundnu upplýsingaskyldu og beri
 
-7
-
 áfrýjandi því ekki ábyrgð á ætluðum vátryggingaratburði, sbr. 1. mgr. 83. gr. sömu
 
 laga.
@@ -525,6 +151,8 @@ hann fyllti út umsóknareyðublað um trygginguna. Þá taldi dómurinn trúver
 skýringar stefnda á því af hverju hann hefði svarað neitandi spurningu um hvort hann
 
 tæki nánar tilgreind lyf, einkum að teknu tilliti til þess hvernig spurningin hefði verið
+
+3
 
 orðuð. Að öllu þessu gættu var það mat héraðsdóms að stefndi hefði einungis vanrækt
 
@@ -572,8 +200,6 @@ hvort efni væru til að fallast á þá málsástæðu áfrýjanda að fella á
 
 heild eða að hluta með stoð í 2. mgr. 83. gr. laga nr. 30/2004 var meðal annars lagt
 
-8
-
 mat á læknisfræðilegar upplýsingar sem komu fram í sjúkraskrá stefnda. Í 3. mgr.
 
 sömu lagagreinar segir að við mat á því hvort efni séu til að fella niður ábyrgð
@@ -605,6 +231,8 @@ sbr. 2. gr. a laga nr. 91/1991. Þar sem héraðsdómari lét ógert að kveðja
 meðdómsmann er þegar af þeirri ástæðu óhjákvæmilegt að ómerkja hinn áfrýjaða dóm
 
 og vísa málinu heim í hérað til aðalmeðferðar og dómsálagningar á ný.
+
+4
 
 13 Það athugast að í hinum áfrýjaða dómi var lögð til grundvallar sem fullgild sönnun
 
@@ -650,8 +278,6 @@ kafla laga nr. 91/1991 verður dómur ekki á henni reistur.
 
 vegna reksturs málsins fyrir Landsrétti fer samkvæmt því sem greinir í úrskurðarorði.
 
-9
-
 Úrskurðarorð:
 
 Hinn áfrýjaði dómur er ómerktur og málinu vísað heim í hérað til löglegrar meðferðar
@@ -664,7 +290,7 @@ Gjafsóknarkostnaður stefnda, A, fyrir Landsrétti greiðist úr ríkissjóði,
 
 málflutningsþóknun lögmanns hans, Fjölnis Vilhjálmssonar, 1.200.000 króna.
 
-Dómur Héraðsdóms Reykjaness 26. mars 2024
+Dó mur Héraðsdóms Reykjaness 26. mars 2024
 
 Mál þetta, sem dómtekið var 22. febrúar 2024, var höfðað með stefnu birtri dagana 21. til 23.
 
@@ -679,6 +305,8 @@ stefnanda 87.776 sterlingspund (GBP) með vöxtum samkvæmt 1. mgr. 8. gr. laga 
 verðtryggingu nr. 38/2001 frá 18. mars 2021 til 12. apríl 2023, en með dráttarvöxtum samkvæmt 1. mgr.
 
 6. gr., sbr. 9. gr., sömu laga frá þeim til greiðsludags. Jafnframt krefst stefnandi þess að aðalstefnda verði
+
+5
 
 dæmd til að greiða stefnanda 187.500 sterlingspund (GBP) með dráttarvöxtum samkvæmt 1. mgr. 6. gr.,
 
@@ -740,8 +368,6 @@ kemur þar fram að hann hafi verið skoðaður og undirgengist rannsóknir. Han
 
 né hafi verið merki um innvortis blæðingar. Um slæma tognun sé að ræða og hann hafi fengið ávísað
 
-10
-
 verkjastillandi og bólgueyðandi lyfjum vegna þess. Hann hafi svo verið útskrifaður með fyrirmælum um
 
 að koma aftur ef líðan hans versnaði. Þá hafi hann fengið fyrirmæli um að leita til heimilislæknis ef hann
@@ -781,6 +407,8 @@ slys. Er í tilkynningunni tiltekið að stefnandi hafi staðið í stiga og sky
 hann muni ekki hvernig hann hafi dottið úr stiganum vegna höfuðhöggs. Engin vitni hafi verið að slysinu
 
 en stefnandi telji að stiginn hafi skyndilega runnið undan honum. Með tölvubréfi, dagsettu 9. júní 2021,
+
+6
 
 hafnaði aðalstefnda fyrir hönd vátryggjenda bótaábyrgð á þeim grundvelli að misræmi væri á milli þeirra
 
@@ -842,8 +470,6 @@ hlíta ekki framangreindum úrskurði nefndarinnar enda væri hann í meginatri�
 
 nefndarinnar.
 
-11
-
 Framlögð gögn bera með sér að á síðari hluta ársins 2022 hafi átt sér stað allnokkur bréfleg
 
 samskipti milli lögmanna málsaðila þar sem stefnandi hafði uppi margvíslegar umkvartanir viðvíkjandi
@@ -883,6 +509,8 @@ skiltagerðarmaður vegna þeirra áverka sem hann hafi hlotið í umræddu slys
 varanlega óvinnufær til að starfa sem skiltagerðamaður vegna afleiðinga umrædds slyss. Og loks í þriðja
 
 lagi, ef stefnandi teljist nú vinnufær til að starfa sem skiltagerðarmaður, hvenær óvinnufærni hans að því
+
+7
 
 leyti hafi lokið. Í matsgerðinni er gerð stuttlega grein fyrir fyrra heilsufari stefnanda og að svo búnu
 
@@ -958,8 +586,6 @@ dóm Landsréttar frá 11. júní 2021 í máli nr. 24/2020. Fyrir því hafi vi
 
 sönnunarbyrði samkvæmt 85. gr. laga nr. 30/2004.
 
-12
-
 Stefnandi bendi á að ofangreindar málsástæður hans um að hann eigi rétt á bótum úr tryggingunni
 
 hafi verið staðfestar með úrskurði úrskurðarnefndar í vátryggingamálum frá 30. nóvember 2021 í máli nr.
@@ -1018,6 +644,8 @@ að sá vátryggði sinni sínum venjulegu störfum sem getið er um í vátrygg
 
 hvort samfellt í tólf mánuði og engin von er um bata undir lok þess tíma eða þegar vátryggjendur ákveða
 
+8
+
 að sá vátryggði sé varanlegur og alger öryrki, hvort sem kemur fyrr.“ Þannig byggi stefnandi á að andlag
 
 tryggingarinnar hafi verið starfsgeta stefnanda sem skiltagerðarmanns, sbr. c-lið 13. töluliðar 2. gr. laga
@@ -1074,8 +702,6 @@ verið tryggðar ef hann yrði ófær um að starfa sem skiltagerðarmaður. Um 
 
 vísi stefnandi til reglu skaðabótaréttar um vinnuveitendaábyrgð, sakarreglunnar og þeirra ríku krafna sem
 
-13
-
 gerðar séu til vátryggingamiðlara og starfsmanna þeirra samkvæmt lögum nr. 62/2019 um dreifingu
 
 vátrygginga og í því samhengi til reglu skaðabótaréttar um sérfræðiábyrgð.
@@ -1119,6 +745,8 @@ Stefnandi byggi á því að hann hafi gert vátryggingarsamning þess efnis að
 til að starfa sem skiltagerðarmaður ætti hann rétt á þeim bótum sem samið hafði verið um og kveðið sé á
 
 um í vátryggingarskilmálum tryggingarinnar. Um hafi verið að ræða starfsörorkutryggingu sem hafi þá
+
+9
 
 merkingu sem áður greini. Stefnandi bendi á í þessu sambandi að starfsorka merki samkvæmt íslensku
 
@@ -1176,8 +804,6 @@ verið tilkynnt að þau vátryggingafélög sem aðalstefnda hafi sagt að stæ
 
 samþykkja úrskurð úrskurðarnefndar í vátryggingamálum á þeim forsendum sem það hafi verið gert.
 
-14
-
 Stefnandi hafi ekki átt í neinum vandkvæðum með að stunda vinnu sína sem skiltagerðarmaður er hann
 
 hafi keypt trygginguna, þótt hann hafi haft ákveðin einkenni í baki. Hann hafi trúað því að hann hafi tryggt
@@ -1221,6 +847,8 @@ Aðalstefnda Tryggingamiðlun Íslands ehf. byggir sýknukröfu sína á því a
 fyrir kröfum stefnanda á hendur henni. Aðalstefnda sé vátryggingamiðlun og starfi í fullu samræmi við
 
 ákvæði laga nr. 62/2019 um dreifingu vátrygginga.
+
+10
 
 Aðalstefnda hafi á grundvelli „Coverholder Appointment Agreement“ sem vátryggingamiðlari
 
@@ -1296,8 +924,6 @@ bera fram kvörtun. Þar sé jafnframt að finna ítarlegar upplýsingar um aða
 
 eigi ekki hlut í tryggingafélagi né að tryggingafélag eigi hlut í miðluninni.
 
-15
-
 Aðalstefnda telji af framangreindu ljóst að hún hafi uppfyllt allar þær skyldur sem á henni hvíldu
 
 samkvæmt lögum nr. 30/2004 um vátryggingarsamninga, við milligöngu um gerð umrædds
@@ -1341,6 +967,8 @@ Aðalstefnda byggir á því að í raun sé um að ræða ágreining milli stef
 réttmæti bótakröfu stefnanda og hvort vanræksla stefnanda á að veita upplýsingar við töku tryggingarinnar
 
 eigi að leiða þess að líta beri svo á að samningurinn hafi aldrei verið til staðar eða bótaskylda falli niður.
+
+11
 
 Hvað fjárkröfu stefnanda varði sé fjárhæð hennar alfarið mótmælt enda verði ekki séð miðað þann
 
@@ -1396,8 +1024,6 @@ eða einhvers konar einkennum gigtar. Til frekari upplýsingar um þetta svar s�
 
 vegar þegar stefnandi hafi verið 12 ára og tveir hryggjarliðir hafi lagst saman og hins vegar frá árinu 1999
 
-16
-
 þegar stefnandi hafi dottið úr vinnupalli og verið frá vinnu í tvær vikur. Í báðum tilvikum komi fram að
 
 engin eftirmál hafi orðið. Þetta sé ekki rétt staðhæfing enda komi fram við skoðun á sjúkrasögu stefnanda
@@ -1441,6 +1067,8 @@ spurningum séu rétt og nákvæm. Jafnframt sé tiltekið að komi í ljós að
 misvísandi upplýsingar sé farið með vátrygginguna eins og hún hafi aldrei verið til staðar. Varastefndi hafi
 
 byggt á þessu ákvæði skilmálanna þegar hann hafi neitað að greiða bætur. Þar sem litið sé svo á að
+
+12
 
 tryggingin hafi aldrei verið til sé ljóst að jafnframt sé ekki hægt að líta svo á að tryggingin hafi verið í gildi
 
@@ -1496,8 +1124,6 @@ mgr. 83. gr. sömu laga og byggi á því að fella beri ábyrgð varastefnda ni
 
 upplýsingaskyldu sína í þeim mæli sem ekki teljist óverulegt.
 
-17
-
 Verði komist að þeirri niðurstöðu að stefnandi eigi rétt á bótum úr starfsörorkutryggingunni sé
 
 fjárhæð dómkröfu stefnanda mótmælt. Krafan virðist byggja á bæði tímabundinni og algerri varanlegri
@@ -1519,6 +1145,8 @@ laga nr. 7/1936 um samningsgerð, umboð og ógilda löggerninga og almennra reg
 vísar varastefndi til 1. mgr. 130. gr. laga nr. 91/1991 um meðferð einkamála kröfu sinni um málskostnað
 
 til stuðnings.
+
+13
 
 IV.
 
@@ -1598,8 +1226,6 @@ vegna algerrar og varanlegrar örorku, eins og tekið sé fram í bótakvarða v
 
 hámarki í 104 samfelldar vikur (bótatími) án tillits til fjölda slysa í 14 daga eftir þann dag sem örorka hófst
 
-18
-
 (biðtími). Verður að skilja hið síðastgreinda svo að átt sé við að bótatími hefjist að liðnum 14 dögum frá
 
 þeim degi sem örorka hófst.
@@ -1619,6 +1245,8 @@ sem koma algerlega í veg fyrir að sá vátryggði sinni sínum venjulegu stör
 vátryggingarskírteini og sem vara annað hvort samfellt í tólf mánuði og engin von er á bata undir lok þess
 
 tíma eða þegar vátryggjendur ákveða að sá vátryggði sé varanlegur og alger öryrki, hvort sem kemur fyrr“;
+
+14
 
 og að tímabundin alger örorka eigi „við um örorku sem hindrar [vátryggðan] í að sinna [sínu] daglega lífi
 
@@ -1700,8 +1328,6 @@ tryggingu gaf skýrslu við aðalmeðferð málsins. Í vitnisburði hennar kom 
 
 sérstaklega eftir stefnanda eða því hvað þeim hefði farið á milli enda hefði hún selt fjölmargar
 
-19
-
 sambærilegar tryggingar í gegnum tíðina. Hann hefði þó líklega fyllt umsóknina út á fundi með henni
 
 ásamt öðrum eyðublöðum í tengslum við hana. Þá kom fram í vitnisburði hennar að af því að hann hefði
@@ -1721,6 +1347,8 @@ sjúkraskrá hans. Þannig hafi hann ekki veitt fullnægjandi upplýsingar um la
 sem hann hafi ekki greint frá því að hafa fengið ávísað bólgueyðandi lyfjum vegna bakverkja. Varastefnda
 
 hafi því verið rétt að segja vátryggingunni upp frá upphafsdegi eins og skilmálar hennar kveði á um.
+
+15
 
 Ágreiningslaust er að íslensk lög gilda um vátryggingarsamning stefnanda við varastefnda. Við
 
@@ -1802,8 +1430,6 @@ Við mat á því hvort stefnandi hafi vanrækt upplýsingaskyldu sína í þeim
 
 játandi að hann hefði einhvern tímann þjáðst af brjósklosi, tognað í baki eða fundið fyrir öðrum
 
-20
-
 vandamálum tengdum hrygg/mænu, kviðsliti eða einhvers konar einkennum gigtar og greindi
 
 samviskusamlega frá þeim atburðum sem leitt hefðu til þess í samræmi við þær leiðbeiningar sem áður
@@ -1823,6 +1449,8 @@ heilsugæsla og mátti treysta því að það yrði gert við mat á áhættu e
 sambandi er og til þess að líta að ágreiningslaust er að stefnandi naut leiðsagnar tryggingarráðgjafa hjá
 
 aðalstefndu við að fylla út umsóknina og ekkert er fram komið sem gefur tilefni til að draga í efa framburð
+
+16
 
 hans um að hún hafi leiðbeint honum um svör hans að þessu leyti. Þá eru áðurgreindar skýringar stefnanda
 
@@ -1904,8 +1532,6 @@ að því að axla. Verður því lagt til grundvallar að stefnandi hafi falli�
 
 hann hefur sjálfur tilgreint sem líklegar í því sambandi og að um utanaðkomandi atburð í framangreindum
 
-21
-
 skilningi hafi því verið að ræða. Verður varastefndi því ekki sýknaður af kröfu stefnanda á þeim grundvelli
 
 að ekki hafi verið um slys að ræða í skilningi skilmála umræddrar vátryggingar.
@@ -1923,6 +1549,8 @@ hann. Þá liggur frammi tölvubréf frá umræddum lögmanni til matsmanns þar
 sjónarmiðum vegna matsins, m.a. um að á því væri byggt af hálfu varastefnda að ekki hefði verið um slys
 
 að ræða sem og um að afmarka þyrfti hvað fælist í starfi skiltagerðarmanns.
+
+17
 
 Í kafla sem ber yfirskriftina „Ályktun“ aftast í matsgerð B kemur fram að um sé að ræða mann
 
@@ -2004,8 +1632,6 @@ varastefndi því dæmdur til að greiða stefnanda áðurgreinda fjárhæð me�
 
 B var lögð fram í þinghaldi í máli þessu, sbr. 9. gr. sömu laga.
 
-22
-
 Í áðurgreindu vátryggingarskírteini kemur fram að bætur sem greiðast fyrir afleiðingar af einu
 
 slysi eða einum sjúkdómi greiðist ekki undir fleiri en einum bótalið. Þar sé tímabundin alger örorka
@@ -2025,6 +1651,8 @@ meðan örorka varir að hámarki í 104 samfelldar vikur frá því 14 dögum e
 verið orðið stöðugt, sbr. 1. mgr. 5. gr. skaðabótalaga nr. 50/1993, enda lutu þær spurningar sem fyrir hann
 
 voru lagðar ekki að því atriði. Hvorki aðalkrafa varastefnda um sýknu né heldur varakrafa hans um lækkun
+
+18
 
 á dómkröfum stefnanda eru hins vegar byggðar á því að upplýsingar um þetta atriði skorti heldur á því að
 
