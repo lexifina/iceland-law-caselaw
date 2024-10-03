@@ -1,0 +1,7 @@
+Mál nr. 331/2023, Landsréttur, dómur 2024-10-03.
+
+Efnisorð: Dagsektir, Eignarréttur, Grennd
+
+Reifun: L o.fl., eigendur  parhúss í Kópavogi, höfðuðu mál á hendur B, eiganda fasteignar á aðliggjandi  lóð, og kröfðust þess að henni yrði gert að klippa og fjarlægja trjágróður á  lóð sinni með tilteknum hætti. Byggðu L o.fl. á því að trjágróður á lóð B  skyggði nær algerlega á dagsbirtu, sól og útsýni á lóðum L o.fl. og að óþægindi  vegna hans væru mun meiri en L o.fl. þyrftu að þola samkvæmt reglum  nábýlisréttar. Með dómi héraðsdóms var fallist á þessar málsástæður L o.fl. Var  B var gert að klippa trjágróður þannig að innan við fjóra metra frá lóðamörkum  fasteigna aðila skyldi hæð trjáa ekki vera hærri en í 48,6 metra hæð yfir  sjávarmáli og halla síðan með 53° halla fjórum metrum frá lóðamörkum og í 54  metra hæð yfir sjávarmáli, auk þess sem trén á lóðinni skyldu að öðru leyti  ekki vera hærri en í 54 metra hæð yfir sjávarmáli. Með dómi Landsréttar var  staðfest niðurstaða héraðsdóms varðandi þau tré sem voru innan við fjóra metra  frá lóðamörkum. B var hins vegar sýknuð af kröfu L o.fl. um önnur tré á lóð  hennar. Taldi rétturinn að L o.fl. hefðu ekki sýnt fram á að skuggavarp af þeim  trjám myndi valda verulegum óþægindum umfram það sem almennt mætti vænta í  þéttbýli, eftir að tré innan við fjóra metra frá lóðamörkum hefðu verið klippt.
+
+Heimild: https://island.is/domar/g-618c1722-e9d4-4fcc-9b8a-37fa54d2be96
