@@ -1,0 +1,7 @@
+Mál nr. 232/2024, Landsréttur, dómur 2024-10-31.
+
+Efnisorð: Fasteign, Fasteignakaup, Galli, Matsgerð, Skaðabætur, Skoðunarskylda, Upplýsingaskylda
+
+Reifun: R  höfðaði mál gegn H til heimtu skaðabóta eða afsláttar vegna ýmissa galla sem  hún taldi vera á fasteign sem hún keypti af H. Í dómi Landsréttar var talið að  R hefði með matsgerð dómkvadds matsmanns sannað að hún hefði orðið fyrir tjóni  sökum raka og myglu á tilgreindum stöðum í fasteigninni. Að öðru leyti var R  ekki hafa talin hafa sannað að hún hafi orðið fyrir tjóni sökum galla á  fasteigninni en meðal annars var vísað til þess að R hefði vanrækt  skoðunarskyldu sína varðandi skoðun á kjallaraíbúð fasteignarinnar. Tjón R  vegna galla á fasteigninni var að mati dómsins talið nema 8.55% af söluverði  fasteignarinnar. Með vísan til dómframkvæmdar var ekki talið að ágallarnir  hefðu rýrt verðmæti fasteignarinnar svo nokkru varðaði, sbr. 2. málslið 18. gr.  laga nr. 40/2002 um fasteignakaup. Var því ekki fallist á kröfu R um bætur  vegna þeirra galla sem um ræddi, enda hefði ekki verið sýnt fram á að seljandi  hefði sýnt af sér saknæma háttsemi við sölu fasteignarinnar. Var H því sýknaður  af kröfum R, að því undanskildu að staðfest var niðurstaða hins áfrýjaða dóms  um að múrhúð á útitröppum hefði verið áfátt miðað við þær upplýsingar sem fram  komu á söluyfirliti og upplýsingarnar því rangar í skilningi 1. mgr. 27. gr.  laga nr. 40/2002. Voru R því dæmdar bætur úr hendi H að fjárhæð 89.745 krónur  vegna þessa.
+
+Heimild: https://island.is/domar/g-5b91d52c-4b53-45ab-b49b-17db53386ed8
