@@ -1,0 +1,7 @@
+Mál nr. 486/2023, Landsréttur, dómur 2024-11-07.
+
+Efnisorð: Fiskveiðistjórn, Fyrning, Matsgerð, Skaðabætur
+
+Reifun: Með dómi Hæstaréttar 6.  desember 2018 í máli nr. 508/2017 var viðurkenndur réttur H ehf. til skaðabóta  úr hendi Í vegna þess tjóns sem H ehf. kynni að hafa beðið vegna þess að  fiskiskipi félagsins, Hugin VE 55, var á árabilinu 2011 til 2014 með ákvörðunum  Fiskistofu, sem teknar voru á grundvelli reglugerða, úthlutað minni  aflaheimildum en skylt var samkvæmt lögum nr. 151/1996 um fiskveiðar utan  lögsögu Íslands. H ehf. höfðaði síðan mál á ný gegn Í til heimtu skaðabóta vegna tjóns sem hann taldi sig hafa orðið fyrir á  árabilinu 2011 til 2018. Undir rekstri málsins var aflað matsgerðar  dómkvaddra matsmanna. Í framhaldi af því færði H ehf. kröfur sínar í endanlegan  búning í samræmi við niðurstöðu matsgerðar, þó þannig að fjárhæðir fyrir árin  2012 og 2013 voru miðaðar við upphaflega kröfugerð þar sem þær voru lægri en í  matsgerðinni. Í dómi héraðsdóms var byggt á minnsta missi hagnaðar samkvæmt  matsgerð, þar sem miðað hefði verið við meðalkostnað við veiðarnar eingöngu og  við 10% frádrátt vegna óvissuþátta, auk lækkunar vegna ársins 2012. Í dómi  Landsréttar var vísað til þess að matsgerðinni hefði ekki verið hnekkt með  yfirmati. Var málatilbúnaði Í um að tjón H ehf. væri ósannað hafnað, sem og að  kröfur hans væru fyrndar. Var hinn áfrýjaði dómur því staðfestur.
+
+Heimild: https://island.is/domar/g-613140ad-33b2-4b00-9d9a-3a95f9f5eea0
