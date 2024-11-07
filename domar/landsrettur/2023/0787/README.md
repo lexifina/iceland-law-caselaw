@@ -1,0 +1,7 @@
+Mál nr. 787/2023, Landsréttur, dómur 2024-11-07.
+
+Efnisorð: Ávana- og fíkniefni, Fíkniefnalagabrot, Samverknaður, Vörslur
+
+Reifun: G og E voru sakfelld fyrir tilraun til stórfellds  fíkniefnalagabrots, sbr. 173. gr. a, sbr. 1. mgr. 20. gr. almennra  hegningarlaga nr. 19/1940, með því að hafa í félagi í póstafgreiðslu sótt og  tekið á móti 342,15 grömmum af metamfetamíni, ætluðu til söludreifingar í  ágóðaskyni. Fíkniefnin voru í umslagi sem kom hingað til landsins með  póstsendingu erlendis frá. Skráður móttakandi sendingarinnar var A og byggðu G  og E á því að þeim hafi verið ókunnugt um upphaflegt innihald  póstsendingarinnar og hefðu þau verið í góðri trú um að þau væru að sækja og  móttaka sendingu með lögmætu innihaldi í umboði A. Þá var E sakfelld fyrir  fíkniefnalagabrot með því að hafa haft í vörslum sínum, á heimili sínu, nánar  tilgreind fíkniefni og lyf. Í dómi Landsréttar var framburður G og E um að þau  hafi ekkert um innihald sendingarinnar vitað metinn ótrúverðugur og jafnframt  kom fram að engin rökrétt skýring væri á því að G og E ákváðu að sækja  póstsendingu sem stíluð var á A, önnur en að þau hefðu vitað hvað í sendingunni  var. Var dómur héraðsdóms staðfestur um sakfellingu G og E. Refsing G var  ákveðin fangelsi í 12 mánuði og refsing E var ákveðin fangelsi í 14 mánuði. Þá  var staðfest niðurstaða héraðsdóms um upptöku fíkniefna og lyfja.
+
+Heimild: https://island.is/domar/g-c590fc3f-bf30-4fc9-833c-483d59b31d93
