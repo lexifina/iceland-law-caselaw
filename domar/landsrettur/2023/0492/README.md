@@ -1,0 +1,7 @@
+Mál nr. 492/2023, Landsréttur, dómur 2024-11-21.
+
+Efnisorð: Handtaka, Skaðabótakrafa
+
+Reifun: A stefndi Í til greiðslu bóta samkvæmt 246. gr. laga nr. 88/2008 um  meðferð sakamála vegna handtöku sem hún sætti og húsleitar sem hún taldi sig  hafa mátt þola í íbúðarhúsnæði sínu. Í dómi Landsréttar kom fram að af gögnum  málsins yrði ekki ráðið að lögregla hafi á neinu stigi málsins talið A hafa  réttarstöðu sakbornings þannig að hún teldist handtekin með stoð í 1. mgr. 90.  gr. sömu laga. Gæti A því ekki byggt rétt sinn til greiðslu skaðabóta á 246.  gr. laganna. Að mati dómsins hefði lögreglu verið rétt að handtaka A með stoð í  a-lið 1. mgr. 16. gr. lögreglulaga, auk þess sem með handtökunni hefði verið  leitast við að tryggja öryggi A og flytja hana í sjúkrabifreið til  aðhlynningar. Hefði A verið handtekin í 13 mínútur og ekki haldið lengur en  nauðsyn bar til. Ekkert benti til annars en að lögregla hafi gætt meðalhófs við  handtökuna. Var því ekki fallist á kröfu A á grundvelli sakarreglunnar eða  talið til álita koma að beita b-lið 1. mgr. 26. gr. laga nr. 50/1993 um  greiðslu miskabóta. Þá var ekki talið að aðgerðum lögreglu á heimili A yrði  jafnað til húsleitar í skilningi 74. gr. laga nr. 88/2008. Loks var fallist á  kröfu A um gjafsóknarkostnað í héraði. Að öðru leyti var héraðsdómur óraskaður  um sýknu Í af kröfum A.
+
+Heimild: https://island.is/domar/g-e0ab5b61-515e-4c9a-96b8-b45b177012e6
