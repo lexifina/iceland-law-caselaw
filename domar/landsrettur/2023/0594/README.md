@@ -1,0 +1,7 @@
+Mál nr. 594/2023, Landsréttur, dómur 2024-11-28.
+
+Efnisorð: Skattskylda, Virðisaukaskattur
+
+Reifun: Með dómi  Landsréttar var Í sýknað af kröfu V um ógildingu á ákvörðun ríkisskattstjóra  12. janúar 2022 þar sem kröfu V um endurgreiðslu á virðisaukaskatti fyrir nánar  tilgreint tímabil árin 2016 til 2018 var hafnað. Í dómi Landsréttar var vísað  til þess að sú þjónusta V sem beiðni hans um endurgreiðslu náði til hefði  varðað kaup og endursölu á ýmissi ferðatengdri þjónustu sem hann keypti af  þjónustuaðilum á Íslandi, skeytti saman í ferðapakka og seldi ferðamönnum  erlendis til nota hér á landi. Hefði V ekki verið undanþeginn skattskyldu  samkvæmt 4. gr. laga nr. 50/1988 um virðisaukaskatt, sbr. 3. gr. sömu laga, auk  þess sem fyrir lægi að umrædd þjónusta hefði ekki verið undanskilin  virðisaukaskatti samkvæmt 3. mgr. 2. gr. laga nr. 50/1988. Var fallist á þá  málsástæðu Í að V hafi borið skylda til að gæta að ákvæði 5. gr. laganna og  óska eftir skráningu umræddrar starfsemi á virðisaukaskattsskrá, eftir atvikum  fyrir atbeina umboðsmanns á grundvelli 6. töluliðar 1. mgr. 3. gr. laga nr.  50/1988. Af því leiddi að V hefði ekki átt rétt á endurgreiðslu  virðisaukaskatts á grundvelli þágildandi 3. mgr. 43. gr. laga nr. 50/1998, sbr.  2. gr. reglugerðar nr. 288/1995. Loks var ekki fallist á með V að við töku  ákvörðunar ríkisskattstjóra hafi verið brotið gegn nánar tilgreindum reglum  stjórnsýsluréttar.
+
+Heimild: https://island.is/domar/g-4584f35c-33e8-443e-92e1-67525da8148d
