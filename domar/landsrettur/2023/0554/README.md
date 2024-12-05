@@ -1,0 +1,7 @@
+Mál nr. 554/2023, Landsréttur, dómur 2024-12-05.
+
+Efnisorð: Eignarréttur, Fasteign, Sameign, Vatnsréttindi, Viðurkenningarkrafa
+
+Reifun: G höfðaði mál á hendur L og krafðist þess að viðurkennt  yrði með dómi að L ætti ekki tilkall til eignarréttinda að jörðinni Hólmabakka  í Skeiða- og Gnúpverjahreppi í Árnessýslu, þar með talið til vatnsréttinda í  Þjórsá fyrir landi jarðarinnar. Deildu aðilar um það hvort systkinum G hefði  verið heimilt að selja L á leigu tiltekin eignarréttindi sín í jörðinni  Breiðanesi án samþykkis hennar og þar með hvort L ætti tilkall til  eignarréttinda í jörðinni Hólmabakka eftir að þeirri jörð var skipt út úr  jörðinni Breiðanesi. Með dómi Landsréttar var staðfest sú niðurstaða héraðsdóms  að samningar L við systkini G, sem á þeim tíma áttu samtals 80% hlut í  Breiðanesi á móti 20% hlut G, bæru ekki annað með sér en að með þeim hefðu þau  einungis ráðstafað fyrir sitt leyti hlutdeild þeirra í tilteknum land- og  vatnsréttindum í landi jarðarinnar. Það hefði þeim verið heimilt þótt G væri  mótfallin þeim ráðstöfunum. L væri á grundvelli samninganna handhafi 80%  hlutdeildar í þeim réttindum í landi jarðarinnar sem þar væri lýst. Því var  kröfu G um viðurkenningu á því að L ætti engin slík réttindi í umræddu landi  hafnað. Var hinn áfrýjaði dómur staðfestur um sýknu L af kröfum G.
+
+Heimild: https://island.is/domar/g-e91a9f27-47a9-4405-819c-c29b748188ee
