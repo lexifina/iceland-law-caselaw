@@ -1,0 +1,8 @@
+Mál nr. 416/2023, Landsréttur, dómur 2024-12-05.
+
+Efnisorð: Afsláttur, Fasteignakaup, Galli, Matsgerð, Söluyfirlit
+
+Reifun: Ágreiningur málsins varðaði það álitaefni hvort EB, E og  S ættu rétt á skaðabótum eða afslætti vegna galla á íbúð sem þau keyptu af B.  Eftir kaupin kom í ljós að samþykki byggingarfulltrúa hefði skort fyrir breytingum  sem höfðu verið gerðar á efri hæð íbúðarinnar í tíð fyrri eiganda þar sem svokölluðu  óráðstöfuðu rými hafði verið breytt í svefnherbergi. Væri nú ekki unnt að fá  slíkt samþykki nema að gættum ákvæðum byggingarreglugerðar um eldvarnir.  Byggðist krafa EB, E og S aðallega á því að vegna þessa hefði íbúðin verið  verðminni en umsamið kaupverð og lögðu fram matsgerð því til stuðnings. Landsréttur  staðfesti niðurstöðu héraðsdóms um að ósannað væri að B hefði vitað eða mátt  vita að samþykki byggingarfulltrúa hefði skort. Í söluyfirliti sem fylgdi  kaupsamningi hefði hins vegar komið fram að þrjú svefnherbergi væru á efri hæð  íbúðarinnar. Taldi Landsréttur með vísan til þess að líta yrði svo á að B hefði  ábyrgst gagnvart EB, E og S að engar kvaðir væru á heimild til slíkrar nýtingar  á efri hæðinni, sbr. 1. mgr. 27. gr. laga nr. 40/2002 um fasteignakaup. Af því  leiddi að EB, E og S ættu rétt á afslætti að tiltölu eða í samræmi við kostnað  af því að bæta úr þessum galla, sbr. 2. mgr. 41. gr. sömu laga. Landsréttur féllst  á þá niðurstöðu hins áfrýjaða dóms að ekki væri unnt að leggja fyrirliggjandi  matsgerð um verðmun óbreytta til grundvallar kröfu um afslátt og var niðurstaða  dómsins um hæfilegan afslátt staðfest. Ekki var fallist á kröfu EB, E og S vegna  annarra ætlaðra galla á íbúðinni.
+
+
+Heimild: https://island.is/domar/g-95f46543-06dc-4dd0-b5c7-65ce9d75a8e6
