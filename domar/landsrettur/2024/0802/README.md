@@ -1,0 +1,7 @@
+Mál nr. 802/2024, Landsréttur, dómur 2024-12-06.
+
+Efnisorð: Frávísun frá héraðsdómi staðfest, Stefna, Stefnubirting
+
+Reifun: M höfðaði mál á hendur J til heimtu eftirstöðva  skuldabréfs vegna námsláns. Með hinum kærða úrskurði var málinu vísað frá dómi án  kröfu á þeim grundvelli að stefna málsins hefði ekki verið birt J í samræmi við  ákvæði XIII. kafla laga nr. 91/1991 um meðferð einkamála. M byggði á því að rafræn  birting stefnu uppfyllti skilyrði a-liðar 3. mgr. 83. gr. laga nr. 91/1991 eins  og þeim hefði verið breytt með lögum nr. 53/2024. Landsréttur taldi að af  orðalagi 1. gr. a laga nr. 91/1991, sbr. 50. gr. laga nr. 53/2024 og  lögskýringargögnum væri ljóst að það hefði ekki verið ætlunin að hrófla við  birtingarmáta stefnu samkvæmt XIII. kafla laga nr. 91/1991. Orðalagsbreyting á  a-lið 83. gr. laganna fengi þeirri ályktun ekki hnekkt en hið sama ætti við um  tilvísun M til laga nr. 55/2019 um rafræna auðkenningu og traustþjónustu fyrir  rafræn viðskipti og nánar tiltekinna reglugerðarákvæða Evrópuþingsins og  ráðsins. Þar fyrir utan áskildi a-liður 83. gr. téðra laga enn að stefndi  ritaði sjálfur undir yfirlýsingu á stefnu um að eintak hennar hefði verið  afhent sér. Stefna í málinu hefði því ekki verið birt J í samræmi við a-lið 3.  mgr. 83. gr. laga nr. 91/1991 eða með öðrum hætti svo gilt væri samkvæmt XIII.  kafla laganna. Hinn kærði úrskurður var því staðfestur.
+
+Heimild: https://island.is/domar/g-a46c50c0-f402-468a-aed2-fd26f1c74542
