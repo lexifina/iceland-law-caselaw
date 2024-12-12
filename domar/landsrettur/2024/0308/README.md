@@ -1,0 +1,7 @@
+Mál nr. 308/2024, Landsréttur, dómur 2024-12-12.
+
+Efnisorð: Frávísunarkröfu hafnað, Líkamsárás, Ómerkingarkröfu hafnað, Skilorð
+
+Reifun: AF var ákærður fyrir brot gegn 1. mgr. 218. gr. almennra  hegningarlaga nr. 19/1940 með því að hafa slegið í hönd A með billjardkjuða með  tilgreindum afleiðingum. Með dómi héraðsdóms var AF sakfelldur fyrir háttsemina  og dæmdur til 60 daga skilorðsbundinnar fangelsisrefsingar. Fyrir Landsrétti  krafðist AF sýknu og gerði varakröfur um frávísun málsins eða ómerkingu hins  áfrýjaða dóms. Um varakröfur sínar byggði AF á því að framburður vitna í héraði  hefði litast af vandkvæðum við þýðingar á spurningum sem beint var að þeim og á  svörum þeirra. Þá vísaði AF einnig til þess að málatilbúnaður ákæruvaldsins  hafi verið gallaður og málið vanreifað. Í dómi Landsréttar kom fram að  framburður umræddra vitna hefði verið spilaður fyrir Landsrétti. Ekkert væri  fram komið sem styddi það að misbrestur hafi orðið á þýðingum þannig að máli  skipti um niðurstöðu málsins. Þá væri ekkert fram komið um að málatilbúnaður  ákæruvalds hafi verið slíkum annmörkum háður eða málsmeðferð þess fyrir  héraðsdómi verið svo gölluð að leiddi til þess að fallast bæri á kröfur ákærða  að því leyti. Með vísan til forsendna hins áfrýjaða dóm var hann staðfestur um  sakfellingu AF, refsingu hans og greiðslu sakarkostnaðar. Loks var AF gert að  greiða allan áfrýjunarkostnað málsins.
+
+Heimild: https://island.is/domar/g-10d41f78-356d-4ab7-8581-f50d13b31260
