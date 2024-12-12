@@ -1,0 +1,7 @@
+Mál nr. 363/2024, Landsréttur, dómur 2024-12-12.
+
+Efnisorð: Eigin sök, Gjafsókn, Handtaka, Líkamsrannsókn, Lögjöfnun, Rannsókn sakamáls, Skaðabætur, Stjórnarskrá
+
+Reifun: A var stöðvaður af lögreglu við akstur bifreiðar 15.  nóvember 2018. Í lögregluskýrslu kom fram að grunur hefði vaknað um akstur  undir áhrifum fíkniefna og var A handtekinn og færður á lögreglustöð. A var  gert að sæta blóð- og þvagrannsókn og greindist umbrotsefni THC sem er í  kannabis í þvagi hans. Seinna var rannsókn á máli A hætt. Höfðaði A málið til  heimtu bóta vegna þvingunaraðgerða sem hann hafði verið beittur, bæði handtöku  og líkamsrannsókn. Í dómi Landsréttar var rakið að með hliðsjón af 5. mgr. 67.  gr. stjórnarskrárinnar stæðu efnisrök til að beita bótareglu 246. gr. laga nr.  88/2008 um meðferð sakamála með lögjöfnun um handtöku A og jafnframt stæðu  efnisrök til að beita bótareglunni og þá blóð- og þvagrannsókn sem A varð að  sæta meðan hann var sviptur frelsi á grundvelli 2. mgr. 47. gr. umferðarlaga  nr. 50/1987. Landsréttur vísaði til þess að skilyrðum 1. mgr. 246. gr. laga nr.  88/2008 fyrir bótaábyrgð Í væri fullnægt. Aftur á móti komst Landsréttur að  þeirri niðurstöðu að A hefði valdið eða stuðlað sjálfur að þeim aðgerðum  lögreglu sem hann reisti kröfu sína á. Samkvæmt niðurlagi 2. mgr. 246. gr. laga  nr. 88/2008 þótti rétt að fella að öllu leyti niður bætur til A. Var því  fallist á kröfu Í um sýknu af kröfu A.
+
+Heimild: https://island.is/domar/g-1b9daa9a-d8b3-4de9-b022-8564e3858f25
