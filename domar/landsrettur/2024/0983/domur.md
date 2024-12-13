@@ -1,0 +1,345 @@
+# Ákæruvaldið (Karl Ingi Vilbergsson saksóknari)
+ gegn 
+X (Áslaug Lára Lárusdóttir lögmaður)
+
+LANDSRÉTTUR
+
+Úrskurður föstudaginn 13. desember 2024.
+
+Mál nr. 983/2024:
+
+Ákæruvaldið
+
+(Karl Ingi Vilbergsson settur varahéraðssaksóknari)
+
+gegn
+
+X
+
+(Áslaug Lára Lárusdóttir lögmaður)
+
+Lykilorð
+
+Kærumál. Gæsluvarðhald. 2. mgr. 95. gr. laga nr. 88/2008.
+
+Útdráttur
+
+Staðfestur var úrskurður héraðsdóms þar sem X var gert að sæta áframhaldandi
+
+gæsluvarðhaldi á grundvelli 2. mgr. 95. gr. laga nr. 88/2008 um meðferð sakamála.
+
+Úrskurður Landsréttar
+
+Landsréttardómararnir Arnfríður Einarsdóttir, Ásmundur Helgason og Kjartan Bjarni
+
+Björgvinsson kveða upp úrskurð í máli þessu.
+
+Málsmeðferð og dómkröfur aðila
+
+1 Varnaraðili skaut málinu til Landsréttar með kæru 10. desember 2024, sem barst
+
+réttinum ásamt kærumálsgögnum sama dag. Kærður er úrskurður Héraðsdóms
+
+Reykjavíkur 10. desember 2024 í málinu nr. […]/2024 þar sem varnaraðila var gert
+
+sæta áfram gæsluvarðhaldi, þó ekki lengur en til þriðjudagsins 3. júní 2025 klukkan
+
+16. Kæruheimild er í l-lið 1. mgr. 192. gr. laga nr. 88/2008 um meðferð sakamála.
+
+2 Sóknaraðili krefst þess að hinn kærði úrskurður verði staðfestur
+
+3 Varnaraðili krefst þess að hinn kærði úrskurður verði felldur úr gildi en til vara að
+
+gæsluvarðhaldinu verði markaður skemmri tími.
+
+Niðurstaða
+
+4 Með vísan til forsendna hins kærða úrskurðar verður hann staðfestur.
+
+Úrskurðarorð:
+
+Hinn kærði úrskurður er staðfestur.
+
+2
+
+Úrskurður Héraðsdóms Reykjavíkur 10. desember 2024
+
+Mál þetta var þingfest og tekið til úrskurðar 10. desember 2024.
+
+Sóknaraðili er Héraðssaksóknari.
+
+Varnaraðili er X, kt. […].
+
+Dómkröfur
+
+Þess er krafist að X, kt. […], sæti áframhaldandi gæsluvarðhaldiá meðan mál hans er til meðferðar fyrir
+
+æðri dómi uns endanlegur dómur gengur í máli hans, þó ekki lengur en til þriðjudagsins 3. júní 2025, kl.
+
+16:00.
+
+Málsatvik
+
+Í greinargerð sóknaraðila er atvikum lýst svo: Lögregla hefur haft til rannsóknar skipulagðan brotahóp sem
+
+stendur í innflutningi, vörslu, sölu og dreifingu fíkniefna. Þann 21. september 2023 fór lögregla að heimili
+
+A vegna gruns um fíkniefnalagabrot. Við leit á heimili hennar fundust 238,39 g af kókaíni og 123,23 g af
+
+amfetamíni auk þess sem lagt var hald á 4.810 g af laktósa. Við skoðun á farsíma hennar kom í ljós að hún
+
+var hluti af hóp sem stóð í sölu og dreifingu fíkniefna og að magnið væri töluvert. Lögregla fékk
+
+upplýsingar um aðra geymslustaði fíkniefna. Við leit á heimili B fundust 667,32 g af kókaíni og 170,14 g
+
+af amfetamíni. B skýrði frá því að hann væri að varsla þessi fíkniefni fyrir son sinn, X. Í framhaldinu
+
+framkvæmdi lögregla leit á heimili X. Þar fundust 337,22 g af kókaíni og 50,27 g af amfetamíni og í bifreið
+
+hans fundust 69,66 g af kókaíni og 2,13 g af amfetamíni. Samkvæmt rannsóknargögnum var geymsla
+
+fíkniefna einnig í […] á heimili C, en hún er móðir D, sem komið hafði upp í farsímagögnum A. Við leit í
+
+[…] fundust 729,90 g af amfetamíni, 715,68 g af kókaíni, 47,73 g af metamfetamín kristöllum auk 3.935
+
+g af laktósa. Við leitina var einnig lagt hald á talsvert magn af búnaði sem notaður hafði verið í að vinna
+
+úr umræddum fíkniefnum.
+
+Lögregla hefur greint samskipti á samskiptaforritinu Signal. Þar fannst hópur sem er kallaður
+
+Sólheimajökull. Átta einstaklingar eru í hópnum og ganga þeir allir undir leyninöfnum. Eru E, X, F og G
+
+allir meðlimir í hópnum. Að mati lögreglu eru E og H höfuðpaurar hópsins. Lögregla telur þá vera eigendur
+
+þeirra fíkniefna sem hald hafði verið lagt á.
+
+Rannsóknargögn lögreglu sýndu að E var yfir allri starfseminni í umræddum söluhóp. Hann talaði meðal
+
+annars um þegar A var handtekin að hann hafi ekki verið búinn að undirbúa hana nógu vel yrði hún tekin.
+
+E bjóst sjálfur við að vera í rannsókn hjá lögreglu vegna málsins á A og D. Hann talaði einnig um hlutverk
+
+aðila í hópnum, nefndi hann m.a. G. E ræddi starfsemina eins og hann væri að reka fyrirtæki.
+
+Þann 18. október sl. kom I á verkstæði í […] með fjölnota höldupoka. Fór hann af verkstæðinu án pokans.
+
+Daginn eftir kom J á verkstæðið og sótti pokann. Lögregla hafði afskipti af honum. Í pokanum reyndust
+
+vera 12.451.000 krónur. Í skýrslutöku hjá lögreglu hefur I skýrt frá því að hann hafi farið með pokann á
+
+verkstæðið að beiðni E. Þar hafi H tekið á móti pokanum. Aðspurður sagðist I ekki hafa athugað hvað var
+
+í pokanum. Í skýrslutöku kvaðst J ekki eiga umrædda peninga.
+
+Þann 22. mars sl. ræddu K og E saman þar sem fram kom að K ætti að sækja peningana í geymsluna.
+
+Daginn eftir fór K að […] og gekk þaðan út með höldupoka. K afhenti L höldupokann. Í framhaldinu
+
+ræddu K og E saman þar sem K sagði að þetta væri komið til hans. Ræddu þeir einnig um hverjir væru
+
+búnir að borga. Um kvöldið afhenti L M peningana. Þann 24. mars sl. voru höfð afskipti af M á
+
+Keflavíkurflugvelli þar sem hann var á leið úr landi. Við skoðun á farangri hans fundust 16.175.000 kr.
+
+Aðspurður á vettvangi sagðist M ekki hafa vitað um reiðuféð í töskunni sinni né hversu mikið það væri.
+
+Hann kvaðst ekki eiga reiðuféð og gat illa útskýrt af hverju hann væri þá á leið með það úr landi. Í fyrstu
+
+skýrslutöku var M hræddur við að svara. Í annarri skýrslutöku skýrði M frá því að hann hefði fengið val,
+
+3
+
+annað hvor borgaði hann fíkniefnaskuld upp á 900.000 krónur eða að hann færi með þessa peninga úr
+
+landi. M sagði að hann hafi fengið reiðufé sem hann lagði inn á sig til að kaupa farmiða til […] og síðar til
+
+[…]. Þar átti hann að skilja þennan pening eftir. Hafi aðili sett peningana í töskuna, hann síðan fengið
+
+töskuna afhenta og farið upp á Keflavíkurflugvöll. M sagði að L hafi komið með peningana til sín. Í
+
+skýrslutöku hjá lögreglu kvaðst L kannast við að hafa fengið poka á einhverjum tímapunkti. Hann hafi
+
+ekki vitað hvað var í pokanum. Hann hafi fengið miða með upplýsingum um hvert hann átti að fara með
+
+pokann. Við skýrslutöku hjá lögreglu kvaðst K ekki kannast við þetta.
+
+Í janúar sl. hljóðritaði lögregla samtal E við annan aðila þar sem fram kom að F skuldaði E 10 milljónir og
+
+E hafði séð fyrir sér að F færi í ferð fyrir hann og þeir myndu græja þetta svoleiðis.
+
+X og F fóru saman til […] þann 1. apríl sl. Þeir fóru um borð í skemmtiferðaskiptið […] í […] þann 6.
+
+apríl 2024 þaðan sem leiðin lá til Íslands. Skipið kom til Íslands um hádegi fimmtudaginn 11. apríl. Þegar
+
+skipið kom að bryggju fór X fljótlega frá borði með sinn farangur. Við leit í farangri hans fundust engin
+
+fíkniefni. F ræddi við E í gegnum samskiptaforritið Signal, en E hringdi í F kl. 15:24 á Signal. Heyrðist
+
+þegar F sagði við E „Þá þurfum við að beita einhverri annarri aðferð.“ Nokkru síðar ræddi F við X. Þar
+
+kom fram hjá F að „þetta væri bara ævintýri“, „þá gengur ekki að fara með þetta frá borði, þeir eru með
+
+okkur báða á skrá“ og að þeir væru að spá í hvað þeir ættu að gera í stöðunni. F ræddi síðan við E. Þeir
+
+byrjuðu á að ræða um aðrar leiðir til að koma þessu í land. Ræddu meðal annars um að þurfa Zodic bát,
+
+þeir þurftu ekki kafara, þeir gætu sett þetta í pokatösku og fleira. Í káetu F og X í skipinu fundust m.a. tveir
+
+pottar, sem lögreglu grunaði að innihéldu fíkniefni. F fór síðan síðar þennan dag frá borði með pottana. G
+
+sótti F. F setti pottana í bifreiðina. F fór síðar út úr bifreiðinni án þess að taka pottana með. Þegar F var
+
+handtekinn síðar um daginn var E að hringja í hann í gegnum Signal. G var handtekinn við […]. Í bifreið
+
+hans fundust pottarnir. Aðspurður um pottana sagði G við lögreglu að lögregla vissi það jafn vel og hann.
+
+G sagði við lögreglumenn að núna væri hann búinn. Á heimili hans var búið að setja upp aðstöðu til þess
+
+að opna pottana, búið var að setja plast yfir eldhúsborðið og var hann með verkfæri til þess að brjóta upp
+
+pottana. Í samskiptum G og E kom fram að E stjórnaði G hvenær hann ætti að nálgast pakkann hjá F.
+
+Einnig mátti sjá myndskeið sem G hafði sent E af aðstöðunni sem búið var að setja upp í íbúðinni til þess
+
+að ná fíkniefnunum úr pottunum. E var í framhaldinu handtekinn. Lögregla framkvæmdi leit í geymslu að
+
+[…], sem G er eigandi að. Við leitina fannst mikið magn af meintu íblöndunarefni, samtals 17
+
+smellulásapokar, 2,5 lítrar hver auk áhalda og íláta með meintum fíkniefnaleifum. X var síðan handtekinn
+
+þar sem hann var ásamt D, en hún er einn meðlima í hópnum „Sólheimajökull“.
+
+Lögregla lagði hald á umrædda potta. Við skoðun komu í ljós pakkningar undir fölskum brotni sem
+
+reyndust innihalda 2.177,60 g af kókaíni.
+
+Teknar hafa verið tvær skýrslur af kærða. X frá því að hann hefði greitt fyrir ferðina eftir að F hafi látið
+
+hann fá pening og fengið hann með sér erlendis. Að sögn X var hann í Evróputúr. X kvaðst ekki hafa vitað
+
+af fíkniefnunum, hann hafi ekki tekið við pönnunum en sagðist hafa munað eftir þeim. Í seinni skýrslutöku
+
+kaus X að tjá sig ekki.
+
+Kærði F hefur skýrt frá hlutverki X í ferðinni og hlutverkum meintra samverkamanna sinna við framningu
+
+brotsins.
+
+Handtökur í málinu fóru fram þann 11. apríl sl. Framkvæmdar hafa verið húsleitir á stöðum sem taldir eru
+
+tengjast rannsókn málsins, þar sem lögregla m.a. fann og lagði hald á fíkniefni, fíknilyf, stera,
+
+íblöndunarefni, grammavogir, peninga, peningatalningavélar, höggvopn, stunguvopn, skotvopn og
+
+skotfæri. Þá hafa verið teknar skýrslur af sakborningum og sönnunargagna aflað og þau rannsökuð.
+
+Vísast nánar til meðfylgjandi rannsóknargagna.
+
+4
+
+Þann 12. apríl sl. var kærði úrskurðaður í gæsluvarðhald og einangrun á grundvelli rannsóknarhagsmuna
+
+til miðvikudagsins 24. apríl 2024. Frá þeim degur hefur hann sætt gæsluvarðhaldi á grundvelli
+
+almannahagsmuna, nú síðast með úrskurði Landsréttar í máli nr.
+
+889/2024, til 10. desember nk. kl. 16.00.
+
+Málið barst héraðssaksóknara 25. júní sl. Þann 5. júlí sl. höfðaði héraðssaksóknari sakamál á hendur kærða,
+
+þar sem honum er gefið að sök stórfelld fíkniefnalagabrot og brot í skipulagðri brotastarfsemi, þannig að
+
+varði við 173. gr. a. og 175. gr. a. almennra hegningarlaga, sjá nánar meðfylgjandi ákæru. Málið var
+
+þingfest 12. ágúst sl. þar sem varnaraðili neitaði sök. Aðalmeðferð málsins fór fram dagana 28. október til
+
+5. nóvember sl. er mál hans var dómtekið og féll dómur í máli hans 3. desember sl. þar sem honum var
+
+gert að sæta fangelsi í 5 ár. Dómurinn er ekki fullnustuhæfur þar sem varnaraðili hefur kosið að áfrýja
+
+honum til Landsréttar.
+
+Lagarök
+
+Í greinargerð er krafa sóknaraðila rökstudd þannig: Samkvæmt rannsóknargögnum málsins liggur kærði
+
+nú undir sterkum grun um stórfellt fíkniefnalagabrot og skipulagða brotastarfsemi, með því að hafa í
+
+september 2023 átt og haft í vörslum sínum töluvert magn af fíkniefnum sem lögregla lagði hald á og að
+
+hafa ásamt meintum samverkamönnum sínum um nokkurt skeið undirbúið og loks staðið að innflutningi
+
+á 2.177,60 g af kókaíni hingað til lands og framið þar brot sem varðað getur við 173. gr.
+
+a. og 175. gr. a. almennra hegningarlaga nr. 19/1940, sem getur varðað allt að 12 ára fangelsi. Uppbygging
+
+og hlutverkaskipting þeirra samtaka manna sem stóðu að brotinu var þaulskipulögð verkskipting þar sem
+
+þau sammæltust um framkvæmd brotsins. Hverjum og einum sem annaðist einstaka þætti þess var ljóst að
+
+fleiri ættu hlut að máli. Sú háttsemi kærðu hefur þannig öll einkenni þess að vera liður í starfsemi
+
+skipulagðra brotasamtaka eins og þeim er lýst í 175. gr. a. almennra hegningarlaga og
+
+Palermósamningnum. Hið meinta brot kærða þykir mjög alvarlegt. Þá er einnig lagt til grundvallar kröfu
+
+um gæsluvarðhald að um mikið magn hættulegra fíkniefna er að ræða. Með tilliti til almannahagsmuna
+
+þykir nauðsynlegt að kærði sæti gæsluvarðhaldi á meðan mál hans er til meðferðar en telja verður að ef
+
+sakborningur, sem orðið hefur uppvís að jafn alvarlegu broti og kærði, gangi laus áður en máli lýkur með
+
+dómi þá valdi það hneykslun í samfélaginu og særi réttarvitund almennings.
+
+Með vísan til alls framangreinds, gagna málsins, úrskurða Landsréttar í málum nr. 349/2024, 436/2024,
+
+496/2024, 633/2024,694/2024, 765/2024, 815/2024 og 889/2024, 2. mgr. 95. gr. og 3. ml. 1. mgr. 95. gr.
+
+laga nr. 88/2008 um meðferð sakamála og 173. gr. a. og 175. gr. a. almennra hegningarlaga nr. 19/1940 er
+
+þess krafist að krafan nái fram að ganga eins og hún er fram sett.
+
+Niðurstaða
+
+Eins og fram er komið var dómfelldi sakfelldur í dómi Héraðsdóms Reykjavíkur 3. desember sl. fyrir
+
+stórfellt fíkniefnalagabrot og skipulagða brotastarfsemi og gert að sæta fangelsi í 5 ár. Hefur dómfelldi
+
+sætt gæsluvarðahaldi meðan á rannsókn og meðferð málsins fyrir dómi stóð fyrst á grundvelli
+
+rannsóknarhagsmuna frá 12. apríl 2024, en á grundvelli almannahagsmuna frá 24. apríl 2024 til 10.
+
+desember 2024, sbr. 2. mgr. 95. gr. laga nr. 88/2008, sbr. síðast með úrskurði Landsréttar í máli nr.
+
+889/2024. Dómfelldi hefur áfrýjað dómi héraðsdóms til Landsréttar, en á þessu stigi liggur ekki fyrir
+
+hvenær aðalmeðferð muni fara fram í málinu.
+
+Krafa héraðssaksóknara um að dómfelldi sæti áfram gæsluvarðhaldi þar til endanlegur dómur liggur fyrir
+
+byggist á 2. mgr. 95. gr. laga nr. 88/2008 með því að varðhald sé nauðsynlegt með tilliti til
+
+almannahagsmuna. Brotin sem dómfelldi hefur verið fundinn sekur um varða við 173. gr. a., 175. gr. a
+
+almennra hegningarlaga nr. 19/1940. Því er uppfyllt skilyrði 1. málsliðar 2. mgr. 95. gr. laga nr. 88/2008.
+
+Þegar litið er til eðlis brotanna sem dómfelldi hefur verið sakfelldur fyrir er jafnframt fallist á að
+
+gæsluvarðhald sé nauðsynlegt með tilliti til almannahagsmuna, sbr. 2. mgr. 95. gr. sömu laga.
+
+5
+
+Með því að dómi héraðsdóms 3. desember 2024 hefur verið áfrýjað til Landsréttar svo sem að framan er
+
+rakið eru lagaskilyrði fyrir hendi til að marka gæsluvarðhaldinu svo langan tíma sem krafist er, eða meðan
+
+mál er til meðferðar fyrir æðri dómi uns endanlegur dómur gengur, sbr. niðurlag 1. mgr. 97. gr. sömu laga.
+
+Í ljósi þess sem hér hefur verið rakið er fallist á kröfu héraðssaksóknara eins og hún er sett fram.
+
+Úrskurðarorð
+
+Varnaraðili, X, kt. […], skal sæta áframhaldandi gæsluvarðhaldi, þó ekki lengur en til þriðjudagsins 3. júní
+
+2025, kl. 16:00.
