@@ -1,0 +1,8 @@
+Mál nr. 737/2023, Landsréttur, dómur 2024-12-17.
+
+Efnisorð: Einkahlutafélag, Endurákvörðun, Fasteign, Opinber gjöld, Skattalög
+
+Reifun: Aðilar deildu um hvernig virða bæri í skattalegu tilliti tilteknar  greiðslur einkahlutafélagsins A ehf., í eigu J, til hans árin 2012, 2013 og  2014. J byggði á því að um hefði verið að ræða endurgjald vegna sölu á fasteign  til félagsins árið 2012 en Í taldi um óheimilar lánveitingar að ræða sem  skattleggja bæri sem launagreiðslur. Í héraðsdómi var fallist á niðurstöðu  skattyfirvalda um að ekkert væri upp úr kaupsamningi um eignina frá árinu 2012 leggjandi  en í þeim efnum var einkum vísað til þess að upplýsingar í skattframtölum og  ársreikningum bæru ekki með sér að J eða A ehf. hefðu talið téða fasteign hafa  færst yfir til félagsins eða að félagið hefði komið fram sem eigandi hennar á  viðkomandi tímabili. Yfirlýsing endurskoðandans G, sem ekki var leiddur fyrir  héraðsdóm, frá árinu 2019 var ekki talin hrófla við niðurstöðu dómsins. Fyrir  Landsrétti gáfu G og GR skýrslur sem vitni en GR staðfesti það eitt að um  undirskrift hans væri að ræða á kaupsamningnum. Þá voru ekki taldar forsendur  til þess að ljá vitnisburði G og nýjum gögnum sem frá honum stöfuðu það vægi  við úrlausn málsins að niðurstöðu hins áfrýjaða dóms um þýðingu kaupsamningsins  hefði verið hnekkt. Í þessum efnum var með sama hætti og í héraðsdómi einkum  horft til annarra gagna málsins og þess hvernig það lægi að öðru leyti fyrir  réttinum. Hinn áfrýjaði dómur um sýknu Í af dómkröfum J og málskostnað var því  staðfestur.
+
+
+Heimild: https://island.is/domar/g-476bbfbc-cb9a-499b-a567-6ccce0b62d32
