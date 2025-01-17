@@ -1,0 +1,7 @@
+Mál nr. 921/2024, Landsréttur, dómur 2025-01-17.
+
+Efnisorð: Aðildarhæfi, Frávísunarúrskurður felldur úr gildi, Kærumál, Stefna, Stefnubirting, Útivist í héraði
+
+Reifun: E höfðaði mál gegn hlutafélaginu S, sem  var þinglýstur eigandi vatnsréttinda í Hvítá fyrir landi jarða E, eða óþekktum  rétthafa þeirra réttinda, og var stefnan birt í Lögbirtingablaði á grundvelli  89. gr. laga nr. 91/1991. Við þingfestingu málsins var ekki sótt þing af hálfu  stefndu. Í héraði var málinu vísað frá dómi án kröfu vegna vanreifunar og kærði  E úrskurðinn til Landsréttar. Í úrskurði Landsréttar kom meðal annars fram að E  ætti rétt á því að fá úrlausn um réttindi sín sem tengdust eignarhaldi hans á jörðunum  fyrir dómstóli. Til að fá úrlausn um þá hagsmuni væri honum rétt að beina máli  sínu að hinu umrædda félagi S sem enn væri skráð í þinglýsingabók sem handhafi  vatnsréttinda í H fyrir landi jarða E, þótt óvissa væri um aðildarhæfi þess, en  jafnframt að mögulegum öðrum rétthöfum sem kynnu að hafa öðlast þau réttindi  sem kröfugerð hans lyti að. Heimild 89. gr. laga nr. 91/1991 þótti eiga hér við  þannig að birta hafi mátt stefnu málsins í Lögbirtingarblaði. Loks var ekki  talið að málatilbúnaði E í stefnu væri svo ábótavant í skilningi 1. mgr. 80.  gr. sömu laga að varðaði frávísun málsins án kröfu. Var hinn kærði úrskurður  felldur úr gildi og lagt fyrir héraðsdóm að taka málið til efnismeðferðar.
+
+Heimild: https://island.is/domar/g-abaef6b0-39f1-45ef-af4e-fd18880f1b69
