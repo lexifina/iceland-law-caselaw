@@ -1,0 +1,7 @@
+Mál nr. 969/2024, Landsréttur, dómur 2025-01-21.
+
+Efnisorð: Dánarbú, Kærumál, Opinber skipti
+
+Reifun: S krafðist þess að dánarbú B, móður A,  yrði tekið til opinberra skipta. A mótmælti kröfunni og krafðist þess að málinu  yrði frestað ótiltekið þar til sýslumaðurinn á Suðurlandi hefði lokið  afgreiðslu erindis hans um aflýsingu eignarheimildar að sumarhúsi og dánarbúið  eftir atvikum skráð eigandi þess í þinglýsingabók. Til vara krafðist hann þess  að málinu yrði vísað frá dómi. Aðrar kröfur hans lutu að því að kröfu S yrði  hafnað, ákvörðun S um niðurfellingu einkaskiptaleyfis erfingja dánarbúsins yrði  felld úr gildi og að lagt yrði fyrir S að ljúka afgreiðslu erindis hans  varðandi skrásetningu eigna dánarbúsins. Með úrskurði héraðsdóms var kröfu A um  frestun málsins vísað frá dómi, enda hafði héraðsdómur þegar á fyrri stigum  málsins tekið endanlega afstöðu til hennar. Þá var kröfu A um að málinu yrði  vísað frá dómi hafnað, einkum með vísan til þess að engir annmarkar væru á  beiðni S og fylgigögnum með henni. Öðrum kröfum A, að undanskilinni þeirri er  laut að því að kröfu S yrði hafnað, var vísað frá dómi á þeim grundvelli að  dómstólar hefðu áður leyst úr þeim. Að endingu féllst héraðsdómur á með S að  uppfyllt væru skilyrði laga til þess að krafa hans um opinber skipti á dánarbúi  B yrði tekin til greina. Hinn kærði úrskurður var staðfestur með vísan til  forsendna og A gert að greiða S kærumálskostnað.
+
+Heimild: https://island.is/domar/g-1711c0f3-8093-46d1-9c5a-f08220effb73
