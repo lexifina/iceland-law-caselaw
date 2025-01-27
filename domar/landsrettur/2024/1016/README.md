@@ -1,0 +1,7 @@
+Mál nr. 1016/2024, Landsréttur, dómur 2025-01-27.
+
+Efnisorð: Frávísun frá héraðsdómi staðfest, Kærumál, Kröfugerð, Landamerki, Vanreifun
+
+Reifun: L og RS höfðuðu mál á  hendur FF o.fl. og kröfðust þess að viðurkennt yrði með dómi að landamerki  milli jarðarinnar B og óskipts sameignarlands M yrðu ákveðin með nánar  tilteknum hætti. Varakröfu L og RS, sem sett var fram eftir að aðalmeðferð  hófst, var vísað frá dómi í héraði en samkvæmt bókun í þingbók var ekki gerð  athugasemd af hálfu FF o.fl. að hún kæmist að í málinu. Í Landsrétti var rakið  að með vísan til fyrrnefndrar bókunar yrði varakröfu L og RS ekki vísað frá  héraðsdómi á þeim grunni að hún væri of seint fram komin. Fram kom að stefnandi  máls gæti almennt komið að nýjum varakröfum undir rekstri máls svo lengi sem  þær rúmuðust innan marka stefnukröfu og væru reistar á málsástæðum og gögnum  sem hann hefði þegar haft uppi í máli eða gæti enn borið upp. Landsréttur  vísaði hins vegar til þess að það hefði verið niðurstaða héraðsdóms, að lokinni  aðalmeðferð sem fól meðal annars í sér vettvangsgöngu, að L og RS hefðu ekki  lagt þann grundvöll að kröfunni að dómur yrði lagður á hana. Eins og málið lá  fyrir Landsrétti voru ekki talin efni til að hrófla við því mati héraðsdóms.  Ákvæði hins kærða dóms um frávísun varakröfu L og RS var því staðfest og þeim  gert að greiða FF o.fl. kærumálskostnað.
+
+Heimild: https://island.is/domar/g-ffa18175-e105-4dc0-86ad-80e038a2c7d8
