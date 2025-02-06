@@ -1,0 +1,7 @@
+Mál nr. 978/2024, Landsréttur, dómur 2025-02-06.
+
+Efnisorð: Frávísunarúrskurður felldur úr gildi, Kærumál, Kröfugerð, Vanreifun
+
+Reifun: J höfðaði mál á hendur G og krafðist þess að hann greiddi honum 5.678.765  krónur, ásamt nánar tilteknum vöxtum, að frádreginni innborgun G að fjárhæð  994.112 krónur, en ágreiningur þeirra átti rætur að rekja til  fasteignaviðskipta. Héraðsdómur vísaði málinu frá á þeim grundvelli að  málatilbúnaður J væri óskýr og vanreifaður. Að mati héraðsdóms væri fjölmörgu  haldið til haga sem væri í eðli sínu fremur til þess fallið að drepa málinu á  dreif en skýra hvar ágreiningur málsaðila lægi og á hvaða lagagrundvelli J  byggði einstaka kröfuliði sína. Verulega skorti á samhengi milli málsástæðna J  og kröfugerðar hans þannig að færi í bága við d- og e-liði 1. mgr. 80. gr. laga  nr. 91/1991. Landsréttur taldi hins vegar að í öllum megindráttum væri ljóst af  stefnu málsins á hvaða málsatvikum og málsástæðum J reisti kröfu sína á þannig  að ekki færi á milli mála hvert sakarefni málsins væri. Því yrði ekki séð að  möguleikum G til að taka til varna hefði verið áfátt. Framsetning J á kröfugerð  í stefnu og málatilbúnaður hans að öðru leyti var því ekki talinn í andstöðu  við fyrrgreind ákvæði þannig að frávísun varðaði. Hinn kærði úrskurður var því  felldur úr gildi og lagt fyrir héraðsdóm að taka málið til efnismeðferðar.
+
+Heimild: https://island.is/domar/g-d450067e-e326-42e7-88af-17d1f783f150
