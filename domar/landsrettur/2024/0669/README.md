@@ -1,0 +1,7 @@
+Mál nr. 669/2024, Landsréttur, dómur 2025-02-20.
+
+Efnisorð: Ákæra, Ásetningur, Heimfærsla, Manndráp, Matsgerð, Miskabætur
+
+Reifun:   X var gefið að sök manndráp með því að hafa svipt A lífi með margþættu nánar tilgreindu ofbeldi, allt með tilgreindum afleiðingum. Með dómi héraðsdóms var sú háttsemi sem X var sakfelld fyrir heimfærð til 2. mgr. 218. gr. almennra hegningarlaga nr. 19/1940. Í dómi Landsréttar var rakið að hafið væri yfir skynsamlegan vafa að dánarorsök A hefði verið köfnun vegna ytri kraftverkunar á hálsinn og efri öndunarveginn. Væri horft heildstætt á gögn málsins og samskipti X og A í aðdraganda andlátsins væri fallist á þá niðurstöðu héraðsdóms að ekki yrði vefengt með skynsamlegum rökum að X hefði veitt A þá áverka sem leiddu til andláts hans en fyrir lægi að áverkarnir hefðu verið ferskir og ekki öðrum til að dreifa en X. Var háttsemi hennar heimfærð til 211. gr. almennra hegningarlaga enda yrði ráðið af gögnum málsins að um stórhættulega atlögu hefði verið að ræða sem X hefði ekki getað dulist að langlíklegast væri að bani hlytist af. Staðfest var niðurstaða héraðsdóms um að ákvæði 15. og 16. gr. almennra hegningarlaga hefðu ekki þýðingu fyrir niðurstöðu málsins. Við ákvörðun refsingar var horft til þess að um mjög grófa og tilefnislausa árás hefði verið að ræða á hendur A og að X ætti sér engar málsbætur. Var X gert að sæta fangelsi í 16 ár. Þá var henni gert að greiða einkaréttarkröfuhöfum miskabætur.  
+
+Heimild: https://island.is/domar/g-057aceb9-52f7-409a-a7d3-366186ffc51f
