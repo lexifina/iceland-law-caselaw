@@ -1,0 +1,8 @@
+Mál nr. 655/2023, Landsréttur, dómur 2025-03-06.
+
+Efnisorð: Fasteign, Leigusamningur, Riftun
+
+Reifun: Á ehf. og E gerðu með sér leigusamning árið 2011 til 15  ára um skrifstofuhúsnæði fyrir starfsemi E. Á árinu 2019 rifti E  leigusamningnum. Í yfirlýsingu E um riftun kom meðal annars fram að hið leigða  húsnæði hefði spillst svo á leigutímanum að það nýttist ekki lengur til  fyrirhugaðra nota, auk þess að vera heilsuspillandi að mati Vinnueftirlitsins.  Höfðaði Á ehf. þetta mál á hendur E til heimtu skaðabóta vegna ólögmætrar  riftunar E. Í dómi Landsréttar var talið að leitt hefði verið í ljós að ástand  húsnæðisins hefði versnað frá því að E tók húsnæðið á leigu þar til samningnum  var rift. Rakið var að 15 starfsmenn E hefðu orðið veikir við vinnu sína í  húsnæðinu og fleiri fundið fyrir einkennum veikinda. Vinnueftirlitið hefði  talið að húsnæðið væri heilsuspillandi í úttektum sínum og greinargerð  úttektaraðila sem tilnefndur var af kærunefnd húsamála sýnt margþætta vankanta  á húsnæðinu. Ekki var fallist á þann málatilbúnað Á ehf. að skemmdir á hinu  leigða húsnæði væri að rekja til E. Var því talið að E hafi verið heimilt að  rifta leigusamningnum með vísan til 3. töluliðar 1. mgr. 60. gr. húsaleigulaga  nr. 36/1994, sökum þess að húsnæðið hefði spillst á leigutímanum, hvort heldur sem  litið yrði svo á að það hefði ekki lengur nýst til fyrirhugaðra nota eða talist  heilsuspillandi að mati heilbrigðis­yfirvalda, auk þess sem annmarkar sem komu  fram á húsnæðinu hefðu falið í sér verulega vanefnd. Var niðurstaða hins  áfrýjaða dóms um sýknu E og Í því staðfest.
+
+
+Heimild: https://island.is/domar/g-4a82d973-23d6-4c36-8ce2-e91fa17d2cfd
