@@ -1,0 +1,7 @@
+Mál nr. 300/2024, Landsréttur, dómur 2025-03-13.
+
+Efnisorð: Einkaréttarkrafa, Líkamsárás, Miskabætur, Rán, Sérstaklega hættuleg líkamsárás, Sönnun
+
+Reifun: G var ákærður fyrir rán  og sérstaklega hættulega líkamsárás með því að hafa brotist inn í íbúð og með  hótunum, vopnaður hnífi, neytt A til að afhenda sér nánar tiltekna fjárhæð og  veist að B með ofbeldi, tekið hana hálstaki og stungið hana með hnífnum í hægri  framhandlegg og hægri fótlegg með nánar tilteknum afleiðingum. Ákærði neitaði  sök en Landsréttur taldi framburð beggja brotaþola um að hann hefði veist að  þeim í umrætt sinn trúverðugan og mun trúverðugri en framburð ákærða. Var  framburður þeirra því lagður til grundvallar í málinu. Að þessu gættu en að  öðru leyti með vísan til forsendna hins áfrýjaða dóms var hann staðfestur um  sakfellingu ákærða og heimfærslu til refsiákvæða. Refsing ákærða, 15 mánaða  fangelsi, var jafnframt talin hæfilega ákveðin í hinum áfrýjaða dómi en við  ákvörðun refsingar leit Landsréttur meðal annars til þess að brot ákærða hefðu  verið alvarleg og hann ætti nokkurn sakarferil að baki. Á hinn bóginn var  einnig litið til þess að af nýjum gögnum í málinu yrði ráðið að ákærði hefði náð  að bæta ráð sitt. Þá voru ákvæði héraðsdóms um miskabætur staðfest, að því  frátöldu að miskabætur B þóttu hæfilega ákveðnar 1.000.000 króna.
+
+Heimild: https://island.is/domar/g-9be94cce-56c4-40d0-b348-26a89245e2af
