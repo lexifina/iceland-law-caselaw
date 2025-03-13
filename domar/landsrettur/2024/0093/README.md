@@ -1,0 +1,7 @@
+Mál nr. 93/2024, Landsréttur, dómur 2025-03-13.
+
+Efnisorð: Aðfinnslur, Málsgrundvöllur, Samningur, Sönnun, Stefna
+
+Reifun: Málið átti rætur að  rekja til ágreinings um hvort komist hefði á samningur 1. október 2018 um kaup  R hf. á þjónustu F ehf. F ehf. krafði R hf. um greiðslu sem samsvaraði  mánaðarlegu áskriftargjaldi samkvæmt samningnum í þrjú ár, auk sex mánaða  uppsagnarfrests svo sem byggt var á að samið hefði verið um, en til vara  „vangildisbóta“ sem tóku mið af vinnustundum F ehf. í þágu R hf. á nánar  tilgreindu tímabili. Í niðurstöðu Landsréttar var rakið að gögn málsins og  framburður vitna fyrir héraðsdómi renndu ekki stoðum undir þann málatilbúnað F  ehf. að komist hefði á samkomulag í samræmi við þau samningsdrög sem hann sendi  1. október 2018. Var því staðfest niðurstaða hins áfrýjaða dóms um sýknu R hf.  af aðalkröfu F ehf. Var R hf. einnig sýknað af varakröfu F ehf. enda lá ekkert  fyrir sem studdi að R hf. hefði valdið F ehf. fjártjóni með saknæmri og  ólögmætri háttsemi. Ekki gæti komið til álita, eins og málatilbúnaði væri  háttað í stefnu, að líta á varakröfu F ehf. sem kröfu um ógreidda vinnu og að R  hf. yrði á grundvelli hennar, mörgum árum eftir að samningssambandi aðila lauk,  gert að greiða fyrir vinnu samkvæmt tímagjaldi sem hann hefði aldrei samþykkt.  Var R hf. sýknað af öllum kröfum F ehf.
+
+Heimild: https://island.is/domar/g-524abd2c-6c79-4266-8a61-b62f6766cba3
