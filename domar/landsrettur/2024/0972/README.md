@@ -1,0 +1,7 @@
+Mál nr. 972/2024, Landsréttur, dómur 2025-03-14.
+
+Efnisorð: Frávísun, Frávísunarúrskurður staðfestur, Kærumál, Samlagsaðild
+
+Reifun: Kærður var úrskurður  héraðsdóms þar sem máli A gegn R og Í var vísað frá dómi. A byggði á því að R  og Í hefðu með samverkandi hætti valdið tenglsarofi milli hans og sonar hans og  með því valdið honum líkamstjóni í skilningi 1. gr. skaðabótalaga nr. 50/1993.  R og Í bæru óskipta ábyrgð á tjóni hans og væri tjónið að rekja til sömu atvika  og aðstöðu í skilningi 1. mgr. 19. gr. laga nr. 91/1991 um meðferð einkamála. Í  úrskurði Landsréttar kom fram að þau atvik sem A reisti kröfur sínar á voru  ekki nálægt í tíma og hvorki þáttur í sömu stjórnvaldsákvörðun eða reist á sama  lagagrundvelli. Því geti kröfur A ekki verið að rekja til sömu atvika í  skilningi 1. mgr. 19. gr. laga nr. 91/1991. Jafnframt var talið að þótt á því  væri byggt að hálfu A að ætluð skaðabótaskyld háttsemi R og Í hafi komið á  ólögmætu ástandi, sem leitt hafi til tjóns hans, þá hafi kröfur hans verið  reistar á mismunandi athöfnum eða athafnaleysi, þar sem ætlaður tjónvaldur er  ýmist sagður R eða Í og í einhverjum tilvikum mögulega bæði R og Í, þá geti það  ekki leitt til þeirrar niðurstöðu að kröfur hans séu reistar á sömu aðstöðu í  skilningi 1. mgr. 19. gr. laga nr. 91/1991. Gat A því ekki með réttu stefnt  varnaraðilum báðum í málinu til að þola dóm um kröfur sínar og var því málinu  vísað frá og hinn kærði úrskurður staðfestur.
+
+Heimild: https://island.is/domar/g-279321b9-903d-4c46-9388-a4d86e53edce
