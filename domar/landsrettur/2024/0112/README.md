@@ -1,0 +1,7 @@
+Mál nr. 112/2024, Landsréttur, dómur 2025-03-31.
+
+Efnisorð: Laun, Ráðningarsamningur, Riftun, Starfslok, Uppsögn
+
+Reifun: B höfðaði mál gegn A ehf. og krafðist greiðslu launa út  september 2022 og á þriggja mánaða uppsagnarfresti auk uppgjörs vegna orlofs og  desemberuppbótar við starfslok í kjölfar fyrirvaralausrar uppsagnar A ehf. sem  B taldi ólögmæta. A ehf. byggði riftun sína á ráðningarsamningi aðila á því að  B hefði dregið sér fé með nánar tilgreindum hætti auk þess sem B hefði gert  tilraun til þess að hafa af A ehf. fjárverðmæti í tengslum við sölu á efni. Í  dómi Landsréttar kom fram að í tveimur tilvikum hefði vara verið pöntuð,  framleidd og afhent án þess að viðskiptin væru færð til bókar í bókhaldskerfi A  ehf. og án þess að greiðslur fyrir vörurnar bærust A ehf. Meðal annars með  hliðsjón af skýrum vitnisburði um að B hefði tekið við greiðslu fyrir efni í  reiðufé, að B hefði látið viðskiptamönnum í té pro forma reikning sem allt  benti til að átt hefði verið við, svo og með vísan til þess að framburði B og  vitnanna C og D, sem tengdir eru B fjölskylduböndum, bæri ekki saman við  framburð annarra vitna þótti A ehf. hafa axlað sönnunarbyrði um að B hefði brotið  með svo alvarlegum hætti gegn starfs- og trúnaðarskyldum sínum gagnvart A ehf.  að réttlætt hefði fyrirvaralausa riftun á ráðningarsamningi hans við A ehf. Var A ehf. því  sýknað af kröfum B.
+
+Heimild: https://island.is/domar/g-4678914e-86c3-49cf-bcf3-747508639ac3
