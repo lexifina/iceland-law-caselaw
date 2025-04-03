@@ -1,0 +1,7 @@
+Mál nr. 230/2024, Landsréttur, dómur 2025-04-03.
+
+Efnisorð: Árslaun, Líkamstjón, Skaðabætur, Umferðarslys, Varanleg örorka, Viðmiðunartekjur
+
+Reifun: A höfðaði mál á hendur S hf. til heimtu  skaðabóta fyrir varanlega örorku vegna afleiðinga umferðarslyss sem hún varð  fyrir árið 2019. Laut ágreiningur aðila að því hvert árslaunaviðmið við  útreikning skaðabóta samkvæmt 2. mgr. 7. gr. skaðabótalaga nr. 50/1993 skyldi  vera. Í dómi Landsréttar var rakið að A hefði skipt um starfsvettvang á árinu  2017 þegar hún hóf störf hjá B og lét af störfum hjá D ehf. Hefði A notið tekna  frá báðum launagreiðendum fjóra mánuði ársins, auk þess sem hún hefði fengið  laun fyrir hlutastarf hjá E stærstan hluta ársins. Ráðið var að hærri tekjur  frá B hefðu skýrst af nýju skipulagi á vinnustað og af vandkvæðum við að manna  vaktir sem A hefði tekið að sér. Samkvæmt því var talið að aðstæður A hefðu  verið óvenjulegar á árinu 2017 og var ekki séð að þær tekjur væru til þess  fallnar að gefa rétta mynd af líklegum framtíðartekjum hennar. Hið sama var  talið eiga við um tekjur A árið 2016 en þá var hún óvinnufær að hluta, hætti í  námi og hóf störf hjá nýjum vinnuveitanda. Loks var ekki talið að A hefði lagt  fram gögn sem renndu stoðum undir að önnur viðmið sem kröfugerð hennar tók til  gæfu réttari mynd af líklegum framtíðartekjum en launatekjur miðað við starf  hennar hjá B árið 2018 sem A hefði hug á að gegna áfram. Var hinn áfrýjaði  dómur því staðfestur um sýknu S hf. af kröfum A.
+
+Heimild: https://island.is/domar/g-616d6128-cd30-42d1-98bf-96b6bd7b0f32
