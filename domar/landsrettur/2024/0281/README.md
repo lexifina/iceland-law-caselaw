@@ -1,0 +1,7 @@
+Mál nr. 281/2024, Landsréttur, dómur 2025-04-10.
+
+Efnisorð: Krafa, Matsgerð, Sönnun, Verksamningur
+
+Reifun: S og  M deildu um greiðslu kostnaðar við að koma nýjum gír fyrir og setja vél aftur í  skipið E. Í dómi Landsréttar kom meðal annars fram að fyrir lægi að S og M  hefðu gert með sér samning um að S tæki að sér tiltekið verk fyrir M vegna  mistaka sem urðu við val á gír í skipið E sem útgerðarfélagið L hafði keypt hjá  M. M hefði útvegað nýjan gír til ísetningar í skipið og komið honum til S. Þá  lægi fyrir að M hefði staðfest að hann myndi greiða kostnað sem hlytist af því  að taka vél og gír úr skipinu vegna framangreindra mistaka. M byggði á því að  hann hefði ekki samþykkt að bera kostnað af því að setja nýjan gír í E og koma  vélinni aftur fyrir. Í málinu lá fyrir að starfsmaður S hafði sent starfsmanni  M tölvupóst þar sem fram kom sá skilningur að M myndi greiða allan kostnað við  verkið. Ósannað væri að M hefði gert athugasemdir við skilning S á  verkbeiðninni og yrði M því að bera hallann af þeim sönnunarskorti. Sannað  þótti að samningur hefði komist á milli aðila um að S tæki að sér gegn  hæfilegri greiðslu að skipta um gír í E og að M myndi greiða hæfilegan kostnað  fyrir verkið. Þá lægi fyrir matsgerð í málinu þar sem sanngjarn og eðlilegur  heildarkostnaður við verkið var metinn 10.892.533 krónur en stefndi hefði þegar  greitt 3.418.256 krónur inn á verkið. Var fjárkrafa S að fjárhæð 7.474.027 því  tekin til greina að fullu.
+
+Heimild: https://island.is/domar/g-3a5735af-0334-450a-aa93-760d524f400d
