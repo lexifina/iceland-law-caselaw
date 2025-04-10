@@ -1,0 +1,7 @@
+Mál nr. 717/2024, Landsréttur, dómur 2025-04-10.
+
+Efnisorð: Brot gegn lögreglulögum, Brot gegn valdstjórninni, Eignaspjöll, Frávísun frá héraðsdómi að hluta, Hegningarauki, Ítrekun, Refsiákvörðun, Skaðabætur, Skilorð, Skilorðsrof, Umferðarlagabrot, Upptaka, Vopnalagabrot
+
+Reifun: A var sakfelld fyrir eignaspjöll, brot gegn  valdstjórninni, vopnalagabrot, brot gegn lögreglulögum og umferðarlagabrot  samkvæmt nokkrum ákæruliðum. Við ákvörðun refsingar A var litið til þess að hún  hefði gerst sek um fjölmörg afbrot á tæplega átta mánaða tímabili. Skýlaus  játning A var virt henni til refsimildunar en á hinn bóginn þótti ekki unnt að  horfa fram hjá því að brot hennar væru ítrekuð og bæru vott um einbeittan  ásetning sem hefði áhrif til refsihækkunar, sbr. 6. tölulið 1. mgr. 70. gr.  almennra hegningarlaga nr. 19/1940. Þá var refsing A ákveðin sem hegningarauki  við fyrri dóm. Sá dómur, sem var skilorðsbundinn, var jafnframt tekinn upp og A  dæmd refsing í einu lagi. Þá hafði dómurinn ítrekunaráhrif á brot A samkvæmt  II. kafla ákæru. Enn fremur var litið til þess að brot A samkvæmt II. kafla  ákæru voru framin þegar hún var í gæslu lögreglu. Samkvæmt öllu framangreindu  þótti refsing A hæfilega ákveðin fangelsi í 14 mánuði, en fullnustu 11 mánaða  af refsingunni var frestað skilorðsbundið í þrjú ár. Þá var henni gert að sæta  upptöku á úðavopni og viðurkennd bótaskylda hennar.
+
+Heimild: https://island.is/domar/g-3c51554e-cf27-4e41-a384-f36921207686
