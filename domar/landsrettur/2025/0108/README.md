@@ -1,0 +1,7 @@
+Mál nr. 108/2025, Landsréttur, dómur 2025-04-10.
+
+Efnisorð: Aðild, Kærumál, Þinglýsing
+
+Reifun: Kærður var  úrskurður héraðsdóms þar sem hafnað var frávísunarkröfu J og kröfu K um að  felld yrði úr gildi ákvörðun S um að hafna þinglýsingu afsals á 50% eignarhlut  í fasteigninni G og vísa skjalinu frá þinglýsingu. Í úrskurði héraðsdóms, sem  Landsréttur staðfesti með vísan til forsendna, kom meðal annars fram að  samkvæmt 2. mgr. 54. gr. jarðalaga nr. 81/2004 væri óheimilt að þinglýsa  skjölum um aðilaskipti að fasteignum sem lögin giltu um nema fyrir lægi að  ákvæða laganna hefði verið gætt, þar á meðal 7. gr. d um forkaupsrétt  sameigenda. Því hvíldi sú skylda á þinglýsingarstjóra að kanna hvort gætt hefði  verið að rétti forkaupsréttarhafa samkvæmt lögunum, en það væri ekki í hans  höndum að leysa úr ágreiningi um efnisleg réttindi að baki skjali, svo sem  hvort umræddur forkaupsréttur teldist niður fallinn á grundvelli 32. gr.  laganna. Í úrskurði héraðsdóms kom fram að óumdeilt væri að J, sem sameiganda  jarðarinnar, hafði ekki verið boðið að neyta forkaupsréttar eins og  þinglýsingarstjóri hafði lagt til grundvallar við ákvörðun um að hafna  þinglýsingu afsalsins. Þá virtist ákvæði þess um að salan væri undanþegin  forkaupsrétti ganga í berhögg við 5. mgr. 7. gr. d jarðalaga. Staðfesti  héraðsdómur því ákvörðun S.
+
+Heimild: https://island.is/domar/g-a473b87b-98ff-4750-8590-8f833900a6f7
