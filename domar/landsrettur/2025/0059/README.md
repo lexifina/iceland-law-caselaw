@@ -1,0 +1,7 @@
+Mál nr. 59/2025, Landsréttur, dómur 2025-04-11.
+
+Efnisorð: Fjárslit, Kærumál, Opinber skipti, Óvígð sambúð
+
+Reifun: Kærður var úrskurður héraðsdóms þar sem  leyst var úr ágreiningi A og B við opinber skipti til slita á fjárfélagi við lok  sambúðar. Með hinum kærða úrskurði var viðurkennd 30% hlutdeild B í nánar  tilgreindri fasteign og 40% hlutdeild í ökutækjum og hjólhýsi. Vísað var frá dómi  kröfu B um hlutdeild í innbúi aðila. Að öðru leyti var kröfum B um hlutdeild í  eignum skráðum á A, endurgjald vegna afnota A af eignarhlut B í fyrrgreindri  fasteign og hlutdeild í leigu vegna bílskúrs hafnað. Loks var kröfu A um  endurgjald úr hendi B vegna afnota af nánar tilgreindri bifreið hafnað og undi  hann þeirri niðurstöðu. Með úrskurði Landsréttar var vísað frá Landsrétti kröfu  B um helmingshlutdeild í innbúi. Þá var staðfest niðurstaða hins kærða  úrskurðar um að slík fjárhagsleg samstaða hefði myndast með aðilum á  sambúðartíma að meta yrði hlutdeild B í eignamyndun sem orðið hefði á  sambúðartíma. Þótti í ljósi atvika allra rétt að viðurkenna að álitum 20%  eignarhlutdeild B í fasteigninni á móti 80% eignarhlutdeild A. Þá þótti hæfilegt  að játa A sama hlutfall í ökutækjum og hjólhýsi. Vísað var frá héraðsdómi kröfu  B um hlutdeild í leigutekjum A af bílskúr. Að öðru leyti var hinn kærði úrskurður  staðfestur.
+
+Heimild: https://island.is/domar/g-e9bede93-ce54-4b8b-9bd9-eec9272b2c4d
