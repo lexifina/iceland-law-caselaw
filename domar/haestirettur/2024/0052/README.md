@@ -1,0 +1,7 @@
+Mál nr. 52/2024, Hæstiréttur, dómur 2025-05-07.
+
+Efnisorð: Samkeppni, Lögvarðir hagsmunir, Aðild, Stjórnvaldsákvörðun
+
+Reifun: S hf. höfðaði mál á hendur SE til ógildingar á úrskurði áfrýjunarnefndar samkeppnismála í máli 1/2021 þar sem kæru S hf. var vísað frá áfrýjunarnefndinni. S hf. byggði kæru sína til nefndarinnar á því að með þeirri ákvörðun SE sem fólst í gerð sáttar SE og E hf. hefði E hf. meðal annars skuldbundið sig til þess að hætta viðskiptalegu sambandi við S hf. Hæstiréttur staðfesti niðurstöðu hins áfrýjaða dóms og taldi S hf. ekki njóta aðildar til að kæra umræddan hluta sáttar SE og E hf. til áfrýjunarnefndar samkeppnismála. Hæstiréttur tók fram að sáttir væru eitt af lögbundnum úrræðum samkeppnisyfirvalda við framkvæmd samkeppnislaga og að SE yrði að geta treyst því að sátt fæli í sér endanlegar lyktir máls gagnvart fyrirtæki og að það grípi til þeirra aðgerða sem það hefur skuldbundið sig til. Ekki væri unnt að skilja þessar skuldbindingar frá öðrum ákvæðum sáttar. Hins vegar gæti samningsfrelsi fyrirtækja sem gera sátt við SE ekki vikið til hliðar ófrávíkjanlegum réttarreglum. Sáttin haggaði þannig ekki lögbundnum skyldum E hf. samkvæmt 11. gr. samkeppnislaga um bann við misnotkun á markaðsráðandi stöðu. Þá væru S hf. tæk úrræði að lögum teldi hann E hf. brjóta gegn bannákvæðum samkeppnislaga.
+
+Heimild: https://island.is/domar/s-B07F7A74-DE19-4F4C-B8E5-652631C9F5E9
