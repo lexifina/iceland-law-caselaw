@@ -1,0 +1,7 @@
+Mál nr. 317/2025, Landsréttur, dómur 2025-05-20.
+
+Efnisorð: Álitsgerð, Kærumál, Lögjöfnun, Skýrslugjöf, Vitni
+
+Reifun: Kærður var úrskurður héraðsdóms þar sem  hafnað var kröfu A um að leiða fyrir héraðsdóm tvo nánar tilgreinda sérfræðinga  sem unnið höfðu álitsgerð á grundvelli heimildar 1. mgr. 10. gr. skaðabótalaga  nr. 50/1993. Í úrskurði Landsréttar var rakið að tíðkast hefði að sérfræðingar  sem staðið hefðu að álitsgerð á grundvelli 1. mgr. 10. gr. skaðabótalaga kæmu  fyrir dóm til að svara spurningum um niðurstöður sínar með sama hætti og  dómkvaddir matsmenn. Að teknu tilliti til þess að við vinnslu sérfræðiálitsins,  sem kröfugerð A væri reist á, hefði Í ásamt S verið gefið færi á að gæta  hagsmuna sinna með framlagningu viðbótargagna, væri rétt að veita A, með  lögjöfnun frá 65. gr. laga nr. 91/1991 um meðferð einkamála heimild til að  leiða þá sérfræðinga sem að henni hefðu staðið fyrir dóm til skýrslugjafar. Væri  þá jafnframt tekið mið af meginreglu réttarfars um jafnræði málsaðila. Einnig  væri til þess að líta að ekki hefði verið teflt fram neinum haldbærum rökum sem  gæfu tilefni til að álykta að skýrslugjöfin væri bersýnilega tilgangslaus, sbr.  3. mgr. 46. gr. laga nr. 91/1991. Var því fallist á kröfu A um að honum væri  heimilað að leiða sérfræðingana fyrir dóm til skýrslugjafar við aðalmeðferð  málsins í héraði.
+
+Heimild: https://island.is/domar/g-08a16f9b-f5cc-4988-9d6f-512f7739a55d
