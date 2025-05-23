@@ -1,0 +1,8 @@
+Mál nr. 290/2025, Landsréttur, dómur 2025-05-23.
+
+Efnisorð: Aðild, Frávísun frá héraðsdómi felld úr gildi, Kærumál, Lögvarðir hagsmunir, Stefna
+
+Reifun: 
+I höfðaði mál á hendur M og C til ógildingar á nánar  tilteknum ákvæðum úrskurðar úrskurðarnefndar um upplýsingamál þar sem nefndin  hafði komist að þeirri niðurstöðu að I bæri að afhenda M nánar tiltekin gögn  sem meðal annars vörðuðu C. Með hinum kærða úrskurði var máli I vísað frá dómi  á þeim grundvelli að aðild C til varnar væri vanreifuð. I bar því meðal annars  við að nauðsynlegt væri að C ætti aðild að dómsmálinu enda gæti niðurstaða þess  haft áhrif á hagsmuni félagsins. Ekki skipti máli hvort I freistaði þess að fá  í lið með sér til sóknar aðila sem hefði lögvarða hagsmuni af niðurstöðu  málsins eða stefndi honum til varnar. Með hliðsjón af sjónarmiðum I og að teknu  tilliti til efnis hins umdeilda úrskurðar, sem öðrum þræði laut að því hvort  umrædd gögn um C skyldu undanskilin upplýsingarétti almennings samkvæmt 9. gr.  upplýsingalaga nr. 140/2012, féllst Landsréttur á að C ætti lögvarinna hagsmuna  að gæta af úrlausn dómstóla um gildi úrskurðarins. Þótt C hefði ekki átt  formlega aðild að stjórnsýslumálinu fyrir úrskurðarnefndinni þóttu þeir  hagsmunir vera þess eðlis að félagið hefði sjálft getað, með vísan til 60. og  70. gr. stjórnarskrárinnar, leitað úrlausnar dómstóla um gildi úrskurðarins að  því leyti. Þá taldi Landsréttur að aðild C að málinu hefði verið nægjanlega  útskýrð í stefnu og að hún færi þannig ekki í bága við 1. mgr. 80. gr. laga nr.  91/1991 um meðferð einkamála. Hinn kærði úrskurður var því felldur úr gildi og  lagt fyrir héraðsdóm að taka málið til efnismeðferðar.
+
+Heimild: https://island.is/domar/g-3b2ec7f4-a01f-40f0-a987-6761943dd4e9
