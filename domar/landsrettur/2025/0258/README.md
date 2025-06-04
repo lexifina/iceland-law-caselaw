@@ -1,0 +1,7 @@
+Mál nr. 258/2025, Landsréttur, dómur 2025-06-04.
+
+Efnisorð: Gjaldþrotaskipti, Kærumál, Málsforræði
+
+Reifun: Kærður var úrskurður  héraðsdóms þar sem bú sóknaraðila var tekið til gjaldþrotaskipta að kröfu K hf.  Eftir uppkvaðningu úrskurðarins höfðu orðið aðilaskipti að kröfu þeirri sem lá  til grundvallar gjaldþrotaskiptunum og N ehf. tekið við aðild málsins til varnar.  Samkvæmt gögnum málsins var fyrirsvarsmaður beggja málsaðila sá sami. Fyrir  Landsrétti kröfðust báðir aðilar þess að hinn kærði úrskurður yrði felldur úr  gildi. Byggðu þeir á því að krafa varnaraðila á hendur sóknaraðila væri og  hefði verið nægilega tryggð, sbr. 3. mgr. 65. gr. laga nr. 21/1991 um  gjaldþrotaskipti o.fl. og ekki væru lagaskilyrði fyrir því að bú sóknaraðila  yrði tekið til gjaldþrotaskipta á þeim grundvelli sem byggt hefði verið á í  héraði. Í úrskurði Landsréttar kom fram að í dómaframkvæmd hefði því ítrekað  verið slegið föstu að hin almenna regla einkamálaréttarfars um málsforræði  gilti ekki frá uppkvaðningu úrskurðar um gjaldþrotaskipti og þar til  kröfulýsingarfresti við skiptin væri lokið. Eftir uppkvaðningu úrskurðar um  töku bús til gjaldþrotaskipta gætu aðilar því ekki sammælst um að fella slíkan  úrskurð úr gildi ef skilyrði gjaldþrotaskipta hefðu verið uppfyllt í öndverðu,  en Landsréttur mat að svo hefði verið. Var hinn kærði úrskurður því staðfestur  um töku bús sóknaraðila til gjaldþrotaskipta.
+
+Heimild: https://island.is/domar/g-ed5c5bf7-73e3-482a-b2a3-5bc353b9a8a3
