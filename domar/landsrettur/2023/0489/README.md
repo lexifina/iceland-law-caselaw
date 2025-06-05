@@ -1,0 +1,7 @@
+Mál nr. 489/2023, Landsréttur, dómur 2025-06-05.
+
+Efnisorð: Lax- og silungsveiði, Lögbann, Málsástæða, Veiðifélag
+
+Reifun: Með dómi  Landsréttar var DS, E og D bannað að hindra umferð V og veiðimanna á vélknúnum  ökutækjum eftir akvegum sem liggja um land jarðanna Bakkavallar og  Vallarhjáleigu í Rangárþingi eystra að veiðistöðum á veiðisvæðum 8 og 9 í  Eystri-Rangá og hindra aðgengi stefnda að þremur sleppitjörnum í sameignarlandi  Árgilsstaða 1 og 2 og eyðileggja þær eða koma í veg fyrir nýtingu þeirra að  öðru leyti. Í dómi Landsréttar var rakið að með því að hindra umferð vélknúinna  ökutækja eftir vegum sem liggja um land tilgreindra jarða og aðgengi V að  sleppitjörnum hefðu DS, E og D þannig komið í veg fyrir að V gæti sinnt  lögbundnu hlutverki sínu sem nánar hefði verið útfært í samþykktum og lögum nr.  61/2006 um lax- og silungsveiði. Þá hefði framganga DS, E og D í því skyni að  hindra aðgengi veiðimanna á vélknúnum ökutækjum sem keypt hefðu veiðileyfi á  grundvelli tiltekins samnings farið í bága við fyrirmæli 4. mgr. 37. gr. laga  nr. 61/2006. Varðandi eyðileggingu sleppitjarna kom fram í dómi Landsréttar að  ekki lægi fyrir að tekin hefði verið ákvörðun um að breyta nýtingu landsins, sem  fyrir lá að væri í sameign dánarbús föður DS, E og D og fleiri, á löglega  boðuðum fundi. Þegar af þeirri ástæðu væri DS, E og D óheimilt að eyðileggja  sleppitjarnirnar eða koma í veg fyrir nýtingu þeirra að öðru leyti.
+
+Heimild: https://island.is/domar/g-68c59d23-fd84-477f-a16f-9bda21348af4
