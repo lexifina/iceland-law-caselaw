@@ -1,0 +1,7 @@
+Mál nr. 345/2025, Landsréttur, dómur 2025-06-05.
+
+Efnisorð: Arfleiðsluhæfi, Arfleiðsluvottorð, Dánarbú, Erfðaskrá, Kærumál, Ógilding, Vottur
+
+Reifun: Kærður var úrskurður héraðsdóms þar sem hafnað var kröfu sóknaraðila um  að erfðaskrá F yrði metin ógild og kæmi ekki til álita við skipti á dánarbúi  hans. Fyrir Landsrétti byggðu sóknaraðilar á því að meta ætti erfðaskrána  ógilda þar sem formskilyrðum til vottunar í 1. málslið 1. mgr. og 2. málslið 2.  mgr. 42. gr. erfðalaga nr. 8/1962 hefði ekki verið fullnægt, auk þess sem  ógildingarreglur stæðu til ógildingar erfðaskrárinnar, sbr. einkum 33. og 36.  gr. laga nr. 7/1936 um samningsgerð, umboð og ógilda löggerninga og 37. gr.  erfðalaga. Í úrskurði Landsréttar kom fram að fyrirmæli 1. mgr. 42. gr. laganna  hefðu ekki verið skilin svo bókstaflega að arfleifandi þyrfti beinlíns sjálfur  að hafa boðað votta til þess fundar þar sem erfðaskráin var vottuð og þess getið  í arfleiðsluvottorði. Þrátt fyrir að í máli þessu hefði annar vottanna verið  kvaddur til fundarins af hinum vottinum var ljóst að það hefði verið vilji F á  fundinum að sá aðili vottaði erfðaskránna og í vottorðinu hafi þess verið getið  að vottarnir hefðu verið kvaddir til að vera vottar að arfleiðslugerð F. Var  ekki talið að vottun erfðaskrárinnar hefði verið í ósamræmi við 1. mgr. 42. gr.  laganna. Að því gættu en að öðru leyti með vísan til forsendna hins kærða  úrskurðar var hann staðfestur.
+
+Heimild: https://island.is/domar/g-a3d56632-3048-498b-8027-fae497d62552
