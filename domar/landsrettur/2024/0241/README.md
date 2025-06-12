@@ -1,0 +1,7 @@
+Mál nr. 241/2024, Landsréttur, dómur 2025-06-12.
+
+Efnisorð: Ábyrgðartrygging, Byggingarstjóri, Fasteign, Skaðabætur, Starfsábyrgðartrygging
+
+Reifun: S slf. eignaðist tilgreinda lóð og hóf  byggingu íbúðarhúss og bílskúrs á henni. Þegar framkvæmdir voru komnar nokkuð á  veg vaknaði grunur um að jarðvegspúðinn undir byggingunni kynni að vera of hár.  Við mælingu byggingarstjóra var það staðreynt, en botnplata bílskúrsins  reyndist standa 49 cm hærra en hún átti að gera samkvæmt teikningum,  hönnunargögnum og grunnhæðarkóta. S slf. byggði á því að félagið hefði orðið  fyrir tjóni vegna þessa sem rekja mætti til sakar byggingarstjóra framkvæmdarinnar.  Í hinum áfrýjaða dómi var ekki fallist á að byggingastjórinn hefði gerst sekur  um saknæmt gáleysi þegar hann kannaði ekki sérstaklega hvort hæðarkóti, sem spreyjaður  var á gangstétt við nálægt hús og notaður var til viðmiðunar við framkvæmdina,  væri réttur. Jafnframt var það ekki metið byggingarstjóranum til sakar að  fylgjast ekki sérstaklega með því að vinna við gerð og frágang jarðvegspúða og  botnplötu bílskúrs væri í samræmi við uppgefinn hæðarkóta. Skylda til greiðslu  bóta úr tryggingu byggingastjórans var því ekki talin vera til staðar og var SA  hf. því sýknað af kröfum S slf. Að gættum athugasemdum sem Landsréttur gerði  við málatilbúnað S slf. varðandi reifun á ætluðu tjóni hans staðfesti rétturinn  niðurstöðu hins áfrýjaða dóms með vísan til forsendna.
+
+Heimild: https://island.is/domar/g-57581637-dcd3-41fc-9f5e-0447a2c0b698
