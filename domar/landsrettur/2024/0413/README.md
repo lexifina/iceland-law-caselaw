@@ -1,0 +1,8 @@
+Mál nr. 413/2024, Landsréttur, dómur 2025-06-12.
+
+Efnisorð: Aðfinnslur, Fasteign, Fasteignakaup, Galli, Kröfugerð, Kyrrsetning, Matsgerð, Ógilding samnings, Riftun, Skaðabætur
+
+Reifun: 
+H og SE keyptu fasteign af G og SÁ sem þau fengu afhenta  1. ágúst 2022. Með bréfi 5. september sama ár lýstu þau yfir riftun  kaupsamningsins og vísuðu til ýmissa ágalla sem á eigninni væru og til skýrslna  Náttúrufræðistofnunar Íslands og Veðurstofu Íslands um ofanflóð á því svæði sem  eignin var staðsett. Í dómi Landsréttar var ekki fallist á að fasteignin hefði  verið haldin galla í skilningi 18. gr. laga nr. 40/2002 um fasteignakaup þótt  hún stæði á hættusvæði mögulegra ofanflóða samkvæmt fyrrgreindum skýrslum eða  að G og SÁ hefðu vanrækt upplýsingaskyldu sína samkvæmt 26. gr. sömu laga enda  hefðu H og SE ekki fært sönnur á að G og SÁ hefði verið kunnugt um að eignin  stæði á hættusvæði. Taldi Landsréttur að ekki væri fullnægt skilyrðum riftunar  samkvæmt 1. mgr. 42. gr. laganna. Jafnframt var hafnað kröfu H og SE um að  kaupsamningur um eignina yrði ógiltur á grundvelli reglna samningaréttar um  brostnar forsendur, 30., 33. eða 36. gr. laga nr. 7/1936 um samningsgerð, umboð  og ógilda löggerninga. Staðfest var niðurstaða héraðsdóms um rétt H og SE til  skaðabóta af kaupverði eignarinnar vegna galla í þaki og músagangs í þakrými.  Þá var staðfest niðurstaða héraðsdóms um sýknu G og SÁ af kröfu um skaðabætur  vegna raka og leka í þvottahúsi og viðbyggingu, bætur fyrir afnotamissi og  skaðabætur „vegna fjárhagstjóns vegna viðskiptanna“. Enn fremur var staðfest nánar  tilgreind kyrrsetningargerð 6. október 2022.
+
+Heimild: https://island.is/domar/g-01e602e6-e271-4ad2-a043-192adc330c7d
