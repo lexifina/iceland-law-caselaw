@@ -1,0 +1,7 @@
+Mál nr. 332/2024, Landsréttur, dómur 2025-06-12.
+
+Efnisorð: Fasteign, Fasteignakaup, Galli, Skoðunarskylda, Upplýsingagjöf
+
+Reifun: Ágreiningur málsins  varðaði það álitaefni hvort íbúð sem K og E keyptu af H hefði verið gölluð. Með  dómi Landsréttar var staðfest sú niðurstaða hins áfrýjaða dóms að ósannað væri  að H eða þeir sem komu fram fyrir hennar hönd hefðu sýnt af sér saknæma háttsemi  í aðdraganda kaupanna eða gefið rangar upplýsingar um ástand íbúðarinnar. Hefði  íbúðin því ekki verið gölluð í skilningi 26. eða 27. gr. laga nr. 40/2002 um  fasteignakaup. Þá var lagt til grundvallar að K og E gætu ekki borið fyrir sig  þá ágalla sem komu í ljós við nánari skoðun íbúðarinnar. Var þá horft til þess  að um væri að ræða eign sem reist var á fjórða áratug síðustu aldar en risíbúð  H 1974. Þá hefðu K og E fyrir gerð kauptilboðs verið upplýst um að gluggar  eignarinnar væru í lélegu ástandi og að eignin þarfnaðist endurbóta. Eins og  atvikum væri háttað þótti rétt að líta svo á að þessar upplýsingar hefðu í eðli  sínu falið í sér áskorun til K og E um að skoða eignina nánar. Hefðu K og E, án  nægilegrar ástæðu, látið undir höfuð leggjast að gera það en ætla yrði af  gögnum málsins að unnt hefði verið að staðreyna ágallana við slíka skoðun, sbr.  2. mgr. 29. gr. laga nr. 40/2002. Var H sýknuð af kröfu K og E um greiðslu  skaðabóta vegna ætlaðra galla á íbúðinni.
+
+Heimild: https://island.is/domar/g-c7e598ab-c01e-4255-91ee-322d6839f98a
