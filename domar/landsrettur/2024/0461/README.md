@@ -1,0 +1,7 @@
+Mál nr. 461/2024, Landsréttur, dómur 2025-06-19.
+
+Efnisorð: Fasteign, Óvígð sambúð, Sönnun, Uppgjör
+
+Reifun: A höfðaði mál gegn B og krafðist þess að henni yrði gert  að greiða honum 23.420.641 krónu auk dráttarvaxta. A og B voru fyrrverandi  sambúðarfólk og byggði krafa A á því að munnlegt samkomulag hefði verið um að  hann og B skyldu leggja fram jafn mikla fjármuni til kaupa á fasteign sem þau  hefðu keypt árið 2014. B hefði hins vegar ekki lagt til jafn mikla fjármuni til  kaupanna og A og hefði því orðið að samkomulagi milli þeirra að B skyldi gera  upp mismuninn í kjölfar þess að fasteignin var seld árið 2019. Í dómi  Landsréttar kom fram að þar sem A og B hefðu verið að jöfnu þinglýstir eigendur  fasteignarinnar, hvíldi það á A að sýna fram á að munnlegt samkomulag hefði  verið til staðar um að hann ætti rétt á að fá meira en helming af söluverði  fasteignarinnar í sinn hlut. Engin bein gögn lágu fyrir um að samkomulag hefði  verið milli aðila um jöfn framlög þegar eignin var keypt eða að B hefði við  sölu eignarinnar samþykkt að A fengi meira en helming söluandvirðisins í sinn  hlut. Þá var ekki ráðið með óyggjandi hætti að A hefði lagt fram umtalsvert  meiri fjármuni til eignarmyndunar á sambúðartíma aðila. Í ljósi þess að A hefði  ekki lagt fram önnur gögn sem sýndu að munnlegur samningur hefði komist á milli  aðila var hann látinn bera hallann af þeim sönnunarskorti. Var B því sýknuð af  kröfu A.
+
+Heimild: https://island.is/domar/g-a7c3a804-fe44-415e-9f11-a02805f67d43
