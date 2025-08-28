@@ -1,0 +1,7 @@
+Mál nr. 530/2025, Landsréttur, dómur 2025-08-28.
+
+Efnisorð: Fasteign, Kærumál, Kvöð, Þinglýsing
+
+Reifun: Kærður var úrskurður  héraðsdóms þar sem hafnað var kröfu A, GP og G um að felld yrði úr gildi  ákvörðun S um að vísa frá þinglýsingu yfirlýsingu þeirra um kvöð um varðveislu  trjágróðurs á lóð fasteignarinnar H. Með hinum kærða úrskurði var kröfunni  hafnað með vísan til þess að þinglýsing skjalsins væri bersýnilega óþörf til  verndar rétti í skilningi 2. mgr. 7. gr. þinglýsingarlaga. Í úrskurði  Landsréttar kom fram að samkvæmt þinglýsingarlögum skyldi þinglýsingarstjóri  leysa úr því hvort skjal uppfyllti efnisleg skilyrði til þinglýsingar sem  fjallað er um í 7. gr. laganna en honum sé ekki ætlað leysa úr ágreiningi um  efnisatvik að baki skjali. Ákvæðið yrði í ljósi orðalags síns og fyrrgreinds  hlutverks þinglýsingarstjóra ekki túlkað rúmt. Þegar tekin yrði afstaða til  þess hvort þinglýsing skjalsins hafi verið bersýnilega óþörf í skilningi 2.  mgr. 7. gr. laganna yrði ekki litið fram hjá því að í íslenskum rétti hefði  verið gengið út frá því að eigendur fasteigna gætu stofnað til einkaréttarlegra  kvaða á fasteignum með einhliða yfirlýsingum. Enn fremur yrði hvorki ráðið af  ákvæðum skipulagslaga né stjórnvaldsfyrirmælum sem sett hefðu verið á  grundvelli þeirra að umræddir hagsmunir nytu réttarverndar sem gerði  þinglýsinguna bersýnilega óþarfa. Var ákvörðunin felld úr gildi og lagt fyrir S  að þinglýsa yfirlýsingunni án athugasemda.
+
+Heimild: https://island.is/domar/g-61e582d9-a06a-4b50-ae6b-e43f1d1128cd
