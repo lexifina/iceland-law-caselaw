@@ -1,0 +1,8 @@
+Mál nr. 200/2025, Landsréttur, dómur 2025-09-11.
+
+Efnisorð: Ávana- og fíkniefni, Fíkniefnalagabrot, Refsiákvörðun, Vörslur
+
+Reifun: E, J og S voru ákærðir fyrir stórfellt fíkniefnalagabrot,  sbr. 173. gr. a almennra hegningarlaga nr. 19/1940, með því að hafa haft í  vörslum sínum í sölu- og dreifingarskyni 2943,38 grömm af MDMA kristölum og  1.781 MDMA töflu. Þá var S einnig ákærður fyrir að hafa í vörslum sínum í sölu-  og dreifingarskyni 153,29 grömm af kókaíni, 5,10 grömm af MDMA, 223,58 grömm af  metamfetamíni í kristalsformi, 22 MDMA töflur og 788 töflur sem innihéldu  fíknilyfið brómazólam ásamt því að vera gefin að sök nánar tilgreind  umferðarlagabrot. Loks var J ákærður fyrir að hafa haft í vörslum sínum 4,60  grömm af kókaíni, tvö stunguvopn og tvö höggvopn. Með dómi héraðsdóms voru  ákærðu sakfelldir samkvæmt ákæru, að því frátöldu að E og J voru sýknaðir af  því að hafa haft MDMA töflurnar í vörslum sínum. Var refsing E og J ákveðin  fangelsi í tvö ár og sex mánuði en refsing S ákveðin fangelsi í þrjú ár og sex  mánuði. Á undi héraðsdómi að því leyti sem E og J voru sýknaðir en áfrýjaði  málinu til refsiþyngingar. Kröfur E og S fyrir Landsrétti lutu einungis að  ákvörðun refsingar en J krafðist sýknu af I. kafla ákæru. Um þátttöku J kom meðal  annars fram í dómi Landsréttar að hún skæri sig á engan hátt frá þátttöku  meðákærðu og var niðurstaða hins áfrýjaða dóms um sakfellingu J staðfest. Þá  var niðurstaða hins áfrýjaða dóms staðfest um refsingu E og J en refsing S  ákveðin fangelsi í þrjú ár.
+
+
+Heimild: https://island.is/domar/g-570b36b5-c45d-4eee-9af9-95cfac70247d
