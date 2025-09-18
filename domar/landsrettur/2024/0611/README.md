@@ -1,0 +1,8 @@
+Mál nr. 611/2024, Landsréttur, dómur 2025-09-18.
+
+Efnisorð: Fjarskipti, Frestur, Gagnsök, Samkeppni, Stjórnvaldsákvörðun, Viðurkenningarkrafa
+
+Reifun: Ágreiningur aðila laut að tiltekinni  ákvörðun gagnáfrýjanda í máli aðaláfrýjanda frá árinu 2015, er gerð var í þeim  tilgangi að ljúka málum sem voru til rannsóknar hjá embættinu, og mælti fyrir  um íþyngjandi rekstrarskilyrði sem áfrýjandi varð að lúta á fjarskiptamarkaði. Í  1. mgr. 26. gr. ákvörðunarinnar var kveðið á um að gagnáfrýjandi skyldi taka  rökstudda afstöðu til þess hvort nauðsynlegt væri að viðhalda hverju skilyrði  sem var í ákvörðuninni, kæmi erindi þess efnis frá aðaláfrýjanda. Bæri  gagnáfrýjanda að taka afstöðu til slíks erindis innan 115 virkra daga frá því  að það barst, en væri það ekki gert teldist erindi aðaláfrýjanda samþykkt og  skilyrði ákvörðunarinnar úr gildi fallin. Deildu aðilar meðal annars um hvenær nefndur  115 daga frestur hefði byrjað að líða, einkum þar sem í 2. mgr. 26. gr.  ákvörðunarinnar sagði að fresturinn skyldi byrja að líða þegar gagnáfrýjandi  hefði staðfest að honum hefði borist rökstutt erindi samkvæmt 1. mgr. 26. gr. Öndvert  við hinn áfrýjaða dóm taldi Landsréttur að túlka yrði ákvæði ákvörðunarinnar um  frestinn þannig að hann byrjaði að líða þegar beiðni bærist, og gagnáfrýjandi  staðfesti að erindið væri rökstutt þó að sú staðfesting kæmi síðar. Að þeirri  niðurstöðu fenginni taldi Landsréttur að fresturinn hefði verið liðinn þegar  svar gagnáfrýjanda barst aðaláfrýjanda, og öll skilyrði ákvörðunarinnar úr  gildi fallin. Þar með skyldi einnig staðfest niðurstaða hins áfrýjaða dóms um  ógildingu ákvörðunar frá 2023, sem tengdist ákvörðuninni frá 2015.
+
+
+Heimild: https://island.is/domar/g-273719ce-1bc0-4277-b698-3f21efeb97b9
