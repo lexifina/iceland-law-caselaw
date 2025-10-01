@@ -1,0 +1,7 @@
+Mál nr. 678/2025, Landsréttur, dómur 2025-10-01.
+
+Efnisorð: Frávísun frá héraðsdómi, Gæsluvarðhald, Kærumál
+
+Reifun: Kærður var úrskurður  héraðsdóms þar sem hafnað var kröfu X um að gæsluvarðhald sem hann sætti yrði  aflétt. Hafði X sætt gæsluvarðhaldi frá 10. júlí 2025 sem síðast var framlengt  með úrskurði héraðsdóms 4. september sama ár. Skilaði X kæru á þeim úrskurði  til Landsréttar en var henni vísað frá með úrskurði réttarins 9. september 2025  þar sem kæran fullnægði ekki skilyrðum 2. mgr. 193. gr. laga nr. 88/2008 um  meðferð sakamála. Leitaði X tveimur dögum síðar til héraðsdóms með kröfu um að  gæsluvarðhald sem ákveðið var í úrskurði héraðsdóms 4. september 2025 yrði  fellt niður en um heimild til að setja fram slíka kröfu vísaði X til 2. mgr.  102. gr. laga nr. 88/2008. Í úrskurði Landsréttar kom fram að ákvæði 2. mgr.  102. gr. væri ekki ætlað að veita sakborningi almenna heimild til að láta reyna  að nýju á skilyrði gæsluvarðhalds, sem dómstólar hefðu þegar ákveðið á  grundvelli ákvæða laganna. Yrði að miða við að heimild til slíkrar kröfugerðar  væri bundin við sérstök tilvik þar sem atvik og aðstæður hefðu sýnilega breyst  með þeim hætti að áhrif gæti haft á fyrra mat dómstóla. Að mati Landsréttar  voru engar slíkar aðstæður fyrir hendi í málinu og brást því lagaskilyrði fyrir  kröfu X. Var kröfu X því vísað frá dómi.
+
+Heimild: https://island.is/domar/g-14fd2f43-7581-4959-8bb5-d8e06637ea9f
