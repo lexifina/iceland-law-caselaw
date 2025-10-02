@@ -1,8 +1,7 @@
-Mál nr. 188/2025, Landsréttur, dómur 2025-12-16.
+Mál nr. 188/2025, Landsréttur, dómur 2025-10-02.
 
-Efnisorð: Peningaþvætti, Sératkvæði, Upptaka
+Efnisorð: Ákæra, Fíkniefnalagabrot, Frávísun frá héraðsdómi, Peningaþvætti
 
-Reifun: 
-K var sakfelldur í  héraði fyrir peningaþvætti, sbr. 1. mgr. 264. gr. almennra hegningarlaga nr.  19/1940, með því að hafa á tímabilinu 6. mars 2024 til 11. sama mánaðar tekið  við samtals 21.125 evrum í reiðufé frá óþekktum aðila eða aðilum. Með dómi  Landsréttar var staðfest niðurstaða hins áfrýjaða dóms um sakfellingu K vegna  peningaþvættis og fallist á með héraðsdómi að framburður K um uppruna  reiðufjárins væri í heild mjög ótrúverðugur. Þá taldi Landsréttur að  ákæruvaldið hefði sýnt fram á með óyggjandi hætti að útilokað væri að reiðuféð  sem fannst í vörslum K ætti sér lögmætan uppruna og að K hafi ekki getað dulist  það eða í öllu falli látið sér það í léttu rúmi liggja. Þá var niðurstaða hins  áfrýjaða dóms um upptöku og sakarkostnað staðfest með vísan til forsendna. Var  refsing K ákveðin fangelsi í fjóra mánuði en í ljósi eðlis og alvarleika  brotsins var ekki fallist á að hún yrði bundin skilorði.
+Reifun: X var gefið að sök peningaþvætti með því að hafa á tímabilinu  6. mars 2024 til 11. sama mánaðar tekið við samtals 21.125 evrum í reiðufé frá  óþekktum aðila eða aðilum. Fram kom í ákæru að honum hefði ekki getað dulist að  um væri að ræða ávinning af refsiverðum brotum og var háttsemi hans heimfærð  til 1. mgr. 264. gr. almennra hegningarlaga nr. 19/1940 en til vara 4. mgr.  sömu lagagreinar. Fyrir Landsrétti krafðist ákærði meðal annars frávísunar  málsins vegna óskýrleika í ákæru. Landsréttur rakti að til þess að ákærði gæti  tekið til varna í málinu þyrfti eðli máls samkvæmt að vera unnt að draga  einhverjar ályktanir af ákæru um ætlað frumbrot, eftir atvikum af röksemdum sem  þar hafa verið færðar fram samkvæmt d-lið 1. mgr. 152. gr. laga nr. 88/2008 um  meðferð sakamála. Í ljósi þess að enga slíka ályktun var hægt að draga af ákæru  málsins var ekki fallist á að hún uppfyllti skilyrði c-liðar 1. mgr. 152. gr.  laga nr. 88/2008. Ágallar á ákærunni voru taldir svo verulegir að Landsréttur  taldi óhjákvæmilegt að vísa málinu frá héraðsdómi.
 
-Heimild: https://island.is/domar/g-569cf392-56c0-4656-852f-8ca579dca3a5
+Heimild: https://island.is/domar/g-8bf0481c-28f0-4d80-8d63-8f4bd3958461
