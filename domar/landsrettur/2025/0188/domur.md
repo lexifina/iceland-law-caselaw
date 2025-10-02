@@ -4,662 +4,6 @@ Kone Abdallah (Bjarni Hauksson lögmaður, Gunnar Atli Gunnarsson lögmaður, 2.
 
 LANDSRÉTTUR
 
-Dómur þriðjudaginn 16. desember 2025.
-
-Mál nr. 188/2025:
-
-Ákæruvaldið
-
-(Arnþrúður Þórarinsdóttir saksóknari)
-
-gegn
-
-Kone Abdallah
-
-(Bjarni Hauksson lögmaður,
-
-Gunnar Atli Gunnarsson lögmaður, 2. prófmál)
-
-Lykilorð
-
-Peningaþvætti. Upptaka. Sératkvæði.
-
-Útdráttur
-
-K var sakfelldur í héraði fyrir peningaþvætti, sbr. 1. mgr. 264. gr. almennra
-
-hegningarlaga nr. 19/1940, með því að hafa á tímabilinu 6. mars 2024 til 11. sama
-
-mánaðar tekið við samtals 21.125 evrum í reiðufé frá óþekktum aðila eða aðilum.
-
-Með dómi Landsréttar var staðfest niðurstaða hins áfrýjaða dóms um sakfellingu K
-
-vegna peningaþvættis og fallist á með héraðsdómi að framburður K um uppruna
-
-reiðufjárins væri í heild mjög ótrúverðugur. Þá taldi Landsréttur að ákæruvaldið
-
-hefði sýnt fram á með óyggjandi hætti að útilokað væri að reiðuféð sem fannst í
-
-vörslum K ætti sér lögmætan uppruna og að K hafi ekki getað dulist það eða í öllu
-
-falli látið sér það í léttu rúmi liggja. Þá var niðurstaða hins áfrýjaða dóms um upptöku
-
-og sakarkostnað staðfest með vísan til forsendna. Var refsing K ákveðin fangelsi í
-
-fjóra mánuði en í ljósi eðlis og alvarleika brotsins var ekki fallist á að hún yrði bundin
-
-skilorði.
-
-Dómur Landsréttar
-
-Mál þetta dæma landsréttardómararnir Aðalsteinn E. Jónasson, Hervör Þorvaldsdóttir
-
-og Kristinn Halldórsson.
-
-Málsmeðferð og dómkröfur aðila
-
-1 Ríkissaksóknari skaut málinu til Landsréttar 11. mars 2025 í samræmi við yfirlýsingu
-
-ákærða um áfrýjun. Málsgögn bárust réttinum 12. maí 2025. Áfrýjað er dómi
-
-Héraðsdóms Reykjaness 25. febrúar 2025 í málinu nr. S-[…]/2024.
-
-2 Ákæruvaldið krefst þess að refsing ákærða verði þyngd.
-
-3 Ákærði krefst sýknu af kröfum ákæruvaldsins en til vara að refsing hans verði milduð
-
-og hún bundin skilorði. Loks krefst hann þess að kröfu um upptöku á 21.125 evrum
-
-verði hafnað.
-
-2
-
-4 Með dómi Landsréttar 2. október 2025 var málinu vísað frá héraðsdómi. Með dómi
-
-Hæstaréttar 30. sama mánaðar í máli nr. 55/2025 var hinn kærði dómur felldur úr gildi
-
-og lagt fyrir Landsrétt að taka málið til efnismeðferðar.
-
-Málsatvik, málsástæður og sönnunarfærsla
-
-5 Ákærða er gefið að sök peningaþvætti með því að hafa á tímabilinu 6. mars 2024 til
-
-11. sama mánaðar tekið við samtals 21.125 evrum í reiðufé frá óþekktum aðila eða
-
-aðilum. Hafi honum ekki getað dulist að um væri að ræða ávinning af refsiverðum
-
-brotum en hann hafi haft reiðuféð í vörslum sínum, annars vegar falið í farangri,
-
-20.000 evrur, og hins vegar í veski, 1.125 evrur, þegar hann var handtekinn á Flugstöð
-
-Leifs Eiríkssonar 11. mars 2024 á leið til Mílanó á Ítalíu. Með háttsemi sinni hafi hann
-
-móttekið ávinning af refsiverðum brotum, geymt ávinninginn, flutt og leynt honum
-
-og upplýsingum um uppruna, eðli, staðsetningu og ráðstöfun hans.
-
-6 Er háttsemin heimfærð í ákæru til 1. mgr. 264. gr. almennra hegningarlaga nr. 19/1940
-
-en til vara 4. mgr. sömu greinar. Þá er þess krafist að gerðar verði upptækar með dómi
-
-haldlagðar 21.125 evrur sem varðveittar séu á bankareikningi lögreglustjórans á
-
-Suðurnesjum, auk vaxta og verðbóta af þeirri fjárhæð frá 11. mars 2024 til
-
-greiðsludags samkvæmt heimild í 69. gr. og 69. gr. b almennra hegningarlaga.
-
-7 Með hinum áfrýjaða dómi var ákærði sakfelldur í samræmi við ákæru og fyrrgreint
-
-reiðufé gert upptækt.
-
-8 Af hálfu ákæruvaldsins er á því byggt að hafið sé yfir skynsamlegan vafa að sakfella
-
-beri ákærða samkvæmt ákæru. Framburður hans um uppruna reiðufjárins sé
-
-ótrúverðugur og hafi hann engin haldbær gögn lagt fram um tilurð þess, svo sem
-
-bankayfirlit eða kvittanir fyrir úttektum. Verulegt misræmi sé í framburði hans hjá
-
-lögreglu og fyrir dómi. Útilokað sé að reiðuféð eigi sér lögmætan uppruna og því beri
-
-að sakfella hann fyrir þá háttsemi sem honum sé gefin að sök í ákæru og fallast á kröfu
-
-um upptöku, svo sem gert var í hinum áfrýjaða dómi.
-
-9 Af hálfu ákærða er á því byggt að framburður hans bæði hjá lögreglu og fyrir dómi
-
-hafi verið stöðugur, skýr og trúverðugur og ekkert fram komið sem geti hnekkt
-
-honum. Hafi hann ávallt verið duglegur til vinnu og fengið laun sín að hluta greidd
-
-með reiðufé sem hann hafi lagt til hliðar. Enn fremur hafi hann tekið lán hjá ítalskri
-
-fjármálastofnun, svo sem framlagður lánasamningur beri með sér. Þessa fjármuni hafi
-
-hann geymt hjá sér, enda treysti hann ekki fjármálastofnunum. Spariféð hafi hann svo
-
-tekið með sér hingað til lands í leit að vinnu og húsnæði. Honum hafi verið með öllu
-
-ókunnugt um að óheimilt væri að ferðast milli landa með svo mikla fjármuni og ekki
-
-áttað sig á að honum bæri að greina frá því að hann væri einnig með fjármuni í
-
-innrituðum farangri sínum þegar hann hafi verið spurður um það hvort hann væri með
-
-einhverja fjármuni á sér. Ekkert liggi fyrir um tengsl hans við brotastarfsemi, um ætlað
-
-frumbrot eða að umræddir fjármunir séu ávinningur af refsiverðum brotum. Hafi
-
-3
-
-samkvæmt því ekki verið sýnt fram á að útilokað sé að þeir eigi sér lögmætan uppruna.
-
-Beri því að sýkna hann af kröfum ákæruvaldsins.
-
-10 Við aðalmeðferð málsins fyrir Landsrétti var spiluð hljóð- og myndupptaka af
-
-framburði ákærða fyrir héraðsdómi.
-
-Niðurstaða
-
-11 Í frumskýrslu lögreglu 11. mars 2024 kemur fram að við eftirlit lögreglu í Flugstöð
-
-Leifs Eiríkssonar sama dag hefði ákærði verið spurður hvort hann hefði reiðufé
-
-meðferðis. Hefði hann þá upplýst um 1.125 evrur sem hann var með á sér en neitað
-
-að hann væri með frekari fjármuni. Kemur fram að ákærði hafi verið stressaður og
-
-óöruggur og því hefði verið ákveðið að hafa samband við tollgæsluna og óska eftir
-
-því að hann yrði tekinn til frekari skoðunar. Kom þá í ljós að hann var með innritaðan
-
-farangur, handfarangurstösku og veski. Við leit í farangrinum fundust 20.000 evrur
-
-sem pakkað var í „sælgætispakkningar“. Hefði ákærði ekki getað skýrt uppruna
-
-reiðufjárins og í kjölfarið verið handtekinn. Spurður hvort hann þekkti einhvern á
-
-Íslandi, svaraði hann neitandi. Þá framvísaði hann útprentunum af hótelbókun á
-
-Center hótel Miðgarði í fimm nætur. Spurður út í dvöl sína á Íslandi kvaðst hann hafa
-
-verið í fríi. Hefði hann komið með reiðuféð til landsins til að kaupa sér húsnæði því
-
-vinur hans hefði sagt honum að hann þyrfti að verða sér út um húsnæði áður en hann
-
-gæti sótt um vinnu. Til stæði að konan hans kæmi frá Afríku til Ítalíu til að hitta hann.
-
-Hefði ákærði ekki munað nafn vinar hans en hann teldi að hann héti B.
-
-12 Við skýrslugjöf hjá lögreglu 12. mars 2024 skýrði ákærði svo frá að hann hefði áður
-
-starfað sem matreiðslumaður á veitingastað en síðar sem starfsmaður á lyftara hjá
-
-nafngreindu fyrirtæki með um það bil 1.500 evrur í laun á mánuði. Sagði hann tilgang
-
-ferðar sinnar til Íslands hafa verið að athuga hvort hann gæti fengið betra starf. Hefði
-
-hann þannig komið til landsins til að leita sér að starfi. Hefði þetta verið í annað skiptið
-
-sem hann kom til landsins. Sagðist hann þekkja mann hér á landi, B, sem væri vinur
-
-hans. Hefði hann sagt honum að hann gæti fengið betri vinnu hér á landi. Ákærði ætti
-
-að koma með þá fjármuni sem fundust í vörslum hans til landsins svo hann gæti leigt
-
-húsnæði hér og fundið vinnu. Hefði þessi vinur hans síðan viljað taka peningana sem
-
-greiðslu upp í leigu á húsnæði sem ákærði hefði ekki viljað án þess að sjá húsnæðið
-
-fyrst. Það hefði vinur hans ekki viljað. Í framhaldinu hefði hann ekki náð aftur í
-
-þennan vin sinn og því ákveðið að fara aftur með peningana úr landi. Sagðist hann
-
-ekki hafa sjálfur leitað sér að vinnu hér á landi. Hann hefði hitt umræddan vin sinn
-
-fyrir ári er hann kom til landsins í fyrsta skiptið og svo aftur daginn eftir að hann kom
-
-til landsins, eða að morgni 7. mars 2024. Hefðu þeir hist í móttöku hótelsins og farið
-
-svo út.
-
-13 Spurður um uppruna reiðufjárins sem fundust í vörslum hans svaraði hann að um væri
-
-að ræða peninga sem hann hefði safnað á löngum tíma. Hefði hann starfað á Ítalíu í
-
-16 ár og safnað þessum peningum á þeim tíma. Hann hefði búið í herbergi með öðrum
-
-og útgjöld því verið lítil. Sagðist hann hafa fengið greiddar 9.000 evrur í Covid eftir
-
-4
-
-að hann missti vinnuna en auk þess hefði hann fengið greiddar atvinnuleysisbætur.
-
-Loks hefði hann tekið að sér ýmis verkefni, íhlaupastörf, sem hann hefði haft tekjur
-
-af. Sagðist hann hafa geymt 20.000 evrur í töskunni sinni til öryggis þar sem hann
-
-vissi ekki hvað gæti gerst á leiðinni. Neitaði hann að hafa tekið við þessu reiðufé frá
-
-öðrum, um væri að ræða fjármuni í hans eigu. Hann vildi koma aftur til landsins að
-
-leita sér að vinnu og búa til betri framtíð fyrir fjölskyldu sína. Neitaði hann að þær
-
-1.000 evrur sem fundust í veskinu hans væri greiðsla fyrir að flytja reiðuféð úr landi.
-
-Sagði hann ferðaskrifstofu hafa bókað flugið hans til Íslands og hefði hann sjálfur
-
-greitt fyrir flugið með reiðufé. Er ákærði var upplýstur um að lögreglan hefði gögn
-
-um að maður að nafni A hefði bókað og greitt fyrir flugið til og frá Íslandi sagðist
-
-hann hafa greitt honum í reiðufé fyrir ferðina. Hann hefði greitt honum 560 evrur fyrir
-
-flugið fram og til baka og 1.340 evrur fyrir hótelgistinguna. Hefði hann ekki getað
-
-bókað flug og gistingu sjálfur því það hefði þurft að gerast í gegnum netið sem hann
-
-væri ófær um að gera. Þá væri hann með debetkort sem hann notaði en þar væru alltaf
-
-litlir peningar til ráðstöfunar, hann notaði aðallega reiðufé.
-
-14 Er ákærði var upplýstur um að lögregla hefði gögn undir höndum um að þetta væri
-
-fjórða ferð hans til landsins kannaðist hann við það. Hefðu fyrri ferðir hans verið til
-
-að skoða landið. Hefði sami aðili séð um að bóka þær ferðir fyrir hann. Sagðist hann
-
-hafa hitt fyrrgreindan vin sinn, B, í öllum þessum ferðum. Hann sagðist ekki þekkja
-
-eftirnafn B en hann væri frá […]. Í fyrri ferðum sínum til landsins hefði hann gist hjá
-
-kunningja B sem hann þekkti ekki en B hefði kallað D. Sagðist hann ekkert hafa talað
-
-við þann mann, bara heilsað honum. Hefði hann ekki flutt peninga frá landinu í fyrri
-
-ferðum sínum en verið með 3.000 evrur á sér í öll skiptin. Gaf hann lögreglu heimild
-
-til að rannsaka símann sinn og afla gagna um notkun hans. Þá veitti hann lögreglu
-
-heimild til að afla gagna frá fjármálastofnunum um viðskipti hans á nánar tilteknu
-
-tímabili.
-
-15 Í framburði ákærða hjá lögreglu 6. maí 2024 var hann spurður um hver væri
-
-tengiliðurinn Uymedi1 sem upplýsingar fundust um í síma hans. Sagði hann þetta vera
-
-vin sinn sem hefði einu sinni verið á Íslandi en væri nú farinn aftur til Ítalíu. Hann
-
-væri frá […] og hefði aðstoðað hann við að leigja bíl í Afríku er hann hefði verið þar.
-
-Nafn hans væri E. Spurður nánar út í fyrrgreindan A sem hefði bókað farmiðann og
-
-hótelið fyrir hann sagði hann að um væri að ræða mann sem aðstoðaði afríkubúa sem
-
-væru ólæsir og óskrifandi við að kaupa miða. Sagðist hann bara þekkja hann undir
-
-nafninu A. Færi hann bara til hans til að kaupa farmiða. Hann héldi að A væri frá […].
-
-Hann hefði greitt honum með reiðufé fyrir farmiðann og hótelið en hann vissi ekki
-
-hvað hann tæki mikið í þóknun fyrir að annast þetta. Spurður nánar út í vin sinn, B,
-
-sagðist hann ekki vita hvert eftirnafn hans væri. Hann væri í vinnu sem uppvaskari en
-
-hann vissi ekki á hvaða veitingastað. Sagðist hann ekki vita hvar hann ætti heima en
-
-gaf upp símanúmer. Hefði hann hins vegar ekki svarað er hann hefði reynt að ná til
-
-hans í það númer. Neitaði hann að hafa verið að flytja fjármuni fyrir B frá Íslandi.
-
-5
-
-Ítrekaði hann fyrri frásögn sína um að hann hefði komið til landsins í þeim tilgangi að
-
-leigja húsnæði.
-
-16 Við skýrslugjöf ákærða fyrir héraðsdómi ítrekaði hann að nokkru það sem fram kom
-
-í framburði hans hjá lögreglu og rakið er hér að framan. Spurður við hvað hann hefði
-
-starfað er hann kom til landsins sagðist hann hafa unnið við flutning á húsgögnum.
-
-Hefði hann fengið greiddar 1.150 evrur inn á bankareikning en 800 evrur í reiðufé.
-
-Ítrekaði hann það sem fyrr er rakið um tilgang ferðarinnar til landsins. Sagði hann
-
-reiðuféð sem fannst í vörslum hans vera fjármuni sem hann hefði safnað sér um ævina.
-
-Hefði hann verið að hugsa um að kaupa hús fyrir fjölskylduna. Þá hefði hann fengið
-
-bankalán og tekið út 15.000 evrur. Sagðist hann ekki kunna að lesa og skrifa og að
-
-hann hefði ekki getað bókað flug og gistingu sjálfur á netinu.
-
-17 Samkvæmt upplýsingaskýrslu lögreglu 2. maí 2024 var sími ákærða rannsakaður. Í
-
-símanum hefði verið vistað íslenskt númer undir tengiliðnum Uymedi1. Hefði ekki
-
-verið unnt að afla upplýsinga um hver væri notandi þess númers og engin samskipti
-
-fundist við það númer í síma ákærða. Hefðu fundist í símanum samskipti í gegnum
-
-samskiptamiðilinn Whatsapp við tengiliðinn Agenzia di viaggi. Í símanum hefðu
-
-verið skjáskot af hótelbókun á Center hótel Miðgarði og brottfararspjöld frá Keflavík
-
-til Mílanó og frá Mílano til Palermo. Hefðu fundist upplýsingar á netinu um að
-
-tengiliðurinn væri ferðarskrifstofa í Palermo á Ítalíu og að A væri tengdur henni. Ekki
-
-hefðu fundist frekari gögn í síma ákærða.
-
-18 Í upplýsingaskýrslu lögreglu 7. maí 2024 kemur fram að farið hefði verið á Center
-
-hótel Miðgarði og upptökur úr eftirlitsmyndavélum skoðaðar fyrir tímabilið 6. til 11.
-
-mars 2024. Hefði ákærði ekki sést þar hitta neinn á þessu tímabili. Í upplýsingaskýrslu
-
-lögreglu sama dag kemur fram að við skoðun flugbókana hefði komið í ljós að ákærði
-
-hefði komið til landsins í alls fjögur skipti, tvisvar árið 2022, einu sinni árið 2023 og
-
-loks einu sinni árið 2024. Hefði greiðandi fyrir flugbókanir árin 2023 og 2024 verið
-
-sá sami, fyrrgreindur A.
-
-19 Loks kemur fram í skýrslu lögreglu 29. apríl 2024 að ákærði hefði engin
-
-bankaviðskipti átt hér á landi á tímabilinu 1. september 2023 til 12. mars 2024. Þá
-
-kemur þar fram að ákærði hefði samkvæmt upplýsingum frá alþjóðlegu
-
-fjármálafyrirtækjunum Money Gram og Western Union ekki framkvæmt neinar
-
-peningasendingar til eða frá Íslandi á sama tímabili.
-
-20 Framangreindar upplýsingaskýrslur lögreglu voru staðfestar við aðalmeðferð málsins
-
-í héraði. Í framburði tollvarðar nr. […], sem leitaði í tösku ákærða, kom jafnframt
-
-fram að reiðufénu sem fannst í vörslum ákærða hefði verið pakkað í umbúðir utan af
-
-íslensku sælgæti. Engar myndir liggja hins vegar fyrir í gögnum málsins af þeim.
-
-21 Í 1. mgr. 264. gr. almennra hegningarlaga er kveðið á um að hver sá sem tekur við,
-
-nýtir eða aflar sér eða öðrum ávinnings af broti á lögunum eða af refsiverðu broti á
-
-öðrum lögum, eða meðal annars umbreytir slíkum ávinningi, flytur hann, sendir,
-
-6
-
-geymir, aðstoðar við afhendingu hans, leynir honum eða upplýsingum um uppruna
-
-hans, eðli, staðsetningu eða ráðstöfun ávinnings, skuli sæta fangelsi allt að sex árum.
-
-Með lögum nr. 149/2009 var gildissvið ákvæðisins rýmkað þannig að það tæki ekki
-
-einungis til frumbrota á almennum hegningarlögum, heldur jafnframt refsiverðra
-
-frumbrota á öðrum lögum. Í athugasemdum með frumvarpi sem varð að lögum nr.
-
-149/2009 var áréttað að breytingin á 264. gr. almennra hegningarlaga ætti í engu að
-
-raska þeirri túlkun ákvæðisins sem lögð var til grundvallar í dómi Hæstaréttar 8.
-
-nóvember 2001 í máli nr. 200/2001. Í þeim dómi var því slegið föstu að þegar litið
-
-væri til eðlis og tilgangs ákvæðisins yrði ekki gerð sú krafa, að fyrir lægi, af hvaða
-
-frumbroti á lögunum ávinningur stafaði. Var áréttað í athugasemdum frumvarpsins að
-
-sama regla ætti að gilda um ávinning vegna refsiverðra frumbrota á öðrum lögum.
-
-Hefur ákvæðið verið túlkað með sama hætti í síðari dómum Hæstaréttar, sbr. einkum
-
-dóm réttarins 25. nóvember 2021 í máli nr. 28/2021. Hefur verið lagt til grundvallar
-
-að af þessu leiði að í ákæru þurfi hvorki að gera nákvæmlega grein fyrir um hvaða
-
-frumbrot sé að ræða, sem ávinningur stafi af, né heiti eða tegund brots. Við
-
-efnismeðferð máls verði svo að meta í ljósi atvika hverju sinni hvort sýnt sé nægilega
-
-fram á af hálfu ákæruvaldsins að ávinningur sé vegna refsiverðra brota á almennum
-
-hegningarlögum eða öðrum lögum. Í fyrrgreindum dómi Hæstaréttar í máli nr.
-
-55/2025 segir að þar nægi að sýna fram á með óyggjandi hætti að útilokað sé að
-
-ávinningur sé kominn til með lögmætum hætti, svo og að huglægum skilyrðum
-
-refsiábyrgðar sé fullnægt, sbr. 18. gr. laganna.
-
-22 Framburður ákærða hefur verið stöðugur um að reiðuféð sé í hans eigu og að hann
-
-hafi ekki tekið við því hér á landi í þeim tilgangi að flytja það úr landi fyrir annan
-
-aðila. Framburður hans er að öðru leyti um margt mjög óskýr og stangast á við gögn
-
-málsins. Þá tók hann nokkrum breytingum við skýrslugjöf hjá lögreglu, svo sem fyrr
-
-er rakið um fjölda skipta sem hann sagðist hafa komið til landsins. Einnig er til þess
-
-að líta að framburðurinn tók breytingum fyrir dómi þar sem hann skýrði fyrst frá því
-
-að reiðuféð tengdist að einhverju leyti bankaláni sem hann hefði tekið á Ítalíu
-
-nokkrum árum fyrr, árið 2019. Þykir síðastnefnd skýring ákærða á uppruna
-
-reiðufjárins einkar ótrúverðug í ljósi fyrrgreindra skýringa hans hjá lögreglu á stöðu
-
-sinni og högum síðastliðin ár. Fallist er á þá niðurstöðu hins áfrýjaða dóms að
-
-framburður ákærða um uppruna reiðufjárins sé í heild mjög ótrúverðugur. Ber hann
-
-þess skýr merki að ákærði telji ástæðu til að leyna upplýsingum um uppruna þess.
-
-Viðbrögð hans í aðdraganda handtöku og frágangur reiðufjár í tösku gefa hið sama til
-
-kynna. Þá stangast framburðurinn jafnframt á við gögn málsins en sem fyrr greinir
-
-leiddi rannsókn lögreglu í ljós að af eftirlitsmyndavélum mætti ráða að ákærði hefði
-
-ekki hitt neinn í móttöku hótelsins svo sem hann sagðist hafa gert að morgni 7. mars
-
-2024. Þá hefur hann engin haldbær gögn lagt fram í málinu sem renna stoðum undir
-
-eða gefa til kynna að reiðuféð kunni að eigi sér lögmætan uppruna.
-
-23 Með vísan til alls framangreinds hefur ákæruvaldið sýnt fram á með óyggjandi hætti
-
-að útilokað sé að reiðuféð sem fannst í vörslum ákærða eigi sér lögmætan uppruna og
-
-7
-
-að ákærða hafi ekki getað dulist það eða í öllu falli látið sér það í léttu rúmi liggja.
-
-Verður hinn áfrýjaði dómur um sakfellingu ákærða því staðfestur. Þykir refsing
-
-ákærða hæfilega ákveðin fangelsi í fjóra mánuði en í ljósi eðlis og alvarleika brotsins
-
-er ekki fallist á að hún verði bundin skilorði. Niðurstaða hins áfrýjaða dóms um
-
-upptöku og sakarkostnað er staðfest með vísan til forsendna.
-
-24 Ákærða verður með vísan til 1. mgr. 237. gr. laga nr. 88/2008 um meðferð sakamála
-
-gert að greiða 3/4 hluta áfrýjunarkostnaðar málsins, þar með talið sama hlutafall
-
-málsvarnarlauna skipaðs verjanda síns fyrir Landsrétti sem ákveðin verða að
-
-meðtöldum virðisaukaskatti eins og greinir í dómsorði. Áfrýjunarkostnaður greiðist
-
-að öðru leyti úr ríkissjóði.
-
-Dómsorð:
-
-Ákærði, Kone Abdallah, sæti fangelsi í fjóra mánuði.
-
-Ákvæði hins áfrýjaða dóms um upptöku og sakarkostnað skulu vera óröskuð.
-
-Ákærði greiði 3/4 hluta áfrýjunarkostnaðar málsins, sem nemur alls 874.117 krónum,
-
-þar með talið sama hlutfall málsvarnarlauna skipaðs verjanda síns fyrir Landsrétti,
-
-Bjarna Haukssonar lögmanns, sem nema alls 837.000 krónum. Áfrýjunarkostnaður
-
-greiðist að öðru leyti úr ríkissjóði.
-
-Sératkvæði
-
-Kristins Halldórssonar
-
-1
-
-Ég er sammála atkvæði meiri hluta dómenda að og með efnisgrein 21. Ég er aftur á
-
-móti ósammála niðurstöðu þeirra um sakfellingu ákærða.
-
-2 Í málinu er á því byggt af hálfu ákæruvaldsins að skilyrðum laga fyrir sakfellingu
-
-ákærða sé fullnægt. Um það hefur ákæruvaldið til samanburðar vísað til dóma
-
-Hæstaréttar 8. nóvember 2001 í máli nr. 200/2001 og 25. nóvember 2021 í máli nr.
-
-28/2021 og dóma Landsréttar 18. júní 2021 í máli nr. 39/2020, 27. maí 2022 í máli nr.
-
-241/2021, 31. maí 2024 í máli nr. 275/2023 og 24. maí 2024 í máli nr. 337/2023.
-
-Dómar þessir eiga það sameiginlegt að í þeim var talið að ákæruvaldinu hefði við
-
-efnismeðferð málanna fyrir dómi tekist að sanna tengsl ákærðu við refsiverð brot, eða
-
-eftir atvikum aðila sem gerst höfðu sekir um slík brot. Svo háttar aftur á móti ekki til
-
-hér en engin gögn hafa verið lögð fram sem renna stoðum undir að uppruni þess
-
-reiðufjár sem ákærði var með í vörslum sínum kunni að tengjast refsiverðri háttsemi.
-
-Jafnframt verður ekki framhjá því horft að þótt fjárhæð sú sem ákærði var með í
-
-vörslum sínum hafi verið umtalsverð var hún ekki slík að sérstaka þýðingu geti haft
-
-við sakarmatið. Þá liggja engin gögn fyrir um að ákærði hafi áður gerst sekur um
-
-refsiverða háttsemi eða að hann hafi verið í tengslum við aðila, hér á landi eða
-
-erlendis, sem sakaferil eiga að baki. Ákæruvaldið hefur þannig, ólíkt því sem við átti
-
-8
-
-í fyrrgreindum málum, engar líkur leitt að því að uppruni hinna haldlögðu fjármuna
-
-tengist refsiverðri háttsemi.
-
-3 Með dómi Hæstaréttar 30. október 2025 í máli réttarins nr. 55/2025 var dómur
-
-Landsréttar 2. sama mánaðar um frávísun máls þessa frá héraðsdómi felldur úr gildi
-
-og lagt fyrir Landsrétt að taka málið til efnismeðferðar. Í forsendum dóms Hæstaréttar
-
-var áréttað, það sem áður hafði komið fram í dómum réttarins, að það væri hlutverk
-
-ákæruvalds að færa sönnur á að tiltekinn ávinningur stafaði af refsiverðu broti og
-
-nægði þar að sýna fram á með óyggjandi hætti að útilokað væri að ávinningur væri
-
-kominn til með lögmætum hætti, svo og að huglægum skilyrðum refsiábyrgðar væri
-
-fullnægt, sbr. 18. gr. almennra hegningarlaga nr. 19/1940.
-
-4 Samkvæmt 108. gr. laga nr. 88/2008 um meðferð sakamála hvílir sönnunarbyrðin um
-
-sekt ákærða og atvik sem telja má honum í óhag á ákæruvaldinu, sbr. einnig 2. mgr.
-
-70. gr. stjórnarskrárinnar og 2. mgr. 6. gr. mannréttindasáttmála Evrópu, sbr. lög nr.
-
-62/1994. Í því felst að ákæruvaldið ber sönnunarbyrðina fyrir því að það reiðufé sem
-
-fannst í vörslum ákærða stafi af refsiverðu broti, svo sem áskilið er í verknaðarlýsingu
-
-1. mgr. 264. gr. almennra hegningarlaga. Takist sú sönnun ber ákæruvaldið jafnframt
-
-sönnunarbyrðina fyrir því að fullnægt sé huglægum skilyrðum refsiábyrgðar ákærða
-
-samkvæmt 18. gr. laganna. Samkvæmt því þarf að sanna ásetning ákærða til brots
-
-gegn 1. mgr. 264. gr. eða eftir atvikum gáleysi, sbr. 4. mgr. sömu greinar.
-
-5 Forsenda þess að unnt sé að taka afstöðu til huglægra skilyrða refsiábyrgðar
-
-samkvæmt 264. gr. almennra hegningarlaga er að fyrir liggi einhverjar upplýsingar
-
-um mögulegan uppruna ávinnings. Án slíkra upplýsinga eru ekki forsendur til að
-
-leggja mat á hvort ákærða hafi ekki getað dulist að reiðuféð hafi átt sér ólögmætan
-
-uppruna, svo sem honum er gefið að sök í ákæru, eða eftir atvikum að hann hafi látið
-
-sér það í léttu rúmi liggja. Sama gildir um mat á því hvort ákærði hafi sýnt af sér
-
-gáleysi í skilningi 4. mgr. 264. gr. almennra hegningarlaga.
-
-6 Ég er sammála þeirri niðurstöðu meiri hluta dómenda að framburður ákærða um
-
-uppruna þess reiðufjár sem hann var með í vörslum sínum sé ótrúverðugur. Á hinn
-
-bóginn verður ekki framhjá því horft að samkvæmt 1. mgr. 69. gr. stjórnarskrárinnar
-
-verður engum gert að sæta refsingu nema hann hafi gerst sekur um háttsemi sem er
-
-refsiverð samkvæmt lögum á þeim tíma sem hún átti sér stað, sbr. og 1. mgr. 7. gr.
-
-mannréttindasáttmála Evrópu, sbr. lög nr. 62/1994. Í 1. mgr. 264. gr. almennra
-
-hegningarlaga, sbr. 4. mgr. sömu laga, er sú háttsemi ekki lýst refsiverð að hafa í
-
-vörslum sínum reiðufé eða aðra fjármuni án þess að geta gefið trúverðugar skýringar
-
-á uppruna þeirra. Verður því til samræmis ekki fallist á að ótrúverðugur framburður
-
-ákærða um uppruna reiðufjárins geti einn og sér leitt til þess vikið verði frá
-
-fyrrgreindri grundvallarreglu 108. gr. laga nr. 88/2008 um að sönnunarbyrðin um
-
-ólögmæti ávinnings hvíli á ákæruvaldinu. Þá lágmarkskröfu verður að gera til
-
-ákæruvaldsins að það færi fram sönnunargögn sem einhverjum stoðum renni undir
-
-líkur á ólögmæti hans, enda þá fyrst unnt að taka afstöðu til huglægrar afstöðu ákærða
-
-9
-
-til ætlaðs brots, líkt og áður var rakið og gert var í þeim dómum sem vísað er til í
-
-efnisgrein tvö hér að framan.
-
-7 Samkvæmt öllu framangreindu hefur ákæruvaldinu ekki tekist að sýna fram á með
-
-óyggjandi hætti að útilokað sé að það reiðufé sem fannst í vörslum ákærða sé til komið
-
-með lögmætum hætti. Af þeirri niðurstöðu leiðir að ekki er heldur fullnægt í málinu
-
-huglægum skilyrðum refsiábyrgðar samkvæmt 1. eða eftir atvikum 4. mgr. 264. gr.
-
-almennra hegningarlaga, sbr. 18. gr. sömu laga. Ákæruvaldið hefur því ekki axlað þá
-
-sönnunarbyrði sem á því hvílir samkvæmt 108. gr. laga nr. 88/2008 og af þeim sökum
-
-tel ég að sýkna beri ákærða af þeirri háttsemi sem honum er gefin að sök í ákæru og
-
-hafna kröfu ákæruvalds um upptöku hinna haldlögðu fjármuna.
-
-LANDSRÉTTUR
-
 Dómur fimmtudaginn 2. október 2025.
 
 Mál nr. 188/2025:
@@ -670,7 +14,7 @@ Mál nr. 188/2025:
 
 gegn
 
-Kone Abdallah
+X
 
 (Bjarni Hauksson lögmaður)
 
@@ -680,7 +24,7 @@ Peningaþvætti. Ákæra. Frávísun frá héraðsdómi.
 
 Útdráttur
 
-K var gefið að sök peningaþvætti með því að hafa á tímabilinu 6. mars 2024 til 11.
+X var gefið að sök peningaþvætti með því að hafa á tímabilinu 6. mars 2024 til 11.
 
 sama mánaðar tekið við samtals 21.125 evrum í reiðufé frá óþekktum aðila eða
 
@@ -708,31 +52,31 @@ Landsréttur taldi óhjákvæmilegt að vísa málinu frá héraðsdómi.
 
 Dómur Landsréttar
 
-10
-
 Mál þetta dæma landsréttardómararnir Aðalsteinn E. Jónasson, Hervör Þorvaldsdóttir
 
 og Kristinn Halldórsson.
 
 Málsmeðferð og dómkröfur aðila
 
-8 Ríkissaksóknari skaut málinu til Landsréttar 11. mars 2025 í samræmi við yfirlýsingu
+1 Ríkissaksóknari skaut málinu til Landsréttar 11. mars 2025 í samræmi við yfirlýsingu
 
 ákærða um áfrýjun. Málsgögn bárust réttinum 12. maí 2025. Áfrýjað er dómi
 
 Héraðsdóms Reykjaness 25. febrúar 2025 í málinu nr. S-[…]/2024.
 
-9 Ákæruvaldið krefst þess að refsing ákærða verði þyngd.
+2 Ákæruvaldið krefst þess að refsing ákærða verði þyngd.
 
-10 Ákærði krefst frávísunar málsins frá héraðsdómi en til vara sýknu af kröfum
+3 Ákærði krefst frávísunar málsins frá héraðsdómi en til vara sýknu af kröfum
 
 ákæruvaldsins. Þá krefst hann þess að refsing verði milduð og hún bundin skilorði.
 
 Loks krefst hann þess að kröfu um upptöku á 21.125 evrum verði hafnað.
 
+2
+
 Málsatvik og sönnunarfærsla
 
-11 Með ákæru lögreglustjórans á Suðurnesjum var ákærða gefið að sök peningaþvætti
+4 Með ákæru lögreglustjórans á Suðurnesjum var ákærða gefið að sök peningaþvætti
 
 með því að hafa á tímabilinu 6. mars 2024 til 11. sama mánaðar tekið við samtals
 
@@ -748,17 +92,17 @@ Var háttsemin heimfærð í ákæru til 1. mgr. 264. gr. almennra hegningarlaga
 
 reiðufé yrði gert upptækt á grundvelli 69. gr. og 69. gr. b sömu laga.
 
-12 Með hinum áfrýjaða dómi var ákærði sakfelldur og gert að sæta fangelsi í sex mánuði
+5 Með hinum áfrýjaða dómi var ákærði sakfelldur og gert að sæta fangelsi í sex mánuði
 
 en fullnustu refsingarinnar var frestað skilorðsbundið í tvö ár frá dómsuppsögu. Þá
 
 var ákærða gert að sæta upptöku fyrrgreindra fjármuna og greiða sakarkostnað.
 
-13 Framburður ákærða fyrir héraðsdómi var spilaður við upphaf aðalmeðferðar.
+6 Framburður ákærða fyrir héraðsdómi var spilaður við upphaf aðalmeðferðar.
 
 Niðurstaða
 
-14 Samkvæmt c-lið 1. mgr. 152. gr. laga nr. 88/2008 um meðferð sakamála skal greina í
+7 Samkvæmt c-lið 1. mgr. 152. gr. laga nr. 88/2008 um meðferð sakamála skal greina í
 
 ákæru svo glöggt sem verða má hver sú háttsemi er sem ákært er út af, hvar og hvenær
 
@@ -786,15 +130,13 @@ verða gerðar samkvæmt framansögðu um skýrleika ákæru. Einnig ber að lí
 
 liðar 1. mgr. 152. gr. laga nr. 88/2008 þar sem segir að í ákæru skuli greina svo glöggt
 
-11
-
 sem verða má röksemdir sem málsókn er byggð á, ef þörf krefur, svo sem ef mál er
 
 flókið eða umfangsmikið en röksemdarfærslan skuli þá vera gagnorð og svo skýr að
 
 ekki fari á milli mála hverjar sakargiftir eru.
 
-15 Í 1. mgr. 264. gr. almennra hegningarlaga er kveðið á um að hver sá sem tekur við,
+8 Í 1. mgr. 264. gr. almennra hegningarlaga er kveðið á um að hver sá sem tekur við,
 
 nýtir eða aflar sér eða öðrum ávinnings af broti á lögunum eða af refsiverðu broti á
 
@@ -811,6 +153,8 @@ einungis til frumbrota á almennum hegningarlögum, heldur jafnframt refsiverðr
 frumbrota á öðrum lögum. Í athugasemdum með frumvarpi sem varð að lögum nr.
 
 149/2009 var áréttað að breytingin á 264. gr. almennra hegningarlaga ætti í engu að
+
+3
 
 raska þeirri túlkun ákvæðisins sem lögð var til grundvallar í dómi Hæstaréttar 8.
 
@@ -836,7 +180,7 @@ fram á að ávinningur sé vegna refsiverðra brota á almennum hegningarlögum
 
 öðrum lögum.
 
-16 Samkvæmt framangreindu þarf að koma fram í ákæru vegna peningaþvættis
+9 Samkvæmt framangreindu þarf að koma fram í ákæru vegna peningaþvættis
 
 samkvæmt 264. gr. almennra hegningarlaga að ávinningur, sem ákært er vegna, stafi
 
@@ -876,15 +220,13 @@ grundvallarþýðingu um hvort háttsemi falli undir verknaðarlýsingu 1. mgr.
 
 færa sönnur á að ávinningurinn stafi af refsiverðu broti.
 
-17 Í ákæru máls þessa er því lýst hver sú háttsemi er sem ákært er fyrir, hvar og hvenær
+10 Í ákæru máls þessa er því lýst hver sú háttsemi er sem ákært er fyrir, hvar og hvenær
 
 brotið er talið hafa verið framið, auk þess sem lýst er þeim ávinningi sem á að hafa
 
 hlotist af refsiverðum brotum. Þá kemur þar fram að ákærði hafi móttekið umrædda
 
 fjármuni og hvernig hann hafi geymt þá, flutt og leynt. Samræmist þessi lýsing ákæru
-
-12
 
 að mörgu leyti verknaðarlýsingu ákæru sem talin hefur verið fullnægjandi í
 
@@ -894,7 +236,7 @@ dómaframkvæmd, sbr. einkum fyrrgreinda dóma Hæstaréttar í málum nr. 28/20
 
 í máli nr. 337/2023 sem Hæstiréttur hafnaði áfrýjun á með ákvörðun nr. 2024-111.
 
-18 Ólíkt því sem á við um framangreind dómsmál verða engar ályktanir dregnar af ákæru
+11 Ólíkt því sem á við um framangreind dómsmál verða engar ályktanir dregnar af ákæru
 
 máls þessa um ætlað frumbrot sem ávinningur kann að stafa frá. Þá verða slíkar
 
@@ -908,11 +250,13 @@ vörslum hans. Beri af þeirri ástæðu að leggja til grundvallar að fjármun
 
 refsiverðu broti eða brotum. Var niðurstaða hins áfrýjaða dóms um sakfellingu ákærða
 
+4
+
 reist á þeim grundvelli, með vísan til dóms Hæstaréttar í máli nr. 28/2021 og dóms
 
 Landsréttar í máli nr. 337/2023.
 
-19 Atvik í fyrrgreindu máli Hæstaréttar nr. 200/2001 voru ólík að því leyti að í ákæru
+12 Atvik í fyrrgreindu máli Hæstaréttar nr. 200/2001 voru ólík að því leyti að í ákæru
 
 sem þar lá fyrir var með berum orðum vísað til ætlaðs frumbrots nafngreinds
 
@@ -924,7 +268,7 @@ einstaklings. Var í ákæru miðað við að ákærði hefði vitað að ávinn
 
 hans tengdist.
 
-20 Sé horft til atvika í máli Hæstaréttar nr. 28/2021 voru þau ólík á þann hátt að í ákæru
+13 Sé horft til atvika í máli Hæstaréttar nr. 28/2021 voru þau ólík á þann hátt að í ákæru
 
 sem þar lá fyrir voru færðar fram nokkuð ítarlegar röksemdir fyrir saksókn á
 
@@ -966,9 +310,7 @@ sú sönnun. Í því máli sem hér er til umfjöllunar voru engar röksemdir f
 
 ákæru á grundvelli d-liðar 1. mgr. 152. gr. laga nr. 88/2008.
 
-13
-
-21 Í fyrrgreindum dómi Landsréttar í máli nr. 337/2023 voru atvik ólík að því leyti að
+14 Í fyrrgreindum dómi Landsréttar í máli nr. 337/2023 voru atvik ólík að því leyti að
 
 ákæra tók þar jafnframt til ætlaðs frumbrots en í málatilbúnaði ákæruvaldsins var á
 
@@ -984,11 +326,13 @@ Við þessar aðstæður gat ákærða ekki dulist hvaða refsiverðu brot það
 
 var á í ákæru að lægju peningaþvætti til grundvallar.
 
-22 Í dómaframkvæmd hefur samkvæmt framangreindu verið við það miðað að hvorki
+15 Í dómaframkvæmd hefur samkvæmt framangreindu verið við það miðað að hvorki
 
 þurfi í ákæru að gera nákvæmlega grein fyrir því hvert frumbrotið sé né tegund þess
 
 eða heiti. Af c-lið 1. mgr. 152. gr. laga nr. 88/2008 leiðir á hinn bóginn að gera verður
+
+5
 
 þá lágmarkskröfu til ákæruvaldsins að ákæra sé þannig úr garði gerð að af henni sé
 
@@ -1040,7 +384,7 @@ laga nr. 88/2008. Eru ágallar ákærunnar svo verulegir að óhjákvæmilegt er
 
 málinu frá héraðsdómi.
 
-23 Framangreindri niðurstöðu til samræmis verður allur kostnaður vegna reksturs
+16 Framangreindri niðurstöðu til samræmis verður allur kostnaður vegna reksturs
 
 málsins í héraði og Landsrétti greiddur úr ríkissjóði, þar með talin málsvarnarlaun
 
@@ -1048,39 +392,39 @@ skipaðra verjenda ákærða á báðum dómstigum, sem ákveðin verða að me�
 
 virðisaukaskatti eins og í dómsorði greinir.
 
-14
-
 Dómsorð:
 
 Máli þessu er vísað frá héraðsdómi.
 
 Allur sakarkostnaður í héraði og fyrir Landsrétti greiðist úr ríkissjóði, þar með talin
 
-málsvarnarlaun skipaðs verjanda ákærða Kone Abdallah í héraði, Aðalheiðar
+málsvarnarlaun skipaðs verjanda ákærða X í héraði, Aðalheiðar Helgadóttur
 
-Helgadóttur lögmanns, 954.180 krónur og skipaðs verjanda ákærða fyrir Landsrétti,
+lögmanns, 954.180 krónur og skipaðs verjanda ákærða fyrir Landsrétti, Bjarna
 
-Bjarna Haukssonar lögmanns, 937.440 krónur.
+Haukssonar lögmanns, 937.440 krónur.
+
+6
 
 Dómur Héraðsdóms Reykjaness 25. febrúar 2025
 
 Mál þetta var þingfest 2. september 2024 og dómtekið 21. janúar 2025. Málið höfðaði
 
-lögreglustjórinn á Suðurnesjum með ákæru útgefinni 28. maí 2024 á hendur ákærða, Kone Abdallah,
+lögreglustjórinn á Suðurnesjum með ákæru útgefinni 28. maí 2024 á hendur ákærða, X, fæddum […],
 
-fæddum […], ríkisborgara […], „fyrir peningaþvætti með því að hafa á tímabilinu 6. mars 2024 til 11.
+ríkisborgara […], „fyrir peningaþvætti með því að hafa á tímabilinu 6. mars 2024 til 11. mars 2024 tekið
 
-mars 2024 tekið við samtals 21.125 evrum í reiðufé frá óþekktum aðila eða aðilum en ákærða gat ekki
+við samtals 21.125 evrum í reiðufé frá óþekktum aðila eða aðilum en ákærða gat ekki dulist að um væri að
 
-dulist að um væri að ræða ávinning af refsiverðum brotum. Ákærði var með reiðuféð í vörslum sínum,
+ræða ávinning af refsiverðum brotum. Ákærði var með reiðuféð í vörslum sínum, annars vegar falin í
 
-annars vegar falin í farangri, 20.000 evrur og hins vegar í veski, 1.125 evrur, þegar hann var handtekinn í
+farangri, 20.000 evrur og hins vegar í veski, 1.125 evrur, þegar hann var handtekinn í Flugstöð Leifs
 
-Flugstöð Leifs Eiríkssonar þann 11. mars 2024 á leið til Mílanó, Ítalíu, með flugi nr. […]. Með háttsemi
+Eiríkssonar þann 11. mars 2024 á leið til Mílanó, Ítalíu, með flugi nr. […]. Með háttsemi sinni móttók
 
-sinni móttók ákærði ávinning af refsiverðum brotum, geymdi ávinninginn, flutti og leyndi ávinningnum
+ákærði ávinning af refsiverðum brotum, geymdi ávinninginn, flutti og leyndi ávinningnum og upplýsingum
 
-og upplýsingum um uppruna, eðli, staðsetningu og ráðstöfun hans.“
+um uppruna, eðli, staðsetningu og ráðstöfun hans.“
 
 Lýst háttsemi er talin varða við 1. mgr. 264. gr. almennra hegningarlaga nr. 19/1940, en til vara
 
@@ -1136,8 +480,6 @@ evru seðlar, 20 200 evru seðlar, 1 5 evru seðill og 250 50 evru seðlar.
 
 3.
 
-15
-
 Samkvæmt áðurgreindri frumskýrslu lögreglumanns nr. […] gat ákærði ekki gert grein fyrir
 
 uppruna fjármunanna. Honum var því tilkynnt að hann væri handtekinn grunaður um peningaþvætti og
@@ -1161,6 +503,8 @@ Tekin var lögregluskýrsla af ákærða að morgni þriðjudagsins 12. mars 202
 verjanda og túlki. Ákærði greindi þar frá því að hann hafi ekki vitað að óleyfilegt væri að ferðast með svo
 
 mikla fjármuni. Hann hafi komið til Íslands til að leita sér að vinnu. Hann hafi komið einu sinni áður til
+
+7
 
 Íslands en þá sem ferðamaður. Hann eigi vin hér á landi að nafni B sem hann treysti. B hafi sagt honum
 
@@ -1234,8 +578,6 @@ dagsettri 2. maí 2024, var nánar tilgreint íslenskt símanúmer vistað í s�
 
 Þá hafi fundist samskipti við tengiliðinn Agenzia di Viaggi, sem sé ferðaskrifstofa í Palermo á Ítalíu, á
 
-16
-
 samskiptaforritinu WhatsApp. Í þeim samskiptum hafi verið að finna skjáskot af hótelbókun á Center Hótel
 
 Miðgarði og brottfararspjöldum fyrir flug frá Keflavík til Mílanó og frá Mílanó til Palermo. Þá kemur fram
@@ -1246,13 +588,13 @@ nefnda ferðaskrifstofu. Loks kemur þar fram að ekkert frekar hafi fundist sem
 
 málsins.
 
-Samkvæmt upplýsingaskýrslu C sérfræðings í fjármálarannsóknum vegna rannsóknar á
+Samkvæmt upplýsingaskýrslu Elvu Bjarkar Sigurðardóttur sérfræðings í fjármálarannsóknum
 
-fjárhagsgögnum ákærða, dagsettri 29. apríl 2024, stundaði ákærði engin bankaviðskipti hér á landi á
+vegna rannsóknar á fjárhagsgögnum ákærða, dagsettri 29. apríl 2024, stundaði ákærði engin bankaviðskipti
 
-tímabilinu 1. september 2023 til 12. mars 2024 og framkvæmdi engar peningasendingar til eða frá Íslandi
+hér á landi á tímabilinu 1. september 2023 til 12. mars 2024 og framkvæmdi engar peningasendingar til
 
-á sama tímabili.
+eða frá Íslandi á sama tímabili.
 
 6.
 
@@ -1261,6 +603,8 @@ tímabilinu 1. september 2023 til 12. mars 2024 og framkvæmdi engar peningasend
 níu að morgni þann 7. mars 2024 í móttöku hótelsins þar sem hann dvaldi skoðaði lögregla upptökur úr
 
 eftirlitsmyndavélum á Center Hótel Miðgarði þá daga sem ákærði dvaldi þar. Samkvæmt
+
+8
 
 upplýsingaskýrslu lögreglumanns nr. […] um þá skoðun var ekki að sjá að ákærði hefði hitt neinn á
 
@@ -1286,7 +630,7 @@ hann á ný beðinn um að greina frá því hvernig hann hefði keypt flugmiða
 
 Center Hótel Miðgarði og gerði ákærði það með áþekkum hætti og í fyrri skýrslutöku. Hann kvað A hafa
 
-aðstoðað marga ólæsa og óskrifandi […] búa við að kaupa flugmiða og hótelgistingu. Þá var ákærði beðinn
+aðstoðað marga ólæsa og óskrifandi […]búa við að kaupa flugmiða og hótelgistingu. Þá var ákærði beðinn
 
 um að greina frekar frá B vini sínum. Af því tilefni kvað ákærði B vinna á veitingastað en hann viti ekki
 
@@ -1328,8 +672,6 @@ hann frá því að hann hefði komið hingað til lands til að heimsækja B vi
 
 kvaðst hann hvorki vita eftirnafn B eða hvar hann búi. Hann kvaðst eðli máls samkvæmt hafa vitað að
 
-17
-
 hann væri með 20.000 evrur í innrituðum farangri sínum en ekki vitað að hann þyrfti að gera grein fyrir
 
 því enda hefði hann ekki verið með þá fjármuni á sér. Hann hefði geymt fjármunina í sælgætispakkningum
@@ -1361,6 +703,8 @@ greiddir inn á bankareikning hans en hann tekið þá út og geymt þá heima.
 fjármálarannsóknum hjá lögreglustjóranum á Suðurnesjum. Þau staðfestu öll áðurgreindar skýrslur sínar.
 
 Þá báru bæði lögreglumaður nr. […] og töllvörður nr. […] um að gengið hefði verið frá þeim fjármunum
+
+9
 
 sem fundust í innrituðum farangri ákærða í pakkningar utan af íslensku sælgæti. Að öðru leyti er ekki efni
 
@@ -1422,8 +766,6 @@ lögmætan uppruna. Beri því að sýkna ákærða af öllum sakargiftum á gru
 
 nr. 88/2008 um meðferð sakamála.
 
-18
-
 IV.
 
 Niðurstaða
@@ -1463,6 +805,8 @@ leynt ávinningnum og upplýsingum um uppruna, eðli, staðsetningu og ráðstö
 Samkvæmt 1. mgr. 264. gr. almennra hegningarlaga nr. 19/1940 skal hver sá sæta fangelsi allt að
 
 sex árum, sem tekur við, nýtir eða aflar sér eða öðrum ávinnings af broti á almennum hegningarlögum eða
+
+10
 
 refsiverðu broti á öðrum lögum, eða meðal annars umbreytir slíkum ávinningi, flytur hann, sendir, geymir,
 
@@ -1522,8 +866,6 @@ hefði hann fengið að láni hjá ítalskri fjármálastofnun og lagði fram ó
 
 af ætluðum lánasamningi frá árinu 2019 því til stuðnings. Við þetta bætist svo að sú skýring ákærða að
 
-19
-
 hann hafi komið með allt sparifé sitt hingað til lands, verið nauðbeygður til að snúa með það aftur heim
 
 þar sem ætlaður vinur hans hafi svikið hann, gengið frá því í pakkningar utan af íslensku sælgæti og komið
@@ -1566,6 +908,8 @@ af 1., 6. og 7. tölulið 1. mgr. 70. gr. almennra hegningarlaga nr. 19/1940 þy
 
 ákveðin fangelsi í sex mánuði. Eftir atvikum þykir þó mega ákveða að fresta fullnustu refsingarinnar
 
+11
+
 þannig að hún falli niður að liðnum tveimur árum frá dómsuppsögu haldi ákærði almennt skilorð 57. gr.
 
 almennra hegningarlaga nr. 19/1940.
@@ -1590,11 +934,11 @@ Hulda Árnadóttir héraðsdómari kveður upp dóm þennan. Fyrir uppkvaðningu
 
 Dómsorð:
 
-Ákærði, Kone Abdallah, sæti fangelsi í sex mánuði en fresta skal fullnustu þeirrar refsingar og
+Ákærði, X, sæti fangelsi í sex mánuði en fresta skal fullnustu þeirrar refsingar og hún falla niður
 
-hún falla niður að liðnum tveimur árum frá dómsuppsögu haldi ákærði almennt skilorð 57. gr. almennra
+að liðnum tveimur árum frá dómsuppsögu haldi ákærði almennt skilorð 57. gr. almennra hegningarlaga nr.
 
-hegningarlaga nr. 19/1940.
+19/1940.
 
 Ákærði sæti upptöku á haldlögðum 21.125 evrum sem varðveittar eru á bankareikningi
 
