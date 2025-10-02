@@ -1,0 +1,7 @@
+Mál nr. 530/2024, Landsréttur, dómur 2025-10-02.
+
+Efnisorð: Áminning, Skaðabótakrafa, Stjórnsýsla, Sveitarfélög, Uppsögn
+
+Reifun: B höfðaði mál gegn A og krafðist  skaðabóta vegna ólögmætrar uppsagnar úr starfi hjá A í kjölfar áminningar, auk endurgreiðslu  afdreginna launa. Í dómi Landsréttar kom fram að ákvörðun um áminningu og síðar  uppsögn starfsmanns væru matskenndar stjórnvaldsákvarðanir og yrði að játa þeim  sem þær tækju nokkurt svigrúm við matið og sættu slíkar ákvarðanir ekki öðrum  takmörkunum en leiddi af lögum og grunnreglum stjórnsýsluréttar. Taldi  Landsréttur að skilyrði fyrir veitingu áminningar hefðu verið uppfyllt. Þá lægi  fyrir að B hefði, eftir að hafa  verið veitt áminning vegna ólögmætra forfalla, verið fjarverandi í að minnsta  kosti tólf skipti á tilgreindu tímabili án lögmætrar ástæðu að mati A. Landsréttur taldi ekki að A hefði brotið gegn  rannsóknarskyldu sinni eða andmælarétti B. Sýnt hefði verið fram á það með fullnægjandi hætti  að málefnalegar ástæður hefðu legið að baki uppsögn B og að skilyrði fyrir  uppsögn hans hafi verið uppfyllt. Af gögnum málsins yrði jafnframt ráðið að  grundvöllur áminningar og síðar uppsagnar hafi verið almennur vandi en ekki  einstök tilvik. Þá var ekki fallist á að A hefði brotið gegn ákvæðum  reglugerðar nr. 1009/2015 í tengslum við uppsögn B eða meðferð máls hans að  öðru leyti né heldur að þýðingu hefði að A hafi ekki sérstaklega borið  niðurstöðu innviðaráðuneytis undir dóm. Var A sýknað af kröfum B.
+
+Heimild: https://island.is/domar/g-38f24fb7-5a8e-4c2e-9d3b-74296bc9a3fb
