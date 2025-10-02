@@ -1,0 +1,565 @@
+# Stefnendur: Steypustöðin ehf. (Davíð Blöndal Þorgeirsson lögmaður) Stefndu: Hverarbyggð ehf. (Eiríkur Gunnsteinsson lögmaður)
+
+Mál nr. E-5777/2023, Héraðsdómur Reykjavíkur, 2025-10-02.
+
+Efnisorð: Prókúra, Samaðild, Skuldamál
+
+Reifun: Stefnandi krafði stefnda um greiðslu skuldar samkvæmt fjórum reikningum sem vörðuðu forsteyptar veggeiningar samkvæmt verksamningi aðila. Jafnframt gerði stefnandi kröfu um staðfestingu á veðrétti hans í tilgreindri fasteign samkvæmt verksamningnum. Stefndi krafðist aðallega sýknu af kröfum stefnanda, til vara sýknu að svo stöddu og til þrautavara lækkunar á kröfum stefnanda. Kröfu stefnanda um viðurkenningu á veðrétti í fasteign var vísað frá dómi án kröfu með vísan til 1. málsliðar 2. mgr. 18. gr. laga nr. 91/1991, þar sem eigandi fasteignarinnar var ekki aðili að málinu. Kröfu sína um sýknu byggði stefndi á því að prókúruhafi hans hefði ekki haft nægjanlegt umboð til að standa að verksamningi aðila fyrir hönd stefnda. Verksamningur aðili fól í sér mikils háttar ráðstafanir af hálfu stefnda en efni hans taldist rúmast innan þess tilgangs sem starfsemi stefnda hafði verið mörkuð og töldust því viðskipti þau sem samningurinn varðaði falla undir heimildir prókúruhafa. Kröfu sína um sýknu að svo stöddu byggði stefndi á því að stefnanda hefði verið óheimilt að hefja framleiðslu á forsteyptum veggeiningum án þess að umsamin upphafsgreiðsla frá stefnda, sem skyldi felast í veitingu veðréttar, lægi fyrir og án þess að af hálfu stefnda hefði verið búið að fara yfir og staðfesta burðarþols- og einingateikningar. Ekki var á það fallist að vanefnd stefnda varðandi veitingu veðs ætti að leiða til þess að stefnanda væri óheimilt að efna sinn hluta samningsins og hefja framleiðslu forsteyptra eininga. Þá þótti ákvæði í verksamningi aðila ekki fela í sér að stefndi gæti haft í hendi sér hvenær framleiðsluferli stefnanda hæfist með því upplýsa ekki um hvort hann hefði athugasemdir við teikningar. Enn fremur byggði stefndi kröfu sína um sýknu að svo stöddu á því hann hefði ekkert haft við veggeiningarnar að gera þar sem hann hefði ekki fengið afhenta frá stefnanda sökkla sem stefndi hefði þó verið búinn að greiða fyrir. Stefnda þótti ekki hafa tekist sönnun fyrir því að framleiðsluferli stefnanda hefði verið í ósamræmi við verksamning aðila og að framleiðsla veggeininga hefði verið ótímabær er hún fór fram. Þrautavarakröfu sína um lækkun á kröfu stefnanda byggði stefndi annars vegar á tveimur tilgreindum innborgunum og hins vegar á því að honum væri ekki skylt að greiða fyrir magnaukningu sem orðið hefði á járni í hinum forsteyptu einingum. Í málatilbúnaði stefnda var hvergi að því vikið að umræddar innborganir vörðuðu veggeiningar, heldur þess í stað byggt á því að þær vörðuðu greiðslur fyrir sökkla. Þótti því ekki vera forsendur til að lækka kröfu stefnanda er byggðust á reikningum er vörðuðu veggeiningar um hinar umræddu innborgarnir. Þá var í verksamningi aðila samið um innheimt yrði sérstaklega ef járnmagn væri yfir áætluðum kílófjölda á hvern fermetra í tilboði. Þóttu því ekki efni til að lækka kröfu stefnanda um þann hluta reikninga er varðaði aukajárn. Samkvæmt framangreindu var því hvorki fallist á kröfur stefnda um sýknu né lækkun á kröfu stefnanda og var stefndi dæmdur til að greiða stefnanda hina umkröfðu fjárhæð.
+
+Heimild: https://island.is/domar/g-646f9e98-5404-4be9-ba3b-d4a8accc2fde
+
+---
+
+Héraðsdómur Reykjavíkur
+Dómur 2. október 2025.
+Mál nr. E-5777/2023:
+Steypustöðin ehf.
+(Davíð Blöndal Þorgeirsson lögmaður)
+gegn
+Hverarbyggð ehf.
+(Eiríkur Gunnsteinsson lögmaður)
+Dómur
+Málsmeðferð og dómkröfur aðila
+1. Mál þetta var höfðað 13. september 2023 og tekið til dóms 25. ágúst 2025. Stefnandi er
+Steypustöðin ehf., Malarhöfða 10, Reykjavík , en stefndi er Hverarbyggð ehf., […],
+Reykjavík.
+2. Stefnandi gerir þær kröfur að stefndi verði dæmdur til að greiða stefnanda skuld að
+fjárhæð 52.700.592 krónur, ásamt dráttarvöxtum samkvæmt 1. mgr. 6. gr. laga nr.
+38/2001 um vexti og verðtryggingu, af 7.933.912 krónum frá 30.11.2022 til 15.12.2022,
+af 40.570.641 krónu frá 15.12.2022 til 31.12.2022, af 46.354.452 krónum frá 31.12.2022
+til 15.01.2023 og af 52.700.592 krónum frá 15.01.2023 til greiðsludags. Einnig krefst
+stefnandi staðfestingar á veðrétti í eign að A í Reykjavík, fnr. […], að fjárhæð 45.000.000
+króna samkvæmt verksamningi, dags. 24. nóvember 2021, um C í Hveragerði. Að auki
+krefst stefnandi málskostnaðar.
+3. Stefndi krefst aðallega sýknu af öllum kröfum stefnanda, til vara sýknu að svo stöddu en
+til þrautavara lækkunar á kröfum stefnanda. Þá krefst stefndi málskostnaðar.
+4. Málið var fyrst dómtekið að lokinni aðalmeðferð 26. febrúar 2025 en vegna óska
+lögmanna aðila um að dómsuppsögu yrði frestað meðan reynt yrði að ná sáttum í málinu
+var ekki lagður dómur á málið innan lögbundins frest. Aðilum reynd ist ekki unnt að ná
+sáttum og var munnlegur málflutningur endurtekinn 25. ágúst 2025 í samræmi við 1.
+mgr. 115. gr. laga nr. 91/1991 og að því búnu var málið dómtekið að nýju.
+
+2
+
+Helstu málsatvik
+5. Í nóvember 2021 gerðu málsaðilar með sér verksamning vegna byggingar fasteigna að C
+í Hveragerði og var stefnandi í samningum tilgreindu r sem verktaki en stefndi sem
+verkkaupi. Verkþættir samkvæmt verksamningnum vörðuðu forsteypta sökkla,
+forsteypta samlok uveggi, forsteypta einfalda útveggi og innveggi, forsteypta stiga og
+svalir, botnplötu, flutning eininga á verkstað og reisingu þeirra þar, sem og jafnframt
+burðarþols- og einingahönnun.
+6. Fyrir verkið skyldi stefndi greiða stefnanda 334.474.721 krónu, að me ðtöldum virðis-
+aukaskatti, auk þess sem í verksamningnum var kveðið á um að stefndi „leggur inn veð
+af eign A fasteignanúmer: [...] upp á 45.000.000 sem upphafsgreiðsla og verður veði
+aflétt við skuldleysi í lok verks“ . Af hálfu stefnda undirritaði verksam ninginn D,
+prókúruhafi félagsins, sem jafnframt var þá stjórnarmaður og prókúruhafi
+einkahlutafélagsins A, eiganda fasteignarinnar að A í Reykjavík.
+7. Í verksamningnum var einnig kveðið á um að reikningar yrðu gefnir út í samræmi við
+framvindu á hönnun verk sins, framleiðslu eininga og síðan samkvæmt verkframvindu,
+tvisvar sinnum í mánuði með tveggja vikna greiðslufresti. Þá skyldu samningsfjárhæðir
+taka breytingum samkvæmt byggingarvísitölu til hækkunar miðað við vísitölu
+nóvembermánaðar 2021, sem var 157,6 stig.
+8. Í verksamningnum er vísað til skilalýsinga í samningsgögnum en gögn þess efnis hafa
+ekki verið lögð fyrir dóminn. Í samningnum er á hinn bóginn sett fram áætlun sem hafa
+skyldi til hliðsjónar með fyrirvara um ófyrirséðar tafir. Í þeirri áætlun segir að áætlaður
+tími fyrir verkþáttinn „verksamningur undirritaður – trygging greidd“ sé 30 dagar en fyrir
+undirbúning framleiðslu tvær vikur. Þá skuli framleiðsla veggeininga hefj ast í lok júlí
+2022 og í framhaldi verði flutningur og reising eininga.
+9. Þá var í verksamningnum enn fremur tekið fram að ef samið væri um að verktaki útbyggi
+lagna-, burðarþols - og/eða einingateikningar, þá skyldu allar teikningar yfirfarnar og
+samþykktar af verkkaupa og hönnunarstjóra bygginga eigi síðar en sjö vikum fyrir fram-
+leiðslu. Ef af hálfu verkkaupa væri óskað eftir breytingum eða lagfæringum á teikningum
+eftir það tímamark skyldi greitt fyrir þá hönnunarvinnu samkvæmt tímagjaldi í gjaldskrá
+verktakans.
+10. Ágreiningur þessa máls varðar fjóra reikninga er stefnandi gaf út á tímab ilinu 30.
+nóvember 2022 til 15. janúar 2023 og varða innveggi og samlokuveggi og aukajárn í þá,
+sem og verðbætur.
+
+3
+
+11. Við aðalmeðferð málsins gaf prókúruhafi stefnda, D, aðilaskýrslu fyrir dómi. Þá gáfu
+vitnaskýrslur E, starfsmaður stefnanda, og F fasteignasali.
+Helstu málsástæður og lagarök stefnanda
+12. Stefnandi kveður kröfu sína á hendur stefnda vera tilkomna vegna kaupa stefnda á vörum
+og þjónustu frá stefnanda samkvæmt verksamningi aðila. Reikningar hafi verið gefnir út
+í samræmi við verkframvindu og séu eftirtaldir fjórir reikningar ógreiddir:
+1. Reikningur að fjárhæð 7.933.912 krónur, útgefinn 30. nóvember 2022 og með
+gjalddaga sama dag.
+2. Reikningur að fjárhæð 32.636.729 krónur, útgefinn 15. desember 2022 og með
+gjalddaga sama dag
+3. Reikningur að fjárhæð 5.783.811  krónur, útgefinn 31. desember 2022 og með
+gjalddaga sama dag.
+4. Reikningur að fjárhæð 6.346.140 krónur, útgefinn 15. janúar 2023 og með
+gjalddaga sama dag.
+
+Samtals nemi fjárhæð reikninganna 52.700.592 krónum sem sé stefnufjárhæð þessa máls.
+13. Stefnandi byggir á því að stefnda sé skylt að greiða fyrir þær vörur og þá þjónustu sem
+stefnandi hafi sannanlega látið stefnda í té að hans beiðni. Hafi stefnandi gert ítrekaðar
+tilraunir til innheimtu skuldarinnar hjá stefnda en án árangurs.
+14. Stefnandi vísar til meginreglu kröfuréttarins um efndir fjárskuldbindinga, sem fái meðal
+annars stoð í lögum nr. 50/2000 um lausafjárkaup, auk þess að vísa til laga nr. 42/2000
+um þjónustukaup.
+15. Kröfu um dráttarvexti styður stefnandi við reglur III. kafla laga nr. 38/2001 um vexti og
+verðtryggingu, einkum 1. mgr. 6. gr. þeirra laga.
+16. Kröfu sína um málskostnað styður stefnandi við 1. mgr. 130. gr. laga nr. 91/1991 um
+meðferð einkamála og jafnframt við 7. og 12. gr . innheimtulaga nr. 95/2008 að því er
+varðar áfallinn innheimtukostnað.
+Helstu málsástæður og lagarök stefnda
+17. Stefndi byggir sýknukröfu sína aðallega á því að prókúruhafi hans, D, hafi ekki haft
+nægilegt umboð fyrir hönd stefnda til þeirrar samningsgerðar málsaðila sem málið
+varðar. Samþykki stjórnarmanns hafi þurft til þei rrar ráðstöfunar að rita undir
+verksamning sem fól í sér fjárskuldbindingar að fjárhæð 334.474.721 króna með verð -
+bótum. Vísar stefndi í því sambandi til 2. mgr. 44. gr. laga nr. 138/1994 um einkahluta -
+félög og kveður að samkvæmt því ákvæði og samþykktum stefnda frá 13. nóvember 2018
+sé það stjórn stefnda sem komi fram út á við fyrir hönd stefnda og riti firma félagsins.
+
+4
+
+18. Kveðið sé á um umfang prókúruumboðs í 25. gr. laga nr. 42/1903 um verslanaskrár,
+firmu og prókúruumboð. Umboðsmaður hafi samkvæmt ákvæðinu heimild til að annast
+allt það er snerti rekstur og atvinnu og rita firmað. Prókúruhafi hafi á hinn bóginn ekki
+sömu heimildir til þess að skuldbinda umbjóðanda sinn eins og firmaritunarhafi þrátt
+fyrir orðalag fyrrgreinds lagaákvæðis. Meiri háttar ráðsta fanir á borð við þá að skuld -
+binda félag á grundvelli verksamnings þar sem endurgjald nemi nálægt sjöföldu eigin fé
+félagsins verði ekki tekin nema með sérstakri heimild stjórnar.
+19. Við mat á því hvort um mikils háttar ráðstöfun hafi verið að ræða beri að líta til tilgangs
+stefnda, umfangs og efnahagsstöðu, einkum ársreikninga félagsins. Framkvæmdir á lóð
+stefnda að C í Hveragerði séu þær einu sem séu í gangi í hans rekstri. Sé litið sé
+upplýsinga í ársreikningum stefnda sé ljóst að bókfært virði hans hafi á árinu 2021 verið
+í kringum 50.000.000 króna og það samanstaðið af hlutafé stefnda og lóð hans að C í
+Hveragerði. Hafi stefndi ekki verið með neinar rekstrartekjur síðustu ár, eingöngu
+rekstrargjöld í tengslum við umrædda lóð. Sú ráðstöfun að skuldbinda ste fnda til að
+greiða rúmar 330.000.000 króna án þess að búið væri að leggja fram tryggingu eða fá
+vilyrði fyrir lánsfjármögnun verði því að teljast mikils háttar í skilningi 2. mgr. 44. gr.
+laga nr. 138/1994.
+20. Stefndi byggir einnig á því að prókúruhafi hafi ekki haft heimild til að skuldbinda stefnda
+á grundvelli hinnar almennu heimildar í 2. mgr. 10. gr. laga nr. 7/1936 um samningsgerð,
+umboð og ógilda löggerninga. Í viðskiptum aðila liggi ekki fyrir venja sem haggað geti
+lagareglum í þessu efni. Þá hafi stefnanda verið í lófa lagið að kynna sér hvort prókúru-
+hafi stefnda hafi haft heimild samkvæmt fyrirtækjaskrá til að skuldbinda félagið með
+umræddum hætti.
+21. Jafnframt byggir stefndi á því að með greiðslu reikninga sem stefnandi hafi gefið út felist
+hvorki viðurkenning á gildi verksamningsins né staðfesting á því að það hafi verið vilji
+aðila að hann héldi gildi sínu. Vísar stefndi í því sambandi til þess að það falli undir störf
+prókúruhafa að greiða reikninga og sjá um daglegan rekstur. Það eitt og sér að grei ða
+innsenda reikninga eigi ekki að breyta neinu hér um gildi verksamningsins.
+22. Þá mótmælir stefndi sérstaklega þeirri kröfu stefnanda að staðfestur verði veðréttur hans
+í fasteigninni að A, að fjárhæð 45.000.000  króna, samkvæmt verksamningi aðila.
+Umrædd fasteign sé hvorki í eigu stefnda né prókúruhafa félagsins. Þess í stað sé félagið
+Behf. þinglýstur eigandi eignarinnar en fyrrgreindur prókúruhafi stefnda, D, sé eigandi
+þess félags og prókúruhafi. Samkvæmt samþykktum nefnds félags sé æðsta vald í
+
+5
+
+málefnum félagsins hluthafi þess.  Prókúruhafi stefnda hafi ekki ritað undir nefndan
+verksamning sem prókúruhafi B ehf. og hafi þar af leiðandi ekki samþykkt að til veðréttar
+myndi stofnast í eign þriðja aðila á grundvelli verksamningsins. Samkvæmt meginreglu
+þinglýsingalaga geti sá einn ráðstafað eign með löggerningi sem til þess hafi þinglýsta
+heimild eða samþykki þess er hafi slíka heimild, sbr. 15. og 24. gr. þinglýsingalaga nr.
+39/1978. Geti því ekki hafa stofnast til gilds veðréttar í fasteigninni á þeim grunni  er
+stefnandi byggir á.
+23. Þá bendi orðalag greinar 2.2 í verksamningnum, þ.e. að stefndi myndi leggja inn veð af
+eigninni sem upphafsgreiðslu, sterklega til þess að með verksamningnum hafi ekki átt að
+stofnast sjálfstæður veðsamningur. Þess í stað hafi verið  lagt að stefnda að leggja fram
+tryggingu fyrir því að hann myndi efna sínar skyldur samkvæmt samningnum og þá í
+formi veðtryggingarbréfs eða annars konar veðskjals og hafi sú tryggingarráðstöfun átt
+að marka upphaf verktímans.
+24. Í 7. kafla verksamningsins s é beinlínis gert ráð fyrir sérstöku veðskjali sem hluta af
+samningsgögnum. Stoði ekki fyrir stefnanda að byggja á því að í verksamningnum hafi
+einnig átt að felast sjálfstæður veðsamningur sem uppfylli ekki þau form- og efnisskilyrði
+sem gerð séu til slíkr a samninga. Veðsetning með þessum hætti myndi fara í bága við
+ófrávíkjanlegt ákvæði 2. mgr. 2. gr. laga nr. 75/1997 um samningsveð. Þá sé það megin-
+regla í íslenskum rétti að öll réttindi yfir fasteign, hvernig sem til þeirra sé stofnað, séu
+um réttarvernd háð þinglýsingu, sbr. 1. mgr. 29. gr. þinglýsingalaga, en engum veð -
+samningi til samræmis við framangreint hafi verið þinglýst á umrædda fasteign.
+25. Þá kemur fram í málatilbúnaði stefnda að á fundi stefnanda og prókúruhafa stefnda í maí
+2023 hafi stefnandi lagt hart að stefnda að undirrita veðtryggingarbréf sem stefnandi hafi
+látið útbúa til tryggingar greiðslu á fjárskuldbindingum stefnda á grundvelli fyrrgreinds
+verksamnings þeirra. Hafi sú trygging átt að taka til lóðar stefnda að C og
+tryggingarfjárhæðin að vera 100.000.000 króna, auk dráttarvaxta og innheimtukostnaðar.
+Gefi þetta vísbendingu um hvernig stefnandi hafi túlkað ákvæði verksamningsins að því
+er varðar tryggingarráðstöfun fyrir samningsefndum. Þar að auki verði stefnandi að öðru
+leyti að bera hallann af óskýru orðalagi verksamningsins varðandi það hvort til veðréttar
+hafi stofnast með honum þar sem stefnandi hafi einhliða samið skilmála hans.
+26. Varakröfu sína um sýknu að svo stöddu af kröfum stefnanda byggir stefndi á því að
+efndatími þeirra sé ekki kominn, sbr. 2. mgr. 26. gr. laga nr. 91/1991. Samkvæmt grein
+2.2 í nefndum verksamningi hafi verktíminn átt að byrja þegar upphafsgreiðsla í formi
+
+6
+
+veðs myndi berast stefnanda. Slík upphafsgreiðsla hafi ekki verið innt af hendi og hafi
+stefnanda því verið óheimilt að hefja verkið nema með samþykki stefnda. Frestur til að
+hefja framleiðslu hafi miðast við staðfestingu stefnda sem falist hafi í greiðslu á upphafs-
+greiðslu eins og hún sé skilgreind í samningnum. Stefnandi hafi ekki leitað eftir slíkri
+staðfestingu sem hafi verið honum nauðsynleg til réttra efnda á samningsskuldbindingu
+sinni. Hafi stefnanda af þessum sökum ekki verið heimilt að hefja framleiðslu og þar með
+að gefa út þá reikninga sem málið varði.
+27. Þá sé til þess að líta að ekki hafi verið sa mið með skuldbindandi hætti um skilalýsingu
+og frágang einstakra verkliða. Sú verkáætlun sem kveðið sé á um í grein 6.2 í verk-
+samningnum sé ekki bindandi fyrir aðila, þar sem í greininni sé tekið fram að hún sé
+eingöngu til hliðsjónar.
+28. Stefnandi hafi hafið framleiðslu á forsteyptum veggeiningum án þess að upphafsgreiðsla
+í formi tryggingar lægi fyrir og án yfirferðar og staðfestingar stefnda á burðarþols - og
+einingateikningum, sem kveðið hafi verið á um í verksamningnum. Hafi stefnandi að
+þessu leyti ekki gætt að þeirri tillitsskyldu sinni sem hvíli á aðilum í gagnkvæmu samn -
+ingssambandi. Eitt meginafbrigði tillitsskyldunnar sé skylda til að veita upplýsingar sem
+sé til komin til að viðsemjandi geti staðreynt rétt sinn á grundvelli samnings. Stefnanda
+hafi borið að taka tillit til stefnda og afla sér staðfestingar á því, samhliða öflunar
+upphafsgreiðslu, að hefja mætti framleiðslu. Þessi skylda hvíli sérstaklega á stefnanda
+þar sem efni verksamningsins sé óskýrt að því er varði verkáætlun, verkþætti og skort  á
+skilalýsingu og frágangi einstakra verkliða. Þá hafi stefnanda einnig borið að afla
+samþykkis stefnda fyrir öllum burðarþols - og einingateikningum áður en framleiðsla
+hæfist, sbr. grein 4.5 í verksamningnum. Slíkt samþykki liggi ekki fyrir og því hafi
+stefnanda verið óheimilt að hefja framleiðslu.
+29. Jafnframt séu ekki uppfyllt skilyrði svo stefnda verði gert að greiða umkrafða skuld, þar
+sem stefnandi hafi ekki framleitt að fullu og afhent sökkla sem stefndi hafi greitt fyrir.
+Samkvæmt verksamningnum hafi stefndi átt að greiða samtals [7.414.111] krónur fyrir
+forsteypta sökkla. Stefndi hafi 31. október 2022, [30]. janúar 2023 og 1. febrúar 2023
+greitt samtals 9.059.662 krónur fyrir forsteypta sökkla og upp í kostnað við uppsetningu
+þeirra. Þessar framleiðsluvörur hafi stefnandi enn ekki afhent stefnda. Alls sé stefndi
+búinn að greiða 16.217.227 krónur til stefnanda  án þess að hafa fengið vörur afhentar í
+staðinn. Geti stefndi því í samræmi við 22. og 42. gr. laga nr. 50/2000 haldið eftir frekari
+
+7
+
+greiðslum vegna vanefnda stefnanda sem ekki hafi afhent vörur í samræmi við
+verksamninginn.
+30. Þá verði kröfur enn fremur að  stofnast með réttum hætti og í samræmi við eðlilega og
+sanngjarna framvindu verksins. Þannig segi í 2. kafla verksamningsins að reikninga eigi
+að gefa út í samræmi við framleiðslu eininga og í 3. kafla sé kveðið á um verkþætti og
+þeir tilgreindir þar í ákveðinni röð. Þá hafi átt að afhenda vörurnar á byggingarlóð stefnda
+í Hveragerði. Eðlilegast sé að framleiða undirstöðurnar og afhenda þær áður en farið sé
+í að framleiða veggeiningar fyrir fyrstu hæð, eins og verksamningurinn virðist bera með
+sér, og hafi stefndi ekkert með forsteyptar veggeiningar að gera þegar allar undirstöður
+vanti. Um ósamþykkta verkframvindu hafi verið að ræða og sá tími ókominn sem stefndi
+verði krafinn um efndir á kröfum stefnanda.
+31. Stefndi sé í rétti með að halda eftir greiðslum á reikningum þeim er mál þetta taki til, þar
+sem ekkert liggi fyrir um að vörurnar hafi verið afhentar í samræmi við verksamninginn,
+sbr. 22. og 42. gr. laga nr. 50/2000. Þar sem stefnandi hafi ekki sinnt þeirri skyldu sinni
+að afhenda vörurnar, sem hann byg gi á í stefnu að hafa látið stefnda sannanlega í té, sé
+ekki um að ræða vanefnd af hálfu stefnda. Hvíli sú meginskylda á stefnanda sem verktaka
+samkvæmt verksamningnum að skila verkinu í hendur stefnda, sem verkkaupa, á þeim
+tíma sem leiða megi í ljós með réttri túlkun samningsins. Þá hafi verið samið um að
+stefnandi afhenti vörurnar á byggingarlóð stefnda og teljist afhending þá fyrst hafa átt
+sér stað þegar stefndi hafi veitt hlutnum viðtöku, sbr. 7. gr. laga nr. 50/2000.
+32. Þá hafi skilmálar verksamningsins  verið samdir einhliða af stefnanda og beri því, í
+samræmi við almennar túlkunarreglur samningaréttar, að skýra óljós eða umdeilanleg
+ákvæði samningsins stefnanda í óhag.
+33. Þrautavarakröfu sína um að kröfur stefnanda verði lækkaðar byggir stefndi á því að í
+kröfugerð stefnanda hafi ekki verið tekið tillit til innborgana prókúruhafa stefnda þann
+30. janúar og 1. febrúar 2023, samtals að fjárhæð 8.382.210 krónur. Standi engin
+samningsbundin heimild til þess að stefnanda sé stætt á að halda þeirri fjárhæð eftir í
+formi tryggingarráðstöfunar. Þá beri jafnframt að lækka kröfufjárhæð stefnanda um þá
+kostnaðarliði í hinum umstefndu reikningum sem taki til magnaukningar á járni. Eigi sú
+fjárhæð með verðbótum í samræmi við grein 2.4 í verksamningi aðila að nema að minnsta
+kosti 2.515.396 krónum. Samtals beri því að lækka kröfur stefnanda um að minnsta kosti
+10.897.606 krónur.
+
+8
+
+34. Á grundvelli verksamningsins hafi stefnandi tekið að sér að hanna burðarþol fyrir þær
+forsteyptu einingar sem hann hugðist framleiða fyrir stefnda . Í því hafi meðal annars
+falist það verk stefnanda að ákvarða magntölur fyrir steypu og járn í einingarnar sem
+stefnandi hafi jafnframt hannað. Stefndi hafi treyst á þekkingu stefnanda á þessu sviði og
+óskað eftir því að stefnandi tæki að sér þessa þjónus tu sem búið sé að greiða fyrir. Öll
+nauðsynleg gögn hafi legið fyrir til að magntaka nákvæmlega allt það efni sem til þurfti
+og engar breytingar hafi verið gerðar á teikningum sem hafi getið valdið slíkum breyt -
+ingum á magntölum og verði. Þá hafi verið sam ið um að yfirferð og staðfesting stefnda
+á burðarþols- og einingateikningum þyrfti að liggja fyrir áður en framleiðsla hæfist. Hafi
+stefnandi talið nauðsynlegt að breyta samningsverðinu og laga að nýjum forsendum hafi
+honum borið að leita eftir samþykki stefnda en það hafi ekki verið gert.
+35. Í verksamningi aðila sé ekki að finna heimild stefnanda til að innheimta sérstaklega fyrir
+magnaukningu. Einungis segi í grein 2.6 að stefndi eigi að bera ábyrgð á umframkostnaði
+ef magnbreytingar eigi sér stað á einhver ju stigi hönnunar. Að öðru leyti eigi 5. kafli
+verksamningsins við, þar sem kveðið sé á um magnútreikninga og endanlegt verð. Sá
+kafli innihaldi á hinn bóginn að mestu staðlaða skilmála stefnanda í þeim tilvikum er
+hönnunarteikningar stafa frá verkkaupa se m sé ekki tilfellið hér. Einnig beri að túlka
+ákvæði 5. kafla samningsins út frá 4. kafla hans, þar sem í grein 4.5 sé staðfesting stefnda
+áskilin á öllum burðarþols- og einingateikningum. Þar sem engar magnbreytingar hafi átt
+sér stað á hönnunarstigi geti  stefnandi ekki án samþykkis stefnda krafist greiðslu á
+umframkostnaði, eins og hann geri kröfu um.
+36. Hyggist stefnandi byggja á því að stefndi eigi alfarið að bera ábyrgð á öllum umfram -
+kostnaði vegna magnaukningar byggi stefndi á því að samningsákvæðin séu óskuldbind-
+andi og andstætt góðri viðskiptavenju að bera þau fyrir sig, sbr. einkum greinar 2.6, 5.2,
+5.4 og 5.8 í verksamningnum og beri að víkja þeim ákvæðum til hliðar samkvæmt heim-
+ild í 36. gr. laga nr. 7/1936. Með hliðsjón af efni samningsins, stöðu  samningsaðila,
+atvikum við samningsgerð og atvik um sem síðar komu til sé ósanngjarnt af hálfu
+stefnanda að bera þau fyrir sig. Stefnandi hafi þekkt til allra forsendna og séð um hönnun
+og verði því að telja sanngjarnt með tilliti til skiptingar áhættu að hann beri ábyrgð á því
+ef útreikningar hans standast ekki. Telji stefndi óheiðarlegt af stefnanda að bera fyrir sig
+samningsákvæði vegna atvika sem hafi verið fyrir hendi þegar verksamningurinn hafi
+komið til vitundar hans og ætla megi að hann hafi haft vitneskju um, sbr. 33. gr. laga nr.
+7/1936.
+
+9
+
+37. Þá sé stefnanda ekki heimilt á grundvelli verksamningsins að breyta einhliða endurgjaldi
+sér í hag. Meginreglan sé sú að samþykki verkkaupa sé áskilið fyrir viðbótum og breyt -
+ingum á verki umfram hönnunargögn og magnskrá. Sönnunarbyrði um að breytingar hafi
+orðið á verkinu, sem leitt hafi til aukins kostnaðar, hvíli alfarið á stefnanda.
+38. Stefndi mótmælir enn fremur dráttarvaxtakröfu stefnanda. Telur stefndi að greiðslutími
+eigi ekki að miðast við fyrra tímamark en það að vörurnar hafi verið afhentar stefnda eða
+staðið honum til ráðstöfunar í samræmi við verksamninginn og vísar í því samban di til
+49. gr. laga nr. 50/2000. Að öðrum kosti eigi að reikna dráttarvexti frá og með þeim degi
+er dómsmál þetta hafi verið höfðað, sbr. 4. mgr. 5. gr. laga nr. 38/2001 um vexti og
+verðtryggingu.
+Niðurstaða
+39. Við munnlegan flutning málsins fyrir dómi kom u fram ábendingar af hálfu stefnda um
+að mögulega væru efni til að vísa máli þessu frá dómi án kröfu (ex officio) í heild eða að
+hluta. Annars vegar vegna þess að dómkrafa stefnanda væri ekki dómtæk sökum þess að
+í stefnu málsins sé því lýst að stefnandi byggi á því að stefnda sé skylt að greiða fyrir þær
+vörur og þá þjónustu sem stefnandi hafi sannanlega látið stefnda í té, að beiðni stefnda,
+en óumdeilt sé að stefnandi hafi aldrei afhent stefnda þær vörur sem þeir hafi samið um.
+Hins vegar hafi ekki verið gætt að reglum um samaðild að því er varðar kröfu stefnanda
+um staðfestingu á veðrétti í eigninni að A.
+40. Að mati dómsins er krafa stefnanda um greiðslu tilgreindra reikninga dómtæk eins og
+hún er sett fram í stefnu. Lítur dómurinn í þeim efnum til þess að mál saðilar gerðu með
+sér verksamning þar sem stefnandi sem verktaki tók að sér framleiðslu forsteyptra
+eininga, flutning þeirra á byggingarstað og reisingu þeirra þar, sem og enn fremur burðar-
+þols- og einingahönnun. Skyldu reikningar gefnir út tvisvar sinnum í mánuði í samræmi
+við framvindu á hönnun verksins, framleiðslu eininga og síðan samkvæmt verkfram -
+vindu. Þá verður samkvæmt því sem fram hefur komið í málinu að teljast óumdeilt að
+hinir umþrættu reikningar varði greiðslu fyrir framleiðslu stefnanda á fo rsteyptum
+einingum til húsbyggingar samkvæmt samningi aðila en ekki afhendingu eininganna.
+41. Að því er varðar kröfu stefnanda um staðfestingu á veðrétti í eign að A er til þess að líta
+að eigandi umræddrar fasteignar er B ehf. Til þess að því félagi verði ge rt að þola með
+dómi að staðfestur verði veðréttur í eign félagsins er óhjákvæmilegt að félagið eigi aðild
+að dómsmáli þar að lútandi. Hefði samkvæmt því verið rétt að stefna félaginu Behf. til
+samaðildar með stefnda samkvæmt 1. mgr. 18. gr. laga nr. 91/19 91 um meðferð
+
+10
+
+einkamála að því er varðar þann þátt málsins er lýtur að kröfu stefnanda um staðfestingu
+á veðrétti. Þar sem þess var ekki gætt verður því ekki hjá því komist að vísa þeim þætti
+málsins frá dómi án kröfu, sbr. 1. málslið 2. mgr. 18. gr. laga nr. 91/1991.
+42. Stefnandi byggir kröfu sína á hendur stefnda um greiðslu skuldar sem fyrr segir á fjórum
+reikningum sem gefnir voru út á tímabilinu 30. nóvember 2022 til 15. janúar 2023 vegna
+framleiðslu veggeininga á grundvelli fyrrnefnds verksamnings málsaðila.
+43. Stefndi krefst aðallega sýknu og byggir hann sýknukröfu sína á því að prókúruhafi hans
+hafi ekki haft nægjanlegt umboð til gerðar framangreinds verksamnings fyrir hönd
+stefnda. Vísar stefndi í því sambandi einkum til 2. mgr. 44. gr. laga nr. 138/1994 um
+einkahlutafélög þar sem kveðið er á um að framkvæmdastjóri annist daglegan rekstur
+félags og skuli í þeim efnum fara eftir þeirri stefnu og fyrirmælum sem félagsstjórn hafi
+gefið. Þar er einnig kveðið á um að hinn daglegi rekstur taki ekki til ráðstafan a sem séu
+óvenjulegar eða mikils háttar og að slíkar ráðstafanir geti framkvæmdastjóri aðeins gert
+samkvæmt sérstakri heimild frá félagsstjórn nema ekki sé unnt að bíða ákvarðana
+félagsstjórnar án verulegs óhagræðis fyrir starfsemi félagsins.
+44. Samkvæmt gögnum málsins er skráður tilgangur stefnda byggingar - og verktakastarf-
+semi hvers konar, kaup og sala fasteigna, rekstur og útleiga fasteigna og lánastarfsemi
+og annar skyldur rekstur. Í stjórn félagsins situr G en varamaður í stjórn er H. Ritar
+stjórnarmaður firma félagsins en prókúruhafi er D.
+45. Samkvæmt 25. gr. laga nr. 42/1903 um verslanaskrár, firmu og prókúruumboð hefur sá
+sem veitt hefur verið umboð, sem berum orðum er kallað prókúra, vald til fyrir umbjóð-
+anda sinn að annast allt það er snertir rekstur atvinnu umbjóðandans og rita firmað, en
+þó ekki að selja eða veðsetja fasteignir umbjóðanda síns nema hann hafi til þess beint
+umboð.
+46. Samningur sá sem málið varðar fól vissulega í sér mikils háttar ráðstafanir af hálfu
+stefnda en það eitt takmarkar ekki víðtækt umboð prókúruhafa. Að mati dómsins verður
+efni samningsins að teljast rúmast innan þess tilgangs sem starfsemi stefnda hefur verið
+mörkuð, samkvæmt því sem að framan greinir. Falla því þau viðskipti sem samningurinn
+varðar þar með undir þær heimildir  sem prókúruhafi stefnda hefur til að annast allt það
+er snertir rekstur atvinnu hans og rita firmað, sbr. framangreint ákvæði 25. gr. laga nr.
+42/1903 og til hliðsjónar dóma Hæstaréttar Íslands frá 12. febrúar 2009 í máli nr.
+202/2008 og frá 2. apríl 2012  í máli nr. 142/2012. Verður því ekki fallist á aðalkröfu
+stefnda um sýknu að því er varðar kröfur stefnanda um greiðslu skuldar.
+
+11
+
+47. Til vara gerir stefndi kröfu um sýknu að svo stöddu þar sem efndatími krafna stefnanda
+sé ekki kominn. Byggir stefndi í því sa mbandi á því að stefnanda hafi verið óheimilt að
+hefja framleiðslu á forsteyptum veggeiningum án þess að upphafsgreiðsla í formi
+tryggingar af hálfu stefnda lægi fyrir, sbr. grein 2.2 í verksamningi aðila og án yfirferðar
+og staðfestingar stefnda á burðarþ ols- og einingateikningum, sbr. grein 4.5  í nefndum
+samningi. Þar að auki hafi stefnandi ekki verið búinn að framleiða að fullu sökkla og
+afhenda þá til stefnda, sem hafi verið búinn að greiða fyrir sökklana. Stefndi sé búinn að
+greiða alls 16.217.227 krónur til stefnanda án þess að hafa fengið nokkrar vörur afhentar
+í staðinn. Hafi stefndi ekkert með forsteyptar veggeiningar að gera þegar hann vanti allar
+undirstöður, sem stefnandi hafi tekið að sér að gera, og hafi framkvæmdir stefnda á
+verkstað stöðvast vegna afhendingardráttar stefnanda.
+48. Við munnlegan flutning málsins var framangreindum málatilbúnaði stefnda hafnað af
+hálfu stefnanda.
+49. Eins og fram kemur í málsatvikakafla hér að framan gerðu málsaðilar með sér verksamn-
+ing í nóvember 2021 er laut að forsteyptum einingum, nánar tiltekið sökklum, samloku-
+veggjum, einföldum útveggjum og innveggjum, stigum og svölum, sem og botnplötu,
+reisingu eininga og flutning þeirra á verkstað. Skyldi stefndi greiða stefnanda alls
+334.474.721 krónu með virðisaukaskatti fyrir verkið en reikningar skyldu gefnir út í sam-
+ræmi við framvindu á hönnun verksins, framleiðslu eininga og síðan samkvæmt verk -
+framvindu, tvisvar í mánuði með tveggja vikna greiðslufresti. Þá var í grein 2.2 í samn -
+ingi aðila jafnframt kveðið á um að stef ndi skyldi leggja inn veð í eign að A upp á
+45.000.000 króna sem upphafgreiðslu en veðinu skyldi aflétt við skuldleysi í lok verks.
+Var umræddri veðsetningu ætlað að vera tryggingarráðstöfun til handa stefnanda.
+50. Óumdeilt er í málinu að stefndi hefur ekki l agt til veð í fasteign að A eins og um var
+samið í samningi aðila og þar tiltekið sem upphafsgreiðsla.
+51. Prókúruhafi stefnda lýsti því við skýrslugjöf fyrir dómi að hann hefði skilið samning
+aðila á þá leið að ekkert yrði framkvæmt af hálfu stefnanda meðan s tefndi væri ekki
+búinn að leggja fram umrædda tryggingu. Einnig gerði hann grein fyrir því að á fundum
+hans með starfsmönnum stefnanda hefði verið lagt hart að stefnda að leggja fram trygg-
+ingu en af hálfu stefnda hefði verið litið svo á að með greiðslu fy rir sökkla hefði á því
+stigi málsins ekki v erið þörf á að setja fram hina umsömdu tryggingu. Gæti stefnandi
+þess í stað vegna greiðslu frá stefnda framleitt sökklana án þess að trygging væri veitt.
+
+12
+
+52. Ekkert hefur komið fram í málinu sem styður þann málatilbú nað stefnda að honum hafi
+með greiðslum fyrir hluta verksins, t.a.m. fyrir framleiðslu sökkla, verið heimilt að veita
+ekki þá tryggingu sem um var samið í samningi aðila. Þótt í samningi aðila sé sú trygg -
+ingarráðstöfun sem þar var um samið tilgreind sem u pphafsgreiðslu er að mati dómsins
+ekki unnt að líta svo á að vanefnd stefnda í þá veru að veita ekki umsamið veð eigi að
+leiða til þess að stefnanda hafi verið óheimilt að efna sinn hluta samningsins og hefja
+framleiðslu forsteyptra eininga. Hefur enda ekk ert komið fram í þá veru að stefndi hafi
+óskað eftir því að stefnandi annað hvort hæfi ekki framleiðsluferli sitt eða eftir atvikum
+stöðvaði það af einhverjum sökum. Þess í stað liggur fyrir að af hálfu stefnda hafi verið
+gengið út frá því að stefnandi hæf i framleiðslu forsteyptra sökkuleininga án þess að
+umrædd trygging hefði verið sett fram.
+53. Í grein 4.5 í nefndum verksamningi aðila er tekið fram að ef samið sé um að verktaki
+útbúi burðarþols- og/eða einingateikningar skuli allar teikningar yfirfarnar og samþykkt-
+ar af verkkaupa og hönnunarstjóra byggingar eigi síðan er sjö vikum fyrir framleiðslu. Í
+sömu grein segir jafnframt að óski verkkaupi eftir breytingum eða lagfæringum á teikn -
+ingum eftir það tímamark skuli greitt sérstaklega fyrir þá hönnunarvinnu.  Samkvæmt
+gögnum málsins greiddi stefndi 31. janúar 2022 útgefna reikninga stefnanda fyrir
+burðarþols- og einingahönnun að fjárhæð 7.148.102 krónur, sem samrýmist verksamn -
+ingi aðila. Innti stefndi þannig af hendi greiðslu fyrir burðarþols - og einingahönnun um
+hálfu ári áður en framleiðsla veggeininga skyldi hefjast í lok júlí 2022 samkvæmt þeirri
+áætlun sem sett var fram til hliðsjónar í samningi aðila. Ekkert liggur fyrir um það í
+málinu hvenær umræddar teikningar lágu fyrir. Þá hefur ekkert komið fram í þá veru að
+stefndi hafi haft einhverjar athugasemdir við teikningarnar en á hinn bóginn liggur fyrir
+samkvæmt því sem þegar hefur verið rakið að stefndi var tilbúinn að taka við sökkul -
+einingum frá stefnda. Framangreint ákvæði samnings aðila um að verkkaup i skuli yfir-
+fara og samþykkja teikningar eigi síðar en sjö vikum fyrir framleiðslu en greiða sérstak-
+lega fyrir síðar framkomnar óskir um breytingar eða lagfæringar verður að mati dómsins
+ekki skilið á þann veg að verkkaupinn geti haft í hendi sér hvenær framleiðsluferli verk-
+takans hefjist með því einu að upplýsa ekkert um það um margra mánaða skeið, þ.m.t.
+marga mánuði fram yfir áætlaðan upphafstíma framleiðslu, hvort hann hafi einhverjar
+athugasemdir við teikningarnar og þá hverjar.
+54. Samkvæmt framangreindu telur dómurinn það ekki hafa staðið í vegi fyrir að stefnandi
+hæfi framleiðslu samkvæmt samningi aðila að stefndi hafi ekki veitt veðtryggingu þá
+
+13
+
+sem samið var um að hann skyldi veita og að stefndi hafi ekki veitt formlegt samþykki
+fyrir burðarþols- og einingateikningum.
+55. Kröfu sína um sýknu að svo stöddu byggir stefndi enn fremur á því að ekki séu uppfyllt
+skilyrði svo honum verði gert að greiða reikninga þá sem málið varðar, þar sem stefnandi
+hafi ekki framleitt að fullu og afhent sökkla sem stefndi sé búinn að greiða fyrir og sem
+séu undirstaða þess að stefndi hafi not fyrir þá forsteyptu veggi sem krafa stefnanda
+varðar.
+56. Óumdeilt er í málinu að stefndi hefur ekki fengið afhenta frá stefnanda forsteypta sökkla
+sem samið var um í verksamningi aðila og á það sama við um forsteypta veggi sem krafa
+stefnanda um greiðslu varðar. Á hinn bóginn er ágreiningur milli aðila um hvenær og að
+hve miklu leyti sökkuleiningarnar hafi verið framleiddir.
+57. Samkvæmt gögnum málsins gaf stefnandi út reikning 31. október 2022 a ð fjárhæð
+677.452 krónur sem stefndi greiddi 29. nóvember 2022. Varðar sá reikningur 24,18 metra
+af forsteyptum sökklum og aukajárni í þá en verksamningur aðila tekur til alls 496 metra
+af sökkuleiningum. Ekkert hefur komið fram sem gefur tilefni til að ætla annað en að sá
+reikningur hafi verið gefinn út í samræmi við verksamning aðila þar sem, eins og áður
+hefur verið rakið, var samið um að reikningar skyldu gefnir út í samræmi við framvindu
+á hönnu n verksins, framleiðslu eininga og síðan samkvæmt verkfram vindu, tvisvar
+sinnum í mánuði, með tveggja vikna greiðslufresti. Þykir samkvæmt því mega leggja til
+grundvallar að stefnandi hafi í það minnsta framleitt lítinn hluta af umsömdum
+sökkuleiningum í október 2022.
+58. Þá liggur fyrir minnisblað starfsmanns stefna nda, dags. 16. janúar 2023, sem lagt var
+fram af hálfu stefnda, þar sem verkstöðu þann dag er lýst með þeim hætti að búið sé að
+framleiða allar sökkuleiningar og svo gott sem allar veggeiningar fyrstu hæðar, auk þess
+sem burðarþolshönnun sé lokið. Eftir sé að framleiða loftaplötur, svalir, svalaveggi, stiga
+og súlur og hafi hvorki flutningur né reising á verkstað átt sér stað.
+59. Sá starfsmaður stefnanda sem ritaði minnisblaðið gaf skýrslu fyrir dómi og greindi hann
+frá því að búið væri að framleiða sökkla fyrir stefnda. Kvaðst hann vera nokkuð viss um
+að framleiðsla þeirra hefði hafist í október eða nóvember 2022 og alveg viss um að þeir
+hefðu verið framleiddir á undan veggeiningum.
+60. Prókúruhafi stefnda greindi á hinn bóginn frá því við skýrslugjöf fyrir dómi að það hefði
+komið honum spánskt fyrir sjónir að fá allt í einu upp úr þurru rukkun fyrir hliðum fyrstu
+
+14
+
+hæðar hússins því hann hafi verið búinn að panta og borga fyrir sökkla sem séu undir -
+staða undir hliðarnar án þess að nokkuð hefði hreyfst hjá stefnanda.  Þá bar vitnið F
+fasteignasali um það fyrir dóminum að hann hefði farið með prókúruhafa stefnda á fund
+hjá stefnanda þar sem upplýst hefði verið af hálfu stefnanda að hliðar hússins væru
+tilbúnar en ekki sökklarnir.
+61. Stefndi byggir á því sem fyrr segir að hann hafi verið búinn að greiða stefnanda fyrir
+sökklana án þess að hafa fengið þá afhenta. Nánar tiltekið hafi hann greitt alls 9.059.662
+krónur fyrir forsteypta sökkla og upp í kostnað við uppsetningu þeirra. Samkvæmt
+samningi aðila skyldi stefndi greiða  stefnanda 7.414.111 krónur fyrir forsteypta sökkla
+og 5.683.184 krónur fyrir uppsetningu þeirra og er þá ótalinn kostnaður vegna flutnings
+sökklanna á verkstað, sem og vísitöluhækkanir. Stefndi greiddi stefnanda, samkvæmt því
+sem gögn málsins bera með sér  og sem fyrr segir, 677.452 krónur 29. nóvember 2022
+fyrir forsteypta sökkla og aukajárn í þá. Þá bera gögn málsins enn fremur með sér að
+prókúruhafi stefnda hafi greitt tvær innborganir, sem hann kveður hafa verið greiðslur til
+stefnanda fyrir sökkla. Er þar um að ræða innborganir eftir útgáfu reikninga þeirra sem
+dómkrafa stefnanda byggir á, annars vegar 30. janúar 2023 að fjárhæð 7.000.000 króna
+og hins vegar 1. febrúar 2023 að fjárhæð 1.382.210 krónur. Reikninga eða aðrar forsend-
+ur að baki þeim greiðsl um er ekki að finna í gögnum málsins. Af hálfu stefnanda hefur
+engum mótmælum verið hreyft við þeim málatilbúnaði stefnda að innborganir þessar hafi
+verið greiðslur til hans.
+62. Að teknu tilliti til framangreindra upplýsinga og gagna er það mat dómsins að st efnda
+hafi ekki tekist að sýna fram á að framleiðsluferli stefnanda hafi verið í ósamræmi við
+verksamning aðila og að framleiðsla veggeininga hafi verið ótímabær er hún fór fram og
+því ekki kræf til greiðslu. Verður því ekki fallist á varakröfu stefnda um sýknu að svo
+stöddu.
+63. Til þrautavara byggir stefndi á því að lækka eigi kröfu stefnanda þannig að tekið verði
+tillit til innborgana af hans hálfu 30. janúar og 1. febrúar 2023 samtals að fjárhæð
+8.382.210 krónur og vegna magnaukningar á járni sem með verðbótum nemi að minnsta
+kosti 2.515.396 krónum.
+64. Stefndi hefur í málatilbúnaði sínum, sbr. efnisgrein 61, byggt á því að  framangreindar
+innborganir 30. janúar og 1. febrúar 2023 hafi verið greiddar vegna sökkla. Hefur stefndi
+hvergi að því vikið í málatilbúnaði sínum að nefndar innborganir varði veggeiningar. Á
+þeim forsendum þykja að mati dómsins engin efni til að lækka kröfu stefnanda byggða á
+
+15
+
+reikningum, sem allir varða veggeiningar, vegna innborgana stefnda 30. janúar og 1.
+febrúar 2023.
+65. Þá er í verksa mningi aðila tekið fram í grein 2.6 að ef magnbreytingar eigi sér stað á
+einhverju stigi hönnunar verksins beri verkkaupi alfarið ábyrgð á öllum umframkostnaði.
+Í 5. kafla samningsins er sérstaklega kveðið á um magnútreikning og endanlegt verð. Í
+grein 5.1 er tekið fram að magnútreikningar í samningnum miðist við fyrirliggjandi gögn
+og teikningar sem stafi frá verkkaupa. Þá segir í grein 5.2 að magntölur í samn ingnum
+séu áætlaðar og því uppfærist endanlegt verð til samræmis við endanlegar magntölur við
+framleiðslu, viðbótarjárnbendingu og annað sem ekki sé sérstaklega tilgreint og innifalið
+í áætluðu verði samkvæmt samning num og falli undir verksvið verktaka. Þá er í grein
+5.4 tekið fram að magn við framleiðslu miðist við endanlegar teikningar eða þær
+upplýsingar sem liggi fyrir frá verkkaupa. Verði magnbreytingar gildi gefin einingaverð
+og breytist samningsupphæð til samræmis við það. Í grein 5.8 er síðan tekið fram að
+innheimt sé sérstaklega ef járnamagn fer fyrir áætlaðan kílófjölda á hvern fermetr a í
+tilboði samkvæmt verðskrá.
+66. Fyrir liggur að burðarþols - og einingahönnun hafði ekki farið fram er verksamningur
+aðila var gerður og var þess háttar hönnun hluti af samningi þeirra. Að því gættu og með
+vísan til framangreindra samningsákvæða þykja ekki efni ti l að lækka kröfu stefnanda
+um þann hluta reikninga er varðar aukajárn.
+67. Að öllu framangreindu virtu fellst dómurinn hvorki á sýknukröfur stefnda né kröfur hans
+um lækkun á kröfu stefnanda. Verður því fallist á kröfur stefnanda um að stefnda verði
+gert að greiða honum reikninga þá sem kröfugerð stefnanda byggir á.
+68. Af hálfu stefnda hefur dráttarvaxtakröfu stefn anda verið mótmælt. Byggir stefndi í því
+sambandi á því að greiðslutíminn skuli ekki miðast við fyrra tímamark en það að vörurnar
+hafi verið afhentar honum eða staðið honum til ráðstöfunar í samræmi við verksamning
+aðila. Vísar stefndi í þessu sambandi til 49. gr. laga um lausafjárkaup nr. 50/2000.
+69. Málsaðilar gerðu með sér verksamning þar sem ekki aðeins var samið um að stefndi
+keypti af stefnanda vörur h eldur tók stefnandi samkvæmt samningi aðila að sér að gera
+burðarþols- og einingahönnun, framleiða forsteyptar einingar til húsbyggingar, flytja þær
+á byggingarstað og vinna þar að reisingu eininganna. Samkvæmt samningi eru verð
+miðuð við einstaka verkliði og þar er í grein 2.3 kveðið á um að reikningar verði gefnir
+út í samræmi við framvindu á hönnun verksins, framleiðslu eininga og síðan samkvæmt
+verkframvindu, tvisvar sinnum í mánuði, með tveggja vikna greiðslufresti.
+
+16
+
+70. Að mati dómsins hefur ekk i verið sýn t fram á að efni séu til að ætla annað en að
+reikningar þeir sem krafa stefnanda byggir á hafi verið gefnir út í samræmi við framan -
+greint samning sákvæði aðila. Verður því fallist á dráttarvaxtakröfu stefnanda, sbr. 1.
+mgr. 5. gr. laga nr. 38/2001, eins og nánar greinir í dómsorði.
+71. Í ljósi niðurstöðu dómsins og að teknu tilliti til 3. mgr. 130. gr. laga nr. 91/1991 um
+meðferð einkamála þykir rétt að málskostnaður milli aðila falli niður.
+72. Davíð Blöndal Þorgeirsson lögmaður flutti málið fyrir stefnanda og Eiríkur Gunnsteins-
+son lögmaður fyrir stefnda.
+73. Stefanía G. Sæmundsdóttir héraðsdómari kveður upp dóm þennan.
+
+Dómsorð:
+Vísað er frá dómi þeim hluta málsins sem varðar kröfu stefnanda um staðfestingu á
+veðrétti í eigninni A í Reykjavík, fastanúmer […].
+Stefndi, Hverarbyggð ehf., greiði stefnanda , Steypustöðinni ehf., 52.700.592 krónur
+ásamt dráttarvöxtum samkvæmt 1. mgr. 6. gr. laga um vexti og verðtryggingu nr.
+38/2001 af 7.933.912 krónum frá 30. nóvember 2022 til 15. desember 2022, af
+40.570.641 krónu frá 15.  desember 2022 til 31. desember 2022, af 46.354.452 krónum
+frá 31. desember 2022 til 15. janúar 2023 og af 52.700.592 krónum frá 15. janúar 2023
+til greiðsludags.
+Málskostnaður milli aðila fellur niður.
