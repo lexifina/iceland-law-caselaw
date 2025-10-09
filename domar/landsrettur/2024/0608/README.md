@@ -1,0 +1,7 @@
+Mál nr. 608/2024, Landsréttur, dómur 2025-10-09.
+
+Efnisorð: Kjarasamningur, Stjórnsýsla, Stjórnvaldsákvörðun
+
+Reifun: A krafðist þess að ógilt yrði ákvörðun ríkislögmanns um að  hafna bótaskyldu Í, á grundvelli kjarasamningsákvæðis um bótaábyrgð, vegna  líkamstjóns sem A varð fyrir í starfi sínu en til vara að bótaskylda Í yrði  viðurkennd. Í dómi Landsréttar var rakið að embætti ríkislögmanns hefði  tilkynnt ákvörðunina í umboði fjármála- og efnahagsráðuneytisins, samkvæmt ákvæðum  laga um ríkislögmann og umræddum kjarasamningi. Hefði bótakröfunni verið synjað  á grundvelli reglna vinnuréttar en ekki stjórnsýsluréttar og eftir fyrirmælum  ráðuneytisins. Gæti bréf ríkislögmanns því ekki talist stjórnvaldsákvörðun í  skilningi stjórnsýslulaga. Um varakröfu A kom fram að þegar deilt sé um túlkun  kjarasamningsákvæða sem aðilar vinnumarkaðarins hafa samið um liggi beinast við  að skýra ákvæðin samkvæmt orðanna hljóðan. Þá væri í málinu ekkert fram komið  um að C hafi, þegar hann olli A líkamstjóni, borið enga eða takmarkaða bóta-  eða refsiábyrgð. Hefði A ekki fært sönnur að því að skilyrði bótaskyldu samkvæmt  ákvæðinu væru uppfyllt. Þá yrði að líta til þess að C hefði með dómi Héraðsdóms  verið gert að sæta fullri refsi- og bótaábyrgð vegna árásarinnar á A. Loks var  ekki fallist á að skilyrði bótaskyldu væri uppfyllt þar sem C hefði síðar verið  dæmdur til fangelsisrefsingar. Var hinn áfrýjaði dómur staðfestur um sýknu Í af  kröfum A.
+
+Heimild: https://island.is/domar/g-7c1f6838-9a58-491e-85b1-d12d8eb47997
