@@ -4,272 +4,6 @@ C hf. og TM tryggingum hf. (enginn)
 
 LANDSRÉTTUR
 
-Dómur fimmtudaginn 17. september 2026.
-
-Mál nr. 241/2025:
-
-A og
-
-B
-
-(Arnar V. Arnarsson lögmaður)
-
-gegn
-
-C hf. og
-
-TM tryggingum hf.
-
-(enginn)
-
-Lykilorð
-
-Skaðamótamál. Miskabætur. Sönnun.
-
-Útdráttur
-
-A og B höfðuðu mál gegn C hf. og T hf. til heimtu miskabóta vegna andláts sonar
-
-þeirra D. Með dómi Landsréttar var staðfest sú niðurstaða héraðsdóms að leggja yrði
-
-til grundvallar að D hafði drukknað eftir að hafa fallið fyrir borð af netabátnum E
-
-þegar samkvæmt gögnum málsins slokknaði skyndilega á síma hans líkt og hann hefði
-
-lent í vatni. Engin vitni hafi verið af falli D í sjóinn og var því með öllu óvíst hvað olli
-
-hinum hryggilega atburði. A og B byggðu málsókn sína á 2. mgr. 26. gr.
-
-skaðabótalaga, en sönnunarbyrðina fyrir því að slys það sem olli dauða D væri að
-
-rekja til saknæmrar háttsemi, sem C hf. bæri ábyrgð á, hvíldi á A og B. Í dómi
-
-Landsréttar var rakið hvernig sú sönnun hefði ekki tekist og var því staðfest
-
-niðurstaða héraðsdóms um að sýkna C hf. og T af kröfum A og B.
-
-Dómur Landsréttar
-
-Mál þetta dæma landsréttardómararnir Kjartan Bjarni Björgvinsson, Kristbjörg
-
-Stephensen og Kristinn Halldórsson.
-
-Málsmeðferð og dómkröfur aðila
-
-1
-
-Áfrýjandi skaut málinu til Landsréttar 27. mars 2025. Áfrýjað er dómi Héraðsdóms
-
-Reykjavíkur 28. febrúar 2025 í málinu nr. E-[…]/2024.
-
-2
-
-Áfrýjendur krefjast hvort um sig að stefndu verði sameiginlega dæmdir til að greiða
-
-þeim skaðabætur að fjárhæð 15.000.000 króna með 4,5% vöxtum af þeirri fjárhæð frá
-
-18. maí 2020 til þess dags sem mál þetta telst höfðað en með dráttarvöxtum samkvæmt
-
-1. mgr. 6. gr. laga nr. 38/2001 um vexti og verðtryggingu af sömu fjárhæð frá þeim
-
-degi til greiðsludags. Þá krefjast áfrýjendur málskostnaðar í héraði og fyrir Landsrétti.
-
-2
-
-3
-
-Stefndu hafa ekki látið málið til sín taka fyrir Landsrétti. Samkvæmt 3. mgr. 158. gr.
-
-laga nr. 91/1991 um meðferð einkamála ber að líta svo á að þeir krefjist staðfestingar
-
-héraðsdóms.
-
-4
-
-Málið var áður dæmt í Landsrétti 9. október 2025 en með dómi Hæstaréttar 4. mars
-
-2026 í máli nr. 65/2025 var dómurinn ómerktur og málinu vísað aftur til Landsréttar
-
-til munnlegs málflutnings og dómsálagningar að nýju.
-
-5
-
-Við munnlegan flutning málsins fyrir Landsrétti reifaði lögmaður áfrýjenda þær
-
-málsástæður og lagarök sem áfrýjendur byggja mál sitt á.
-
-Niðurstaða
-
-6
-
-Málsatvik og málsástæður aðila, sem og skýrslur vitna í héraði, eru ítarlega raktar í
-
-hinum áfrýjaða dómi. Eins og þar kemur fram höfðuðu áfrýjendur mál þetta á hendur
-
-stefndu til heimtu miskabóta vegna andláts sonar þeirra, D, 18. maí 2020.
-
-7
-
-Staðfest er sú niðurstaða héraðsdóms að leggja verði til grundvallar að sonur áfrýjenda
-
-hafi drukknað eftir að hafa fallið fyrir borð af netabátnum E 18. maí 2020, að öllum
-
-líkindum klukkan 7.44 um morguninn þegar samkvæmt gögnum málsins slökknaði
-
-skyndilega á síma hans líkt og hann hefði lent í vatni.
-
-8
-
-Svo sem rakið er í hinum áfrýjaða dómi voru engin vitni að falli sonar áfrýjenda í
-
-sjóinn og er með öllu óvíst hvað olli hinum hryggilega atburði. Áfrýjendur byggja
-
-málsókn sína á 2. mgr. 26. gr. skaðabótalaga nr. 50/1993 sem kveður á um að gera
-
-megi þeim, sem af ásetningi eða stórfelldu gáleysi veldur dauða annars manns, að
-
-greiða maka, börnum eða foreldrum miskabætur. Sönnunarbyrðin fyrir því að slys það
-
-er olli dauða sonar áfrýjenda sé að rekja til saknæmrar háttsemi, sem stefndi C hf. beri
-
-ábyrgð á, hvílir á áfrýjendum.
-
-9
-
-Er slysið varð hafði sonur áfrýjenda verið lögskráður á E í 13 daga. Samkvæmt 2.
-
-mgr. 5. gr. reglugerðar nr. 817/2010 um lögskráningu sjómanna kemur skylda til
-
-skráningar á öryggisfræðslunámskeið, hjá öðrum en skipverjum á farþega- og
-
-flutningaskipum, ekki til fyrr en skipverji hefur verið lögskráður í 180 daga. Tekið er
-
-undir með hinum áfrýjaða dómi um að framangreint undanþáguákvæði frá almennu
-
-banni við að ráða mann til starfa á íslenskt skip eða lögskrá nema hann hafi hlotið
-
-öryggisfræðslu
-
-hjá
-
-Slysavarnaskóla
-
-sjómanna
-
-eða
-
-öðrum
-
-viðurkenndum
-
-þjálfunaraðila hafi haft lagastoð í 7. gr. þágildandi laga nr. 35/2010 um lögskráningu
-
-sjómanna, sbr. 3. tölulið 3. mgr. 5. gr. sömu laga.
-
-10 Af því leiðir að stefnda C hf. var ekki skylt að senda son áfrýjenda á
-
-öryggisfræðslunámskeið áður en hann var ráðinn til starfa. Þá verður jafnframt með
-
-vísan til forsendna hins áfrýjaða dóms staðfest sú niðurstaða að áfrýjendur hafi ekki
-
-sýnt fram á að þeim leiðbeiningum um framkvæmd starfa sem hann skyldi sinna um
-
-borð og kynningu á öryggismálum og -búnaði, sbr. 1. mgr. 8. gr. sjómannalaga nr.
-
-35/1985, sem sonur áfrýjenda þó hlaut samkvæmt framburði skipstjóra og stýrimanns
-
-3
-
-við aðalmeðferð málsins í héraði, hafi verið svo ábótavant að falið hafi í sér verulega
-
-vanrækslu af þeirra hálfu þannig að telja megi til stórkostlegs gáleysis í skilningi 2.
-
-mgr. 26. gr. skaðabótalaga, en ekkert er fram komið í málinu sem dregið getur úr gildi
-
-framburðar þeirra, sbr. 59. gr. laga nr. 91/1991. Þá verður ekki séð að sú staðreynd að
-
-ekki hafi verið haldnar björgunar- og eldvarnaræfingar um borð í bátnum þann tíma
-
-sem sonur áfrýjenda var þar við störf hafi þýðingu eins og málsatvikum er háttað. Er
-
-þá til þess að líta að engin vitni voru að því hvernig slysið bar að höndum og því
-
-ósannað að skortur á öryggisfræðslu hafi átt þátt í andláti sonar áfrýjenda. Að sama
-
-skapi verður ekki séð að ætlaður hönnunargalli á skipinu hafi þýðingu eins og atvikum
-
-er háttað í málinu.
-
-11 Með vísan til forsendna hins áfrýjaða dóms verður staðfest sú niðurstaða að af
-
-ákvæðum siglingalaga, sjómannalaga og laga um lögskráningu verði ekki leidd sú
-
-skylda skipstjóra að hafa hverju sinni eftirlit með öllum ferðum skipverja. Þá verður
-
-eins og atvikum máls háttar og nánar er rakið í hinum áfrýjaða dómi staðfest sú
-
-niðurstaða að það verði ekki metið skipstjóra og öðrum starfsmönnum stefnda C hf.
-
-til stórkostlegs gáleysis að þeir hafi ekki uppgötvað fyrr að sonur áfrýjenda, sem var
-
-á frívakt, var ekki um borð er báturinn kom í land eða að þeir hafi ekki tilkynnt um
-
-það fyrr en gert var. Er tekið undir með hinum áfrýjaða dómi að jafnvel þótt skipverjar
-
-hefðu áttað sig á því strax klukkan 10:30 um morguninn að sonur áfrýjenda kynni að
-
-hafa fallið fyrir borð verði að telja ósennilegt að það hefði skipt sköpum. Breyta ný
-
-gögn er áfrýjendur hafa lagt fyrir Landsrétt ekki því mati.
-
-12 Svo sem rakið er í hinum áfrýjaða dómi báru bæði F lögreglufulltrúi og skipstjóri E,
-
-G, að þeir hefðu gert rannsóknarnefnd samgönguslysa viðvart um sjóslysið, sbr. lög
-
-nr. 18/2013 um rannsókn samgönguslysa. Þá hafa áfrýjendur lagt fyrir Landsrétt afrit
-
-af tölvupóstsamskiptum lögmanns þeirra við rannsóknarstjóra siglingasviðs
-
-rannsóknarnefndar samgönguslysa þar sem fram kemur að rannsóknarnefndin hafi
-
-óskað eftir upplýsingum um atvikið 19. maí 2020 klukkan 11.57, eða daginn eftir að
-
-slysið varð, og að svar hafi borist frá „LHG“, sem mun vera Landhelgisgæslan, sama
-
-dag. Í kjölfarið hafi „á grundvelli fyrirliggjandi gagna“ verið ákveðið að ekki væri
-
-tilefni til rannsóknar. Samkvæmt framansögðu verður talið að rannsóknarnefnd
-
-samgönguslysa hafi fengið tilkynningu um sjóslysið án ástæðulauss dráttar í skilningi
-
-16. gr. laga nr. 18/2013 og hefur þá ekki þýðingu fyrir niðurstöðu málsins hvort sú
-
-tilkynning barst frá lögreglu eða stefnda C hf. Þá verður ekki fallist á að ábyrgð verði
-
-felld á stefnda C hf. fyrir að hafa ekki gengið eftir því við nefndina að rannsaka slysið
-
-en ekkert bendir til að slík rannsókn hefði upplýst frekar hvaða atvik urðu til þess að
-
-sonur áfrýjenda fór í sjóinn með þeim afleiðingum að hann lést. Getur eins og hér
-
-háttar til það ekki orðið til þess að sönnunarbyrði í málinu verði snúið við.
-
-13 Samkvæmt öllu framansögðu og heildstæðu mati á atvikum öllum verður hinn
-
-áfrýjaði dómur staðfestur.
-
-14 Rétt þykir að málskostnaður fyrir Landsrétti falli niður.
-
-4
-
-Dómsorð:
-
-Hinn áfrýjaði dómur skal vera óraskaður.
-
-Málskostnaður fyrir Landsrétti fellur niður.
-
-LANDSRÉTTUR
-
 Dómur fimmtudaginn 9. október 2025.
 
 Mál nr. 241/2025:
@@ -328,8 +62,6 @@ Málsmeðferð og dómkröfur aðila
 
 Reykjavíkur 28. febrúar 2025 í málinu nr. E-[…]/2024.
 
-5
-
 2
 
 Áfrýjendur krefjast hvort um sig að stefndu verði sameiginlega dæmdir til að greiða
@@ -341,6 +73,8 @@ Reykjavíkur 28. febrúar 2025 í málinu nr. E-[…]/2024.
 1. mgr. 6. gr. laga nr. 38/2001 um vexti og verðtryggingu af sömu fjárhæð frá þeim
 
 degi til greiðsludags. Þá krefjast áfrýjendur málskostnaðar í héraði og fyrir Landsrétti.
+
+2
 
 3
 
@@ -376,7 +110,7 @@ stefndu til heimtu miskabóta vegna andláts sonar þeirra, D, 18. maí 2020.
 
 Staðfest er sú niðurstaða héraðsdóms að leggja verði til grundvallar að sonur áfrýjenda
 
-hafi drukknað eftir að hafa fallið fyrir borð af netabátnum E 18. maí 2020, að öllum
+hafi drukknað eftir að hafa fallið fyrir borð af netabátnum E18. maí 2020, að öllum
 
 líkindum klukkan 7.44 um morguninn þegar samkvæmt gögnum málsins slökknaði
 
@@ -422,8 +156,6 @@ Slysavarnaskóla sjómanna eða öðrum viðurkenndum þjálfunaraðila hafi haf
 
 vísan til forsendna hins áfrýjaða dóms staðfest sú niðurstaða að áfrýjendur hafi ekki
 
-6
-
 sýnt fram á að þeim leiðbeiningum um framkvæmd starfa sem hann skyldi sinna um
 
 borð og kynningu á öryggismálum og -búnaði, sbr. 1. mgr. 8. gr. sjómannalaga nr.
@@ -433,6 +165,8 @@ borð og kynningu á öryggismálum og -búnaði, sbr. 1. mgr. 8. gr. sjómannal
 við aðalmeðferð málsins í héraði, hafi verið svo ábótavant að falið hafi í sér verulega
 
 vanrækslu af þeirra hálfu þannig að telja megi til stórkostlegs gáleysis í skilningi 2.
+
+3
 
 mgr. 26. gr. skaðabótalaga. Þá verður ekki séð að sú staðreynd að ekki hafi verið
 
@@ -502,9 +236,9 @@ Dómsorð:
 
 Hinn áfrýjaði dómur skal vera óraskaður.
 
-7
-
 Málskostnaður fyrir Landsrétti fellur niður.
+
+4
 
 Dómur Héraðsdóms Reykjavíkur 28. febrúar 2025
 
@@ -598,11 +332,11 @@ ekki þá þegar verið tilkynnt til Rannsóknarnefndar samgönguslysa (RNSA). V
 
 að það verklag sem hér um ræðir teljist þó vera í samræmi við hefðbundna verkferla þar sem almennt
 
-8
-
 sé hringt í Vaktstöð siglinga og auk þess stundum einnig í Landhelgisgæsluna, en þaðan fari mál af
 
 þessum toga síðan svo eftir atvikum áfram til RNSA.
+
+5
 
 Stefnendur vísa til þess að þegar atvikið hafi átt sér stað hafi D verið að starfa sinn þrettánda dag
 
@@ -696,11 +430,11 @@ hálfu stefnda er hins vegar vísað til þess að stefnendum hafi þó verið a
 
 en önnur ekki verið fyrir hendi. Þannig séu viss gögn, t.a.m. upplýsingar um fræðslu er D hafi hlotið,
 
-9
-
 er ómögulegt sé nú að veita þar sem laust fyrir áramót 2021–2022 hafi kviknað í E og dagbók skipstjóra
 
 þá brunnið með skipinu.
+
+6
 
 Þann 15. júní 2021 var af hálfu stefnenda gerð krafa um viðurkenningu stefnda TM trygginga hf.
 
@@ -796,9 +530,9 @@ Hvor stefnandi um sig hafi uppi sjálfstæða og aðskilda kröfu um að stefndu
 
 greiða sér miskabætur in solidum. En samkvæmt 1. mgr. 19. gr. laga nr. 91/1991 sé fleiri en einum
 
-10
-
 heimilt að sækja mál í félagi ef dómkröfur þeirra eigi rætur að rekja til sama atviks, aðstöðu eða
+
+7
 
 löggernings. Með sömu skilyrðum megi sækja fleiri en einn í sama máli. Nægilegt sé að eitt af þeim
 
@@ -898,9 +632,9 @@ apríl 2021, og að sögn lögreglu þá borið með sér skýr ummerki um að h
 
 yfir vafa hafið að D hafi fallið útbyrðis af E 18. maí 2020, á sama tíma og hann hafi verið þar við störf
 
-11
-
 sín hjá C hf. Þegar krafist hafi verið viðurkenningar á bótaskyldu í slysatryggingu sjómanna og
+
+8
 
 ábyrgðartryggingu hjá stefnda TM tryggingum hf. hafi bótaskylda verið samþykkt í slysatryggingu sjó-
 
@@ -1000,7 +734,7 @@ samkvæmt því að leggja til grundvallar að skipstjóri E sem stefndi C hf. b
 
 sjálfur, hafi hér sýnt af sér stórkostlegt gáleysi og sonur stefnenda því verið óundirbúinn gagnvart þeirri
 
-12
+9
 
 hættu sem starfinu hafi fylgt. Hafi það falið í sér saknæma og ólögmæta háttsemi sem leitt hafi til tjóns
 
@@ -1102,7 +836,7 @@ að fyrirbyggja slys og til að takmarka umfang tjóns þegar þau eigi sér sta
 
 skýrt brot á skyldum stefnda C hf. samkvæmt ráðningarsamningi og sjómannalögum og hafi félagið og
 
-13
+10
 
 skipstjóri þess þannig brugðist skyldum sínum, þ.m.t. til að tryggja öryggi og heilsu áhafnar sinnar,
 
@@ -1204,7 +938,7 @@ með því að fylgjast með því hvort allir skipverjar skili sér frá borði
 
 skipstjóri þar með ekki tryggt sönnun fyrir því hverjir væru réttilega um borð hverju sinni eða að
 
-14
+11
 
 siglingatími skipverjans væri rétt skráður. Leiði af brot á skráðri hátternisreglu og saknæma og
 
@@ -1306,7 +1040,7 @@ sjálfstæða tjónsorsök sem feli ein og sér í sér bótaskyldu. Hafi rík s
 
 tilkynna um slysið í allra seinasta lagi um leið og grunur hafi verið um að D hefði ekki skilað sér í land.
 
-15
+12
 
 Hver og ein ofangreind ástæða feli í sér saknæma og ólögmæta háttsemi og vanrækslu sem falli
 
@@ -1406,7 +1140,7 @@ atvika er honum verði ekki um kennt og falli undir ábyrgð og sök skipstjóra
 
 og C hf.
 
-16
+13
 
 Líkt og fram komi í skýrslu lögreglu sé ekki vitað með hvaða hætti nákvæmlega það hafi atvikast
 
@@ -1506,7 +1240,7 @@ sé ástæðan fyrir allri reglusetningu um öryggis- og nýliðafræðslu, sem 
 
 ábyrgðar skipstjóra og útgerðarmanns á áhöfn.
 
-17
+14
 
 Að öllu framangreindu virtu árétti stefnendur að andlát sonar þeirra, og þ.a.l. tjón þeirra, heyri
 
@@ -1606,7 +1340,7 @@ kveði á um almenna stjórn skipstjóra á meðan á siglingu standi, þ.m.t. s
 
 sem byggt sé á að feli m.a. í sér skyldu til þess að skrá skipverja úr skiprúmi þegar viðveru ljúki, en
 
-18
+15
 
 skipstjórinn hafi ekki kannað viðveru D samstundis þegar skipið hafi lagst í höfn um kl. 8 morguninn
 
@@ -1706,7 +1440,7 @@ tjón stefnenda. Ljóst sé að leit hafi hafist án tafar en hún ekki borið �
 
 um hvort leit hefði borið árangur hefði hún hafist þá fyrr um morguninn. Þá sé ítrekað að stefndu
 
-19
+16
 
 mótmæli því að skipstjóri beri skyldu til þess að skrá skipverja úr skiprúmi í hvert sinn þegar viðveru
 
@@ -1806,7 +1540,7 @@ daga á sjó við störf á bátnum þegar atburðurinn á sér stað. Var D þa
 
 180 daga undanþágu frá því að þurfa að sækja öryggisfræðslunámskeið, sbr. 3. tl. 3. mgr. 5. gr., sbr. 7.
 
-20
+17
 
 gr., þágildandi laga um lögskráningu sjómanna nr. 35/2010, sbr. og 5. gr. reglugerðar nr. 817/2010.
 
@@ -1906,7 +1640,7 @@ skipstjórans að hafa samband fyrr við lögreglu, þegar gleggri vísbendingar
 
 um að D væri þá a.m.k. vísast hvergi að finna í bænum […]. En þá virtust menn þó fremur hafa gert
 
-21
+18
 
 ráð fyrir að D hefði mögulega ákveðið að fara til Reykjavíkur, sbr. vitnisburð J fyrir dómi um það að
 
@@ -2006,7 +1740,7 @@ hinnar ætluðu vanrækslu, sem stefnendur byggja hér á, og þess sorglega atv
 
 hvað svo sem líður hér öllum tilgátum þá virðist kjarni málsins sá að enginn veit með nokkurri vissu
 
-22
+19
 
 hvernig eða þá hvers vegna það gerðist að D féll fyrir borð í […] 18. maí 2020 og lést í sjó í kjölfar
 
