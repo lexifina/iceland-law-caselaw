@@ -1,0 +1,7 @@
+Mál nr. 665/2024, Landsréttur, dómur 2025-10-09.
+
+Efnisorð: Dráttur á máli, Miskabætur, Neyðarvörn, Ómerkingarkröfu hafnað, Sérstaklega hættuleg líkamsárás, Skilorð
+
+Reifun: Með ákæru 5. janúar  2023 höfðaði héraðssaksóknari mál á hendur Á og X. Í 1. lið hennar var X gefin  að sök líkamsárás samkvæmt 1. mgr. 217. gr. almennra hegningarlaga nr. 19/1940  með því að hafa veist með ofbeldi að Á og ítrekað slegið hann í höfuð og bringu  með nánar tilgreindum afleiðingum. Með 2. lið ákærunnar var Á sóttur til saka  fyrir sérstaklega hættulega líkamsárás samkvæmt 2. mgr. 218. gr. almennra  hegningarlaga með því að hafa í kjölfar þess að X veittist að Á með  framangreindum hætti tekið upp steypuklump og slegið X ítrekað í höfuðið með  tilgreindum afleiðingum. Í héraði var þáttur Á skilinn frá þætti X á grundvelli  2. mgr. 169. gr. laga nr. 88/2008 um meðferð sakamála. Með dómi Landsréttar var  Á sakfelldur fyrir sérstaklega hættulega líkamsárás en ekki var fallist á að  verkið hefði verið unnið í neyðarvörn. Við ákvörðun refsingar var litið til 3.  mgr. 218. gr. c almennra hegningarlaga og að nokkur dráttur hefði orðið á  meðferð málsins fyrir dómi sem Á yrði ekki um kennt. Var refsing hans ákveðin fangelsi  í fimm mánuði sem bundin var skilorði til tveggja ára. Þá var staðfest ákvæði  héraðsdóms um einkaréttarkröfu X þannig að Á var gert að greiða X 400.000  krónur í miskabætur.
+
+Heimild: https://island.is/domar/g-d9743842-b5e6-4352-829d-1a07462660e4
