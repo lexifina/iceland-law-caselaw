@@ -1,0 +1,7 @@
+Mál nr. 331/2024, Landsréttur, dómur 2025-10-09.
+
+Efnisorð: Aðild, Gjaldþrotaskipti, Greiðsla, Reikningur, Riftun, Þrotabú
+
+Reifun: Y ehf. höfðaði mál á  hendur G-2 ehf. og GF-4 ehf. til hagsbóta fyrir þrotabú VRG ehf. samkvæmt 1.  mgr. 130. gr. laga nr. 21/1991 um gjaldþrotaskipti o.fl. Krafðist Y ehf. þess  aðallega að G-2 ehf. og GF-4 ehf. yrði óskipt gert að greiða þrotabúinu skuld að  fjárhæð 557.770 evrur ásamt nánar tilgreindum dráttarvöxtum. Var aðalkrafa Y  ehf. reist á því að G-2 ehf. og GF-4 ehf. hefðu, sem eigendur lóða og kaupendur  á stálgrindarhúsum á lóð að Gylfaflöt 2-4, skuldbundið sig til að inna af hendi  greiðslur til VRG ehf., í samræmi við reikninga sem Y ehf. og Yabimo Services  Sp. Z o.o. Sp. K gáfu út á grundvelli samninga frá apríl 2018. Í dómi  Landsréttar var talið að G-2 ehf. og GF-4 ehf. hefðu í reynd skuldbundið sig  til að inna af hendi greiðslur til VRG ehf. vegna reikninga sem Y ehf. og  Yabimo Services gáfu út á grundvelli fyrrgreindra samninga. Var það niðurstaða  Landsréttar að Y ehf. ætti rétt á greiðslum úr hendi G-2 ehf. og GF-4 ehf.  vegna reikninganna en umkrafin fjárhæð var lækkuð, meðal annars með hliðsjón af  matsgerð sem lá fyrir í málinu. Var G-2 ehf. og GF-4 ehf. óskipt gert að greiða  þrotabúi VRG ehf. 434.157 evrur en kröfu Y ehf. um dráttarvexti var vísað frá  héraðsdómi þar sem það skorti á reifun kröfunnar.
+
+Heimild: https://island.is/domar/g-17c90efb-8204-4cfd-8a78-be5170724470
