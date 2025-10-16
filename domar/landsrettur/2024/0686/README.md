@@ -1,0 +1,8 @@
+Mál nr. 686/2024, Landsréttur, dómur 2025-10-16.
+
+Efnisorð: Ávana- og fíkniefni, Fíkniefnalagabrot, Tilraun
+
+Reifun: Ákærðu var gefið að sök tilraun til  innflutnings á tæpum fimm kílógrömmum af hassi og tæpum 260 grömmum af  amfetamíni, með því að hafa tekið við póstsendingu frá Hollandi sem var stíluð  á hana, en áður hafði lögregla lagt hald á fíkniefni sem voru í sendingunni og  skipt þeim út fyrir gerviefni. Í dómi Landsréttar var litið til þess að  framburður ákærðu hefði verið óskýr og reikull frá byrjun rannsóknar málsins  auk þess sem ákærða hefði ekki viljað veita lögreglu aðgang að skilaboðum í dulkóðuðu  samskiptaforriti í síma hennar, en skýringar hennar á því og notkun forritsins  hefðu verið með nokkrum ólíkindablæ og ekki í samræmi við önnur gögn. Þá þótti  sannað að ákærða hefði, eftir viðtöku póstsendingarinnar, heyrst hafa uppi  ummæli sem bentu til þess að hún hefði verið því fegin er sendingin var komin í  hús hjá henni, en lögregla hafði meðal annars sett hlerunarbúnað í sendinguna.  Enn fremur var litið til þess að gögn og hljóðupptökur í síma og spjaldtölvu ákærðu  bentu eindregið til þess að ákærða hefði stundað viðskipti með fíkniefni í  samstarfi við aðra. Að öllu þessu virtu taldi Landsréttur sannað að ákærða  hefði vitað að fíkniefni væru í sendingunni sem hún vitjaði á pósthúsi umrætt  sinn og var ákærða því sakfelld fyrir þá háttsemi sem henni var gefin að sök.  Að auki var staðfest niðurstaða hins áfrýjaða dóms um sviptingu ökuréttar,  vegna umferðarlagabrots sem ekki kom til endurskoðunar fyrir Landsrétti, og  upptöku á fíkniefnum. Var refsing ákveðin átta mánaða fangelsi.
+
+
+Heimild: https://island.is/domar/g-a9b365fb-d194-42e1-bbce-2bfc533bb104
