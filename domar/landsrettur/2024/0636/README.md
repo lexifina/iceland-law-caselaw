@@ -1,0 +1,8 @@
+Mál nr. 636/2024, Landsréttur, dómur 2025-10-23.
+
+Efnisorð: Ávana- og fíkniefni, Fíkniefnalagabrot, Refsiákvörðun, Sýkna, Tilraun
+
+Reifun: Ákærði S var sakfelldur í héraði fyrir fíkniefnalagabrot  með því að hafa staðið að innflutningi á 48,86 g af kókaíni, ætluðu til  söludreifingar í ágóðaskyni, sem flutt voru með bréfi til landsins. Þá voru  ákærðu A og X sakfelld fyrir tilraun til sama brots. Rakið var í dómi  Landsréttar að framburður ákærða S hafi tekið breytingum frá því rannsókn  málsins hófst. Taldi dómurinn framburð hans fyrir héraðsdómi, þar sem hann  hvarf í öllum aðalatriðum frá fyrri framburði sínum hjá lögreglu, afar  ótrúverðugan og skýringar hans á atvikum fráleitar. Að þessu gættu  meðal annars og með vísan til forsendna hins  áfrýjaða dóms staðfesti Landsréttur sakfellingu ákærðu S og A og heimsfærslu á  brotum til refsiákvæða. Við ákvörðun refsingar S og A var meðal annars litið  til þess að ásetningur S til verknaðarins var einbeittur og skipulagður. Þá  hafi S þegar brotið var framið enn verið að afplána refsingu vegna fyrri brota  með rafrænu eftirliti. Loks horfði það til refsiþyngingar beggja að um  samverknað var að ræða og ítrekun hvað varðaði S. Var refsing S ákveðin fangelsi  í sex mánuði, sem rétt þótti að skilorðsbinda sökum dráttar á málsmeðferð, og  staðfest ákvæði hins áfrýjaða dóms um refsingu A með þeirri athugasemd að um  tilraun til brots hafi verið að ræða en ekki hlutdeildarbrot eins og ranglega  var tiltekið í hinum áfrýjaða dómi. Þá taldi dómurinn að ekki hafi tekist að  sýna fram á svo hafið væri yfir skynsamlegan vafa að ákærða X hafi gerst sök um  þá háttsemi sem greinir í ákæru og var X því sýknuð af refsikröfu ákæruvalds.
+
+
+Heimild: https://island.is/domar/g-95527eb9-931a-4b18-bb68-fe278b298bf5
