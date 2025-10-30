@@ -1,0 +1,8 @@
+Mál nr. 772/2024, Landsréttur, dómur 2025-10-30.
+
+Efnisorð: Ábyrgð, Fyrningarfrestur, Lánssamningur
+
+Reifun: A gaf út skuldabréf til L, nú M, árið 2007. M gjaldfelldi  lánið í október 2022 vegna vanskila A. Að beiðni A var bú hans tekið til  gjaldþrotaskipta með úrskurði héraðsdóms í febrúar 2023 og lauk skiptum á búinu  í maí sama ár án þess að greiðsla fengist upp í lýstar kröfur. M höfðaði síðan  mál á hendur A til heimtu skuldar samkvæmt skuldabréfinu. Í 2. mgr. 26. gr.  laga nr. 60/2020 um Menntasjóð námsmanna er mælt fyrir um að ákvæði laga nr.  21/1991 um gjaldþrotaskipti o.fl. um lengd fyrningarfrests og sérreglur laganna  um slit fyrningar gildi ekki um námslán. Byggði A á því að þetta ákvæði bryti  gegn jafnræðisreglu 65. gr. stjórnarskrárinnar, sbr. 14. gr.  Mannréttindasáttmála Evrópu, þar sem í því fælist mismunun milli skuldara sem  orðið hefðu gjaldþrota. Í dómi Landsréttar var komist að þeirri niðurstöðu að  hlutlæg og málefnaleg sjónarmið byggju að baki þeirri ákvörðun löggjafans að  námslán væru undanskilin fyrrnefndum reglum laga nr. 21/1991 um lengd  fyrningarfrests og slit fyrningar. Þá tók rétturinn fram að með lögum væri unnt  að breyta fyrningartíma kröfu frá því sem gilti við stofnun hennar og fælist  jafnframt í því svigrúm til að setja nýjar reglur um hvernig og með hvaða  skilyrðum fyrningu kröfunnar yrði slitið. Eðli málsins samkvæmt hefði  löggjafinn þá einnig svigrúm til þess að hverfa síðar frá slíkum breytingum  þótt með því væri horfið frá þeirri réttarstöðu sem áður hafi verið komið á.  Voru kröfur M gegn A því teknar til greina, en ekki var uppi tölulegur  ágreiningur í málinu.
+
+
+Heimild: https://island.is/domar/g-0e7e2705-e0e5-4045-ad5f-d16e4787457a
