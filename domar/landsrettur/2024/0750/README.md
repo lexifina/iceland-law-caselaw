@@ -1,0 +1,7 @@
+Mál nr. 750/2024, Landsréttur, dómur 2025-11-13.
+
+Efnisorð: Gjafsókn, Læknir, Líkamstjón, Sjúkrahús, Skaðabótamál, Sönnun, Viðurkenningarkrafa
+
+Reifun: A krafðist viðurkenningar á skaðabótaskyldu Í vegna  líkamstjóns sem A taldi sig hafa orðið fyrir á L 14. og 16. september 2016 með  því að starfsmönnum á bráðamóttöku hefði yfirsést að greina og veita meðferð  við blóðtappa í framhaldi af komu hennar þangað. Í dómi Landsréttar var rakið  að við úrlausn málsins yrði ekki byggt á álitsgerð, sem gerð hefði verið að  beiðni SÍ vegna umsóknar A um bætur úr sjúklingatryggingu, en þar hefði engin  afstaða verið tekin til þess hvort tjón A væri að rekja til saknæmrar háttsemi starfsmanna  L. Enn fremur taldi rétturinn, sem skipaður var sérfróðum meðdómanda, að með  hliðsjón af umkvörtunarefni og ástæðu komu A á bráðamóttöku L 14. og 16.  september 2016, einkennum og reglulegum mælingum á lífsmörkum A síðari daginn og  þess að endurtekin ómskoðun á vinstri fótlegg A umrædda daga hefði ekki sýnt ummerki  um blóðtappa, hefði ekki verið nægilegt tilefni til að álykta að um blóðtappa í  lungum væri að ræða. Því hefði ekki verið ástæða til að láta taka sneiðmynd af  lungum A. Meðal annars að framangreindu gættu en að öðru leyti með vísan til  forsendna hins áfrýjaða dóms var hann staðfestur. Var Í því sýknað af kröfu A.
+
+Heimild: https://island.is/domar/g-1694fa84-5e8b-453f-b099-8b9b896a4822
