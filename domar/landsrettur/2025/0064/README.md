@@ -1,0 +1,7 @@
+Mál nr. 64/2025, Landsréttur, dómur 2025-11-13.
+
+Efnisorð: Líkamsárás, Sönnun
+
+Reifun: S var gefin að sök  líkamsárás gagnvart eiginkonu sinni, A, með því að hafa á heimili þeirra hrint  henni endurtekið utan í skáp og slegið höfði hennar endurtekið utan í hurð og  skáp með þeim afleiðingum að A hlaut yfirborðsáverka á nefi, eymsli yfir kjálkabeini  og tognun og ofreynslu á kjálka. Í hinum áfrýjaða dómi var talið ósannað að S  hefði endurtekið hrint A utan í skáp en var önnur háttsemi sem í ákæru greindi  talin sönnuð og ákærði dæmdur til að sæta fangelsi í 60 daga en fullnustu  refsingarinnar frestað skilorðsbundið í tvö ár. Þá var S gert að greiða A  400.000 krónur í miskabætur. Í dómi Landsréttar kom fram að S hefði ekki gefið  haldbæra skýringu um tilurð þeirra áverka sem A greindist með umrætt sinn og  þótti staðhæfing hans um sjálfsáverka A litlum rökum studd og skýringar hans  ótrúverðugar. Þá hefði S viðurkennt að hafa umrætt sinn neytt aflsmunar í  samskiptum sínum við A. Taldi Landsréttur með vísan til trúverðugs framburðar  A, sem fékk næga stoð í öðrum sönnunargögnum, sannað að S hafi valdið A þeim  áverkum er í ákæru greindi með því að slá höfði hennar endurtekið utan í skáp  og hurð í íbúðinni og taldist brot S varða við 1. mgr. 217. gr. almennra  hegningarlaga nr. 19/1940. Að því gættu var staðfest niðurstaða hins áfrýjaða  dóms um sakfellingu S, refsingu hans og greiðslu miskabóta til A.
+
+Heimild: https://island.is/domar/g-a304d76e-ef43-4ca2-bcdc-7de9b18f2c51
