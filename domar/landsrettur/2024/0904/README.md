@@ -1,0 +1,7 @@
+Mál nr. 904/2024, Landsréttur, dómur 2025-11-13.
+
+Efnisorð: Árslaun, Gjafsókn, Líkamstjón, Skaðabætur, Sönnun, Umferðarslys, Viðmiðunartekjur
+
+Reifun: Í málinu var deilt um hvort miða ætti bætur fyrir  varanlega örorku A við lágmarkslaun samkvæmt 3. mgr. 7. gr. skaðabótalaga nr.  50/1993 eða hvort árslaun skyldu metin sérstaklega þar sem óvenjulegar aðstæður  væru fyrir hendi, sbr. 2. mgr. sömu lagagreinar. Í dómi Landsréttar var rakið  að í dómum Hæstaréttar hafi verið lagt til grundvallar við mat á því hvort  námslok teldust fyrirsjáanleg að tjónþoli hafi verið kominn langt á veg í námi  sínu svo honum yrðu dæmdar bætur samkvæmt 2. mgr. 7. gr. skaðabótalaga. Einnig  hafi dómaframkvæmdin verið skýr um að námslok teldust ekki fyrirsjáanleg hafi  tjónþoli aðeins lokið um það bil helmingi náms. Þá hafi verið litið til náms í  heild sinni, bæði bóklegs og verklegs. Var í dómi Landsréttar vísað til þess að  þegar A varð fyrir slysinu hafði hún lokið tæplega helmingi þeirra námseininga sem  þurfi til að ljúka námi. Þá hafi A stundað verklegt nám á sama misseri er  slysið varð og lokið námi rúmlega sjö mánuðum eftir slysið. Með hliðsjón af  dómaframkvæmd Hæstaréttar var talið að námslok A hafi ekki verið fyrirsjáanleg  á slysdegi og því ekki tilefni til að víkja frá lágmarkslaunum samkvæmt 3. mgr.  7. gr. skaðabótalaga. Var því fallist á með V að við uppgjör á tjóni A skyldi  farið eftir 3. mgr. 7. gr. skaðabótalaga og krafa V um sýknu því tekin til  greina.
+
+Heimild: https://island.is/domar/g-a66d0949-275f-41a5-a268-159578556c86
