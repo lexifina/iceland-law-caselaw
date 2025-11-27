@@ -1,0 +1,8 @@
+Mál nr. 960/2024, Landsréttur, dómur 2025-11-27.
+
+Efnisorð: Sönnun, Sönnunarbyrði, Umsýsluviðskipti
+
+Reifun: 
+Í málinu var deilt um rétt C ehf. til andvirðis innborgunar  sem C ehf. hafði innt af hendi til G ehf. í tengslum við kaup á 22 Kia bifreiðum  af erlendum söluaðila, sem G ehf. hafði milligöngu um, en ekki varð af  fyrirhuguðum kaupum á bifreiðunum. Skjalleg gögn um viðskiptin voru af skornum  skammti, enda sömdu málsaðilar munnlega sín á milli, en þeir voru sammála um að  um umsýsluviðskipti hefði verið að ræða. Meðal annars í ljósi þess að G ehf.  upplýsti C ehf. hvorki um samskipti G ehf. við erlenda söluaðilann né skilmála  vegna kaupanna, þar á meðal um réttarstöðu aðila væri fallið frá kaupunum, var  talið óhjákvæmilegt að G ehf. bæri sönnunarbyrði fyrir þeim fullyrðingum að  fyrirsvarsmanni C ehf. hefði verið ljóst að umrædd innborgun myndi glatast ef  ekki yrði af kaupunum og samþykkt að sú yrði raunin. Taldi Landsréttur að miða  yrði við að C ehf. hefði ekki mátt ganga út frá því eða samþykkt að það myndi  glata innborgun sinni við það að fallast á tillögur G ehf. um að hætta við  kaupin á Kia bifreiðunum. Þá styddu gögn málsins frekar fullyrðingar C ehf. um  nýtingu og endurgreiðslu innborgunarinnar en fullyrðingar G ehf. um að  viðskiptum málsaðila hefði lokið með eftirgjöf innborgunarinnar. Meðal annars  að þessu virtu ásamt stöðu aðila og skorti á skriflegum gögnum yrði G ehf. að  bera hallann af því sem óljóst væri um atvik og talið sannað að C ehf. hefði  átt að fá þá greiðslu sem hann hafði innt af hendi endurgreidda. Var því hinn  áfrýjaði dómur staðfestur um greiðsluskyldu G ehf.
+
+Heimild: https://island.is/domar/g-715a5bd2-efc8-43de-ae03-939aa5133ad9
