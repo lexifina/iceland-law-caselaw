@@ -1,0 +1,7 @@
+Mál nr. 492/2024, Landsréttur, dómur 2025-12-11.
+
+Efnisorð: Fasteign, Nauðungarsala, Veðskuldabréf
+
+Reifun: Ágreiningur  málsaðila átti rót sína að rekja til þess er K, sem fyrirsvarsmaður félagsins R  ehf., setti átta fasteignarhluta sína að veði, í tengslum við lántöku R ehf.,  með útgáfu þriggja veðskuldabréfa á árunum 2016 og 2017. Eftir að vanskil urðu  á greiðslu afborgana af veðskuldabréfunum voru fjórir hinna veðsettu  eignarhluta seldir nauðungarsölu. Í framhaldinu krafðist F hf. greiðslu  eftirstöðva skulda samkvæmt tveimur skuldabréfanna. Í málinu krafðist K þess að  eftirstöðvar skuldanna yrðu felldar niður með vísan til þess að markaðsverð  hinna seldu eigna hefði verið hærra en söluverð þeirra við nauðungarsölu, sbr.  57. gr. laga nr. 90/1991 um nauðungarsölu. Í hinum áfrýjaða dómi var talið  sannað með vísan til niðurstaðna matsgerðar dómkvaddra yfirmatsmanna að  markaðsvirði hinna seldu eignarhluta hefði verið 37.500.000 krónum hærra en  söluandvirði þeirra við nauðungarsölu, og skuld stefnda færð niður sem því nam.  Í dómi Landsréttar var fallist á þessar forsendur hins áfrýjaða dóms en litið  til þess að F hf. hefði fengið samtals 2.000.000 króna úthlutað til sín upp í  veðkröfur samkvæmt viðbótarfrumvarpi sýslumanns, sem ekki hefði verið litið til  í niðurstöðum hins áfrýjaða dóms. Var krafa K um niðurfærslu krafna því lækkuð  samkvæmt því um 2.000.000, og fallist á niðurfærslu krafna um samtals  35.500.000 krónur.
+
+Heimild: https://island.is/domar/g-647aa92a-df81-4f68-96c1-a277248098ef
