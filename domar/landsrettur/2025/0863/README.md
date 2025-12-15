@@ -1,0 +1,7 @@
+Mál nr. 863/2025, Landsréttur, dómur 2025-12-15.
+
+Efnisorð: Banki, Kærumál, Meðalhóf, Skattur, Stjórnsýsla, Þagnarskylda, Upplýsingaskylda
+
+Reifun:   Með hinum kærða úrskurði var hafnað kröfu S um að X hf. yrði gert að láta S í té upplýsingar um veltu bankareikninga allra lögaðila í viðskiptum við X hf. á tímabilinu 1. janúar 2025 til 28. febrúar sama ár, en beiðni S var talin á of almennum grunni reist og umfram meðalhóf. Í úrskurði Landsréttar var talið að S hefði lagaheimildir til þess að afla þeirra upplýsinga sem krafa S beindist að. Rakti Landsréttur að við mat á því hvort krafa S gengi lengra en nauðsynlegt væri til að ná markmiðum skatteftirlits yrði að líta til þess að upplýsingaskyldan sem kveðið væri á um í lögum helgaðist af ríkum almannahagsmunum um skilvirkt skatteftirlit og að skattaðilar stæðu skil á þeim greiðslum sem þeim bæri samkvæmt lögum. Þá yrði að taka mið af því að krafan beindist einungis að upplýsingum um lögaðila á tveggja mánaða tímabili og fæli ekki í sér endanlega ákvörðun í stjórnsýslumáli um önnur réttindi þeirra og skyldur samkvæmt ákvæðum laga nr. 90/2003 og 50/1998. Jafnframt væru S settar verulegar skorður um meðferð þeirra upplýsinga sem krafa hans tæki til. Að framangreindu gættu meðal annars var ekki talið að krafa S gengi lengra en nauðsynlegt væri til að halda uppi skilvirku skatteftirliti í samræmi við 102. gr. laga nr. 90/2003. Var X hf. því gert að láta S í té umbeðnar upplýsingar.
+
+Heimild: https://island.is/domar/g-cf8a4106-7a65-4c2a-9d61-a5dbd29c8da1
