@@ -1,0 +1,8 @@
+Mál nr. 875/2024, Landsréttur, dómur 2025-12-16.
+
+Efnisorð: Fjártjón, Haldlagning, Húsleit, Miskabætur, Rannsókn sakamáls, Skaðabótakrafa
+
+Reifun: 
+A stefndi Í til greiðslu bóta vegna miska og fjártjóns sökum  þvingunar- og rannsóknaraðgerða sem A var gert að þola vegna rannsóknar tiltekins  lögreglumáls, sem síðar var fellt niður. Í héraði féllst Í á bótaskyldu vegna  miska á grundvelli 2. mgr. 246. gr. laga nr. 88/2008 vegna húsleitar og laut  ágreiningur málsins að því hvort A ætti óskertan bótarétt á grundvelli 246. gr.  laga nr. 88/2008 ásamt rétti A til bóta vegna meints fjártjóns. Í dómi Landsréttar  var rakið að meðan á rannsókn á umræddu lögreglumáli stóð bárust lögreglu  fleiri kærur á hendur A um sömu eða svipuð brot og í upphaflega málinu og voru  þau mál rannsökuð samhliða því. Á meðal rannsóknargagna í málunum voru  borðtölvur og farsímar sem hald hafði verið lagt á í tengslum við upphaflega  málið. Tvö af málunum, sem síðar voru kærð, leiddu til sakfellingar A. Vísaði  Landsréttur meðal annars til þess að þótt A hefði verið frjálst að taka þá  afstöðu á ljá ekki atbeina sinn við rannsókn hinna haldlögðu tækja væri ljóst  samkvæmt málsgögnum að með henni, sem og dvöl erlendis, en einnig með framningu  refsiverðra brota eftir að rannsókn á umræddu lögreglumáli hófst, hefði hann  stuðlað að því að rannsókn málsins og þar með haldlagning raftækjanna dróst á  langinn. Að framangreindu gættu en að öðru leyti með vísan til forsendna hins  áfrýjaða dóms var hann staðfestur um rétt A til miskabóta á grundvelli 246. gr.  laga nr. 88/2008 að fjárhæð 250.000 krónur og sýknu Í af kröfu A um bætur vegna  fjártjóns.
+
+Heimild: https://island.is/domar/g-deebe596-76b3-4bf0-8030-567cb21e26d0
