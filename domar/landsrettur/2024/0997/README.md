@@ -1,0 +1,7 @@
+Mál nr. 997/2024, Landsréttur, dómur 2025-12-16.
+
+Efnisorð: Kröfuréttur, Matsgerð, Samkomulag, Skuld
+
+Reifun: Ágreiningur málsaðila laut að því hvort K ætti kröfur á  hendur A vegna fjögurra ljósmyndaferða sem farnar voru með ferðamenn til  Scoresby-sunds á Grænlandi á árunum 2019 og 2022. Í málinu var upplýst að  eiginmaður K fór í tvær slíkar ferðir árið 2019 og tvær árið 2022. Greindi  aðila á um hvort K ætti kröfur á hendur A vegna ferðanna og þá eftir atvikum  hver tölulegur grundvöllur þeirra væri, en eiginmaður K hafði framselt henni  allar hugsanlegar kröfur á hendur A vegna ferðanna. Með hinum áfrýjaða dómi  voru kröfur K að mestu teknar til greina. Landsréttur féllst á það með K að  samkomulag hefði komist á milli eiginmanns hennar og fyrirsvarsmanns A þess  efnis að hagnaði vegna ferðanna fjögurra skyldi skipt þannig að hvor um sig  fengi sem grunngjald 25% af hagnaði hverrar ferðar en að það sem eftir stæði  skyldi greiðast til þess sem í ferðina færi hverju sinni. Jafnframt féllst  Landsréttur á með K að reikna skyldi hagnað af ferðunum með þeim hætti sem  kröfur hennar byggðust á. Landsréttur féllst aftur á móti hvorki á að  málatilbúnaður K væri svo vanreifaður að vísa ætti málinu frá dómi né að  dómkrafa hennar væri niður fallin fyrir tómlæti. Var hinn áfrýjaði dómur  staðfestur um annað en málskostnað.
+
+Heimild: https://island.is/domar/g-13a404a3-e902-447b-ad2b-7cc788c10ef9
