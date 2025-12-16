@@ -1,0 +1,8 @@
+Mál nr. 50/2025, Landsréttur, dómur 2025-12-16.
+
+Efnisorð: Akstur undir áhrifum áfengis, Sekt, Sönnun, Svipting ökuréttar, Umferðarlagabrot
+
+Reifun: 
+V var gefið að sök umferðarlagabrot með því að hafa ekið  bifreið undir áhrifum áfengis. Fyrir lá í málinu að vitnin A og D höfðu bæði  borið um að hafa séð bifreið V aka inn á svæði sem þau voru að vakta og að V  hefði verið einn í bifreiðinni. Þau hafi séð V stíga út úr bifreiðinni og höfðu  afskipti af honum sem lauk með því að lögregla var kölluð á vettvang og handtók  hann. V neitaði sök og í skýrslugjöf fyrir héraðsdómi og Landsrétti bar hann um  að annar maður, vitnið C, hefði ekið bifreiðinni. Hafði C gefið skýrslu fyrir  héraðsdómi og staðfest frásögn V. Í dómi Landsréttar kom fram að V hefði hvorki  skýrt frá því á vettvangi né við skýrslugjöf hjá lögreglu daginn eftir handtöku  að C hefði ekið bifreiðinni. Við mat á framburði V var einnig litið til þess að  framburður hans um aðdraganda þess að hann var handtekinn hefði tekið verulegum  breytingum og höfðu ekki komið fram trúverðugar skýringar á misræmi í framburði  hans. Talið var að framburður A og D fyrir héraðsdómi hefði verið skýr og að  ekkert væri til þess fallið að draga úr sönnunargildi hans varðandi aðalatriði  málsins. Taldi Landsréttur framburð C, sem var vinur V, og á skjön við framburð  A og D, ótrúverðugan og að ekki yrði á honum byggt. Talið var hafið yfir skynsamlegan  vafa að V hefði ekið bifreiðinni umrætt sinn undir áhrifum áfengis og gerst  sekur um það brot sem í ákæru greindi. Var V gert að greiða 210.000 króna sekt  í ríkissjóð og hann sviptur ökurétti í tvö ár og sex mánuði.
+
+Heimild: https://island.is/domar/g-a0b22890-c39e-4f3c-9ed6-5edf7a70c6d2
