@@ -1,0 +1,7 @@
+Mál nr. 381/2025, Landsréttur, dómur 2025-12-16.
+
+Efnisorð: Gripdeild, Játningarmál, Skilorðsrof, Svipting ökuréttar, Þjófnaður, Viðurlög
+
+Reifun: S voru gefin að sök þjófnaðar-, gripdeildar-  og umferðarlagabrot. S játaði háttsemina í héraði og var honum meðal annars gert  að sæta fangelsi í fimm mánuði en fyrir Landsrétti var einungis til  endurskoðunar ákvæði um fangelsisrefsingu S. Rakið var í dómi Landsréttar að S hafi  í ákæru meðal annars verið ákærður fyrir þjófnað í verslun í apríl 2023.  Háttsemin hafi verið heimfærð til gripdeildar í hinum áfrýjaða dómi en hvorki S  né ákæruvaldið gert athugasemdir við heimfærsluna. Í samræmi við þetta hafi S  verið sakfelldur í héraði fyrir fjögur gripdeildarbrot og tvö þjófnaðarbrot auk  umferðarlagabrotsins. Við ákvörðun refsingar var í dómi Landsréttar litið til  þess sem rakið var í héraðsdómi, S til refsiþyngingar, að þau auðgunarbrot sem hann  var sakfelldur fyrir voru framin innan ítrekunartíma þjófnaðarbrots sem S hlaut  dóm fyrir 1. apríl 2022. Einnig var horft til þess að S hafi játað brot sín  skýlaust, honum til refsimildunar. Enn fremur var fallist á að ekki væru efni  til að skilorðsbinda refsingu S en með þeim brotum sem hann var ákærður fyrir hafi  S rofið skilorð. Með framangreindum athugasemdum en að öðru leyti með vísan til  forsendna hins áfrýjaða dóms var hann staðfestur.
+
+Heimild: https://island.is/domar/g-87dabbf9-a2a3-4cb5-92b9-7ed2d4af9d13
