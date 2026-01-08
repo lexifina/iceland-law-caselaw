@@ -4,11 +4,11 @@ Solveigu Jóhannsdóttur (Gísli Guðni Hall lögmaður )
 
 LANDSRÉTTUR
 
-Úrskurður föstudaginn 17. apríl 2026.
+Úrskurður fimmtudaginn 8. janúar 2026.
 
 Mál nr. 841/2025:
 
-íslenska ríkið
+Íslenska ríkið
 
 (Fanney Rós Þorsteinsdóttir lögmaður)
 
@@ -30,49 +30,35 @@ A-deild Lífeyrissjóðs starfsmanna ríkisins sem gerð var árið 2023. Með h
 
 úrskurði vék héraðsdómari sæti, að eigin frumkvæði, á grundvelli g-liðar 5. gr. laga
 
-nr. 91/1991 um meðferð einkamála, þar sem hún væri sjóðfélagi í A-deild
+nr. 91/1991 um meðferð einkamála, þar sem hún væri sjóðfélagi í Lífeyrissjóði starfs-
 
-Lífeyrissjóðs starfsmanna ríkisins til áratuga og niðurstaða málsins varðaði
+manna ríkisins til áratuga og niðurstaða málsins varðaði fjárhagslega hagsmuni
 
-fjárhagslega hagsmuni dómarans. Í úrskurði Landsréttar var litið til þess að
+dómarans. Með úrskurði Landsréttar var talið að jafnvel þótt héraðsdómari ætti það
 
-héraðsdómari ætti sameiginlegt með nokkuð afmörkuðum hópi fólks að hafa
+sameiginlegt með stórum hópi fólks að eiga fjárhagslegra hagsmuna að gæta af
 
-fjárhagslegra hagsmuna að gæta af úrlausn málsins, sem yrði að telja umtalsverða
+úrlausn málsins yrði ekki fram hjá því litið að verulega fleiri væru í þeirri stöðu að
 
-og sérstaka. Þá væri til þess að líta að efniságreiningur málsins lyti að því hvort
+eiga engra fjárhagslegra hagsmuna að gæta af úrlausn málsins en þeir sem hagsmuni
 
-heimilt
+gætu átt af því. Þá væri til þess að líta að efniságreiningur málsins lyti að því hvort
 
-hefði
+heimilt hefði verið samkvæmt 72. gr. stjórnarskrárinnar að gera grundvallar-
 
-verið
+breytingu á lífeyrisréttindum ríkisstarfsmanna og væru sameiginlegir hagsmunir
 
-samkvæmt
+þeirra af úrlausn málsins því víðtækari en ráða mætti af stefnukröfu málsins. Með
 
-72.
+þessum athugasemdum, en að öðru leyti með vísan til forsendna úrskurðar héraðs-
 
-gr.
-
-stjórnarskrárinnar
-
-að
-
-gera
-
-grundvallarbreytingu á lífeyrisréttindum ríkisstarfsmanna og væru sameiginlegir
-
-hagsmunir þeirra af úrlausn málsins því víðtækari en stefnukrafa málsins gæfi til
-
-kynna. Með þessum athugasemdum, en að öðru leyti með vísan til forsendna
-
-úrskurðar héraðsdóms, var hann staðfestur.
+dóms, var hann staðfestur.
 
 Úrskurður Landsréttar
 
-Landsréttardómararnir Hervör Þorvaldsdóttir og Símon Sigvaldason og Eva Bryndís
+Landsréttardómararnir Ásmundur Helgason, Eyvindur G. Gunnarsson og Ragnheiður
 
-Helgadóttir lögmaður, kveða upp úrskurð í máli þessu.
+Bragadóttir kveða upp úrskurð í máli þessu.
 
 Málsmeðferð og dómkröfur aðila
 
@@ -88,91 +74,171 @@ einkamála.
 
 2 Sóknaraðili krefst þess að hinn kærði úrskurður verði felldur úr gildi.
 
-3 Varnaraðili krefst staðfestingar hins kærða úrskurðar auk kærumálskostnaðar.
-
 2
 
-4 Landsréttur kvað upp úrskurð í máli þessu 8. janúar 2026. Með dómi Hæstaréttar 13.
-
-mars sama ár í máli nr. 14/2026 var úrskurðurinn felldur úr gildi og málinu vísað til
-
-Landsréttar að nýju til löglegrar meðferðar.
+3 Varnaraðili krefst staðfestingar hins kærða úrskurðar auk kærumálskostnaðar.
 
 Niðurstaða
 
-5 Samkvæmt 1. mgr. 6. gr. laga nr. 91/1991 gætir dómari af sjálfsdáðum að hæfi sínu
+4 Samkvæmt 1. mgr. 6. gr. laga nr. 91/1991 gætir dómari af sjálfsdáðum að hæfi sínu
 
-til að fara með mál, en aðili getur einnig krafist þess að hann víki sæti. Í g-lið 5. gr.
+til að fara með mál, en aðili getur einnig krafist þess að hann víki sæti. Í samræmi við
 
-sömu laga er kveðið á um að dómari sé vanhæfur til að fara með mál ef önnur atvik
+ákvæðið kvað héraðsdómari upp hinn kærða úrskurð, þar sem hann vék sæti á
 
-eða aðstæður en lýst er í öðrum stafliðum í sömu málsgrein eru til þess fallnar að draga
+grundvelli g-liðar 1. mgr. 5. gr. sömu laga, án þess að krafa kæmi fram um það af
 
-megi óhlutdrægni hans með réttu í efa. Svo sem rakið er í hinum kærða úrskurði vék
+hálfu málsaðila. Samkvæmt framangreindum staflið er dómari vanhæfur til að fara
 
-héraðsdómari sæti að eigin frumkvæði, á grundvelli nefnds g-liðar 5. gr. laga nr.
+með mál ef önnur atvik eða aðstæður en lýst er í öðrum stafliðum í sömu málsgrein
 
-91/1991, með vísan til þess að hann hefði umtalsverðra og sérstakra fjárhagslegra
+eru til þess fallnar að draga megi óhlutdrægni hans með réttu í efa.
 
-hagsmuna að gæta af úrlausn málsins.
+5 Varnaraðili er sjóðfélagi í A-deild lífeyrissjóðs starfsmanna ríkisins, en frá september
 
-6 Að efni til lýtur ágreiningur málsaðila að skerðingu á lífeyrisréttindum varnaraðila úr
+2022 hefur hún fengið greiddan ellilífeyri úr sjóðnum. Að efni til lýtur málið að
 
-A-deild lífeyrissjóðs starfsmanna ríkisins, sem hún þurfti að sæta tvisvar á árinu 2023,
+skerðingu á lífeyrisréttindum hennar sem hún þurfti að sæta tvisvar á árinu 2023, en
 
-en grundvöll skerðingarinnar má rekja til breytinga sem gerðar voru á lögum nr.
+grundvöll skerðingarinnar má rekja til breytinga, sem gerðar voru á lögum nr. 1/1997
 
-1/1997 um Lífeyrissjóð starfsmanna ríkisins með lögum nr. 127/2016, eins og nánar
+um Lífeyrissjóð starfsmanna ríkisins með lögum nr. 127/2016, eins og nánar er lýst í
 
-er lýst í hinum kærða úrskurði. Varnaraðili krefst bóta úr hendi sóknaraðila vegna þess
+hinum kærða úrskurði. Varnaraðili krefst bóta úr hendi sóknaraðila vegna þess tjóns
 
-tjóns sem leiddi af skerðingu lífeyrisréttinda hennar og lagabreytingin heimilaði.
+sem leiddi af skerðingu lífeyrisréttinda hennar og lagabreytingin heimilaði. Nemur
 
-7 Sem sjóðfélagi í A-deild Lífeyrissjóðs starfsmanna ríkisins, á héraðsdómari það
+krafan samtals 172.138 krónum vegna lífeyrisgreiðslna á 13 mánaða tímabili.
 
-sameiginlegt með nokkuð afmörkuðum hópi fólks að hafa fjárhagslegra hagsmuna að
+6 Héraðsdómari vísar til þess að hann sé, líkt og varnaraðili, sjóðfélagi í A-deild
 
-gæta af úrlausn málsins. Verður að telja að þeir hagsmunir séu umtalsverðir og
+Lífeyrissjóðs starfsmanna ríkisins. Sem sjóðfélagi til margra ára í þeirri deild hefði
 
-sérstakir, en í því tilliti má líta til þess að efnislega lýtur málið að því hvort heimilt
+dómarinn umtalsverða og sérstaka fjárhagslega hagsmuni af úrslitum málsins og því
 
-hafi verið samkvæmt 72. gr. stjórnarskrár að gera þá grundvallarbreytingu á
+séu aðstæður til þess fallnar að draga megi óhlutdrægni hans í efa.
 
-lífeyrisréttindum
+7 Fjárhagslegir hagsmunir dómara af úrlausn dómsmáls, sem hann hefur fengið til
 
-ríkisstarfsmanna
+úrlausnar, geta við ákveðnar aðstæður valdið vanhæfi hans samkvæmt g-lið 1. mgr. 5.
 
-að
+gr. laga nr. 91/1991. Hagsmunir dómarans verða þá að vera umtalsverðir, sbr. dóm
 
-afnema
+Hæstaréttar í máli nr. 266/2014. Verður þá jafnframt að meta hvort hagsmunirnir séu
 
-tryggingu
+almennir eða sérstakir, eins og vísað er til í hæstaréttardóminum. Til leiðbeiningar er
 
-launagreiðanda
+þar sett fram það viðmið, að þegar svo margir eiga sambærilegra hagsmuna að gæta
 
-á
+af úrlausn máls að þeir eru fleiri en hinir, séu líkur á því að hagsmunirnir séu almenns
 
-lögbundnum réttindum umræddra sjóðfélaga, eins og áður leiddi af II. kafla laga nr.
+eðlis og leiði þar með ekki til vanhæfis, enda kynni þá jafnvel að vera erfitt að finna
 
-1/1997, sbr. einkum þágildandi 4. mgr. 13. gr. þeirra laga. Sameiginlegir hagsmunir
+aðra hæfa dómara til að taka við málinu. Séu hagsmunir á hinn bóginn bundnir við
 
-þeirra af úrlausn málsins eru því mun víðtækari en sú fjárkrafa sem varnaraðili teflir
+tiltölulega fámennan hóp segir í dóminum að líkur aukist á því að hagsmunirnir séu
 
-fram í stefnu gefur til kynna. Að þessu gættu en að öðru leyti með vísan til forsendna
+þess eðlis að þeir valdi vanhæfi. Í framangreindum hæstaréttardómi varð það
 
-hins kærða úrskurðar verður hann staðfestur.
+niðurstaðan að fjárhagslegir hagsmunir héraðsdómara af úrlausn málsins, er laut að
 
-8 Sóknaraðili greiði varnaraðila kærumálskostnað svo sem í úrskurðarorði greinir.
+lögmæti verðtryggðs láns hjá Íbúðalánasjóði, væru það almennir að þeir leiddu ekki
+
+til vanhæfis. Sú ályktun var rökstudd með því að stór hluti landsmanna á aldrinum 30
+
+til 70 ára, sem væri það aldursbil sem héraðsdómarar væru á, skuldaði verðtryggð lán
+
+og sennilegt væri að úrslit málsins myndi hafa umtalsverð áhrif á fjárhagslega
+
+hagsmuni þessa hóps, eða alla vega verulegan hluta hans. Í málinu höfðu verið lögð
+
+fram gögn um að um 90.000 íslenskar fjölskyldur væru með vísitölubundin lán.
+
+3
+
+8 Þau lífeyrisréttindi, sem það mál sem hér er til umfjöllunar hverfist um, eru af
+
+fjárhagslegum toga og hafa áunnist með rækslu starfa í þjónustu ríkisins sem veitt
+
+hefur aðild að Lífeyrissjóði starfsmanna ríkisins í samræmi við lög nr. 1/1997. Leggja
+
+verður til grundvallar að fjölmargir sjóðfélagar í A-deild Lífeyrissjóðs starfsmanna
+
+ríkisins, sem ekki höfðu náð 60 ára aldri fyrir gildistöku nýrra samþykkta fyrir
+
+lífeyrissjóðinn, er settar voru í kjölfar þess að lög nr. 127/2016 voru samþykkt, sbr.
+
+ný ákvæði til bráðabirgða í lögum nr. 1/1997, eigi fjárhagslega hagsmuni af
+
+niðurstöðu málsins. Allir þeir sem hafa hafið störf hjá ríkinu frá ársbyrjun 1997 og
+
+fengið greidd laun á grundvelli kjarasamninga samkvæmt lögum nr. 94/1986 um
+
+kjarasamninga opinberra starfsmanna, eiga aðild að A-deild lífeyrissjóðsins. Þeir sem
+
+voru sjóðfélagar í lífeyrissjóðnum fyrir þann tíma gátu einnig valið að flytjast í A-
+
+deild sjóðsins og ávinna sér þar lífeyrisréttindi í samræmi við þágildandi II. kafla laga
+
+nr. 1/1997. Samkvæmt upplýsingum, sem sóknaraðili hefur lagt fyrir Landsrétt, voru
+
+virkir sjóðfélagar í A-deild Lífeyrissjóðs starfsmanna ríkisins 31.053 árið 2024, en
+
+með því er átt við sjóðfélaga sem að jafnaði greiða reglubundin iðgjöld til sjóðsins,
+
+sbr. 3. mgr. 41. gr. laga nr. 129/1997 um skyldutryggingu lífeyrisréttinda og starfsemi
+
+lífeyrissjóða. Á sama tíma voru lífeyrisþegar í A-deild sjóðsins alls 25.901, en eins og
+
+áður segir er varnaraðili í þeim hópi, og hefur einhver hluti þeirra því einnig
+
+fjárhagslega hagsmuni af úrslitum málsins. Ætla má að langflestir núverandi
+
+starfsmenn ríkisins, þeirra á meðal nær allir starfandi héraðsdómarar landsins, séu
+
+sjóðfélagar í A-deild Lífeyrissjóðs starfsmanna ríkisins og hafi hagsmuni af úrlausn
+
+málsins.
+
+9 Samkvæmt framansögðu á héraðsdómari í málinu það sameiginlegt með stórum hópi
+
+fólks að eiga fjárhagslegra hagsmuna að gæta af úrlausn málsins. Þessi hópur er þó
+
+töluvert minni og nokkuð afmarkaðri en sá hópur sem hagsmuni átti af niðurstöðu í
+
+því máli er fjallað var um í dómi Hæstaréttar í máli nr. 266/2014. Verður ekki fram
+
+hjá því litið að verulega fleiri eru í þeirri stöðu að eiga engra fjárhagslegra hagsmuna
+
+að gæta af úrlausn málsins en þeir sem hagsmuni geta átt af því. Þá er til þess að líta
+
+að efnislega lýtur málið að því hvort heimilt hafi verið samkvæmt 72. gr. stjórnarskrár
+
+að gera þá grundvallarbreytingu á lífeyrisréttindum ríkisstarfsmanna að afnema
+
+tryggingu launagreiðanda á lögbundnum réttindum sjóðfélaga í A-deild Lífeyrissjóðs
+
+starfsmanna ríkisins, eins og áður leiddi af II. kafla laga nr. 1/1997, sbr. einkum
+
+þágildandi 4. mgr. 13. gr. þeirra laga. Sameiginlegir hagsmunir þeirra af úrlausn
+
+málsins eru því mun víðtækari en ráða má af þeirri fjárkröfu sem varnaraðili teflir
+
+fram í stefnu. Að þessu gættu en að öðru leyti með vísan til forsendna hins kærða
+
+úrskurðar verður hann staðfestur.
+
+10 Sóknaraðili greiði varnaraðila kærumálskostnað eins og í úrskurðarorði greinir.
 
 Úrskurðarorð:
 
 Hinn kærði úrskurður er staðfestur.
 
+4
+
 Sóknaraðili, íslenska ríkið, greiði varnaraðila, Solveigu Jóhannsdóttur, 250.000
 
 krónur í kærumálskostnað.
-
-3
 
 Úrskurður Héraðsdóms Reykjavíkur 17. nóvember 2025
 
@@ -258,6 +324,8 @@ Stjórn sjóðsins hafi síðan samþykkt nýjar samþykktir fyrir A-deild sjó�
 
 2017.
 
+5
+
 Í gögnum málsins kemur fram að á árinu 2023 hafi lífeyrisréttindi í A-deild sjóðsins verið skert í
 
 tveimur áföngum. Annars vegar 2. janúar 2023 þegar sjóðurinn hafi tilkynnt um aðgerðir vegna hækkandi
@@ -267,8 +335,6 @@ lífaldurs sem hafi falið í sér ný viðmið, en samkvæmt þeim lækki árle
 meðaltali um 11,5%. Þessi breyting hafi eingöngu varðað framtíðarávinnslu réttinda en hafi ekki haft áhrif
 
 á greiðslur þeirra sem þegar hefðu hafið töku lífeyris á þeim tíma. Hins vegar 31. maí 2023 með tilkynningu
-
-4
 
 sjóðsins um að 1. júlí 2023 yrði brugðist við hækkandi lífaldri þannig að réttindum fyrir greidd iðgjöld til
 
@@ -360,6 +426,8 @@ lífeyrisréttindi, þ.e. réttindi þeirra sem hafa hafið töku lífeyris, sé
 
 Komi til þess að skerða þurfi réttindi nái skerðingin jafnt til þeirra sem ekki hafi verið orðin 60 ára fyrir
 
+6
+
 gildistöku nýrra samþykkta. Miðað hafi verið við 60 ára aldur því þá hafi sjóðfélagar öðlast rétt til töku
 
 lífeyris úr A-deild eins og fram komi í greinargerð með því ákvæði laga nr. 127/2016 þar sem
@@ -369,8 +437,6 @@ bráðabirgðaákvæði XII var bætt við lög nr. 1/1997.
 Stefndi mótmælir fullyrðingum stefnanda um að með afnámi þeirrar verndar sem hafi falist í 3.
 
 mgr. 13. gr. laga nr. 1/1997 hafi falist skerðing á verðmæti lífeyrisréttinda sjóðfélaga í A-deildinni og
-
-5
 
 kveðst vísa þar um til ákvæða til bráðabirgða með lögunum sem ætluð séu til að bæta hugsanlega skerðingu
 
@@ -460,6 +526,8 @@ málið hafði sjálfur tekið slíkt lán hjá sjóðnum og taldi sig hafa umta
 
 eða sérstaka hagsmuni. Var talið að þar sem stór hluti einstaklinga skuldaði verðtryggð lán hefðu úrslit
 
+7
+
 málsins umtalsverð áhrif á hagsmuni þessa hóps eða allavega verulegan hluta hans. Yrði því að líta svo á
 
 að um væri að ræða svo almenna hagsmuni að ekki gæti valdið vanhæfi dómara, einir og sér. Var því lagt
@@ -469,8 +537,6 @@ fyrir héraðsdómarann að fara áfram með málið.
 Dómurinn telur atvik í þessu hæstaréttarmáli ekki sambærileg og í því máli sem hér er til
 
 umfjöllunar. Þótt niðurstaða málsins kunni að hafa áhrif á fjárhagslega hagsmuni fjölmargra sjóðfélaga í
-
-6
 
 Lífeyrissjóði starfsmanna ríkisins, þar á meðal dómarans, og hagsmunir almennir í þeim skilningi verður
 
