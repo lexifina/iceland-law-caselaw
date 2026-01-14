@@ -1,0 +1,7 @@
+Mál nr. 796/2025, Landsréttur, dómur 2026-01-14.
+
+Efnisorð: Frávísun frá héraðsdómi staðfest, Kærumál, Lausafjárkaup, Lúganósamningurinn, Skaðabótakrafa, Varnarþing
+
+Reifun: H ehf. höfðaði mál fyrir Héraðsdómi Vesturlands á hendur  I A/S, sem er danskt fyrirtæki með aðsetur þar í landi, en deilt var um skaðabótaskyldu  vegna glugga og hurða sem fyrirtækið hafði framleitt og komið hafði verið fyrir  í fasteign hér á landi. Með hinum kærða úrskurði var málinu vísað frá  héraðsdómi þar sem það hefði verið höfðað á röngu varnarþingi. Í úrskurði  Landsréttar kom fram að I A/S hefði afhent vörurnar á athafnasvæði E í Danmörku  og H ehf. haft umsjón með flutningi þeirra hingað til lands. Var því lagt til  grundvallar að vörurnar hefðu verið afhentar í Danmörku og að þar hafi I A/S  borið að efna samninginn í skilningi b-liðar 1. mgr. 5. gr. Lúganósamningsins. Ekki  var talið að H ehf. gæti reist heimild til að reka málið hér á landi á  ákvæðinu, auk þess sem meginregla 2. gr. samningsins stæði til þess að miðað  væri við heimilisvarnarþing þess sem mál sé rekið gegn. Stoðaði ekki fyrir H ehf.  að styðja varnarþing eingöngu við 34. gr. laga nr. 91/1991 um meðferð  einkamála, enda leiddi af Lúganósamningnum að höfða bar málið á öðru  varnarþingi. Var niðurstaða hins kærða úrskurðar um frávísun málsins því  staðfest.
+
+Heimild: https://island.is/domar/g-3cfc6af9-9cae-42be-8674-a2139b61ba64
