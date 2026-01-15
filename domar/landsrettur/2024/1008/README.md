@@ -1,0 +1,7 @@
+Mál nr. 1008/2024, Landsréttur, dómur 2026-01-15.
+
+Efnisorð: Endurgreiðsla, Gjaldþrotaskipti, Greiðsla, Riftun, Þrotabú, Vextir
+
+Reifun: Ágreiningur málsins laut að því hvort rifta skyldi  greiðslu hins gjaldþrota félags T ehf. á virðisaukaskatti til Í að fjárhæð  14.084.356 krónur, sem fram fór 31. mars 2023 og hvort Í skyldi gert að  endurgreiða þrotabúi T ehf. sömu fjárhæð ásamt vöxtum. Fyrir lá að gjalddagi  kröfunnar var 5. apríl 2023. Í hinum áfrýjaða dómi, sem staðfestur var með  vísan til forsendna að þessu leyti var komist að þeirri niðurstöðu að greiðslan  hafi átt sér stað fyrr en eðlilegt var. Þá var rakið að meðan félagið hefði  verið í rekstri hefðu greiðslur af þessu tagi venjulega verið greiddar á  gjalddaga eða eftir hann, þótt finna mætti einstök dæmi um annað. Yrði því ekki  séð að það hefði virst venjulegt eftir atvikum í skilningi 1. mgr. 134. gr.  laga nr. 21/1991 um gjaldþrotaskipti o.fl. að greiða fyrir gjalddaga þá skuld  sem um væri deilt í málinu. Var því fallist á riftun hinnar umdeildu greiðslu  og að Í bæri að endurgreiða þrotabúi T ehf. umkrafða fjárhæð með nánar  tilgreindum dráttarvöxtum. Aftur á móti var með dómi Landsréttar ekki fallist á  að lagaskilyrði stæðu til að dæma Í til greiðslu vaxta samkvæmt 1. mgr. 8. gr.  laga nr. 38/2001 um vexti og verðtryggingu, enda ekki um tjónsbætur að ræða.  Var hinn áfrýjaði dómur því staðfestur um annað en greiðslu vaxta samkvæmt 1.  mgr. 8. gr. laga nr. 38/2001.
+
+Heimild: https://island.is/domar/g-efd6dbb0-d8f6-4460-acd0-7f9b59d9cb0f
