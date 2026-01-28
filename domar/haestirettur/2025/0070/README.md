@@ -1,0 +1,7 @@
+Mál nr. 70/2025, Hæstiréttur, dómur 2026-01-28.
+
+Efnisorð: Kærumál, Aðild, Aðildarhæfi, Frávísunarúrskurður felldur úr gildi
+
+Reifun: Kærður var úrskurður Landsréttar þar sem máli var vísað frá héraðsdómi á þeim grundvelli að veðskuldabréfasjóðinn V skorti aðildarhæfi og hafnað kröfu V um breytingu á aðild þannig að K, rekstraraðili sjóðsins, kæmi í hans stað. Í málinu var ágreiningur um hvort unnt væri að bæta úr slíkum skorti með tilkynningu um breytta aðild undir rekstri málsins fyrir Landsrétti. Hæstiréttur taldi að af ákvæðum laga nr. 45/2020 um rekstraraðila sérhæfðra sjóða leiddi að K ætti að réttu lagi að eiga aðild að dómsmálum vegna sjóðsins. Í þessum efnum hafi ekki sérstaka þýðingu hvort mál séu rekin samkvæmt XXIV. kafla laga nr. 21/1991 um gjaldþrotaskipti o.fl. eða sem almennt einkamál. Ekki var fallist á þá forsendu hins kærða úrskurðar að það kynni að raska grundvelli málsins að nýr aðili kæmi að því á áfrýjunarstigi enda hefði ekki verið bent á hvernig breytingin myndi fela í sér slíka röskun og taldi Hæstiréttur því unnt að breyta aðild fyrir Landsrétti með því að verða við beiðni V um að tilgreina K í hans stað sem varnaraðila þar fyrir réttinum í þingbók og síðar í dómi í málinu. Var hinn kærði úrskurður því felldur úr gildi og lagt fyrir Landsrétt að taka málið til efnislegrar meðferðar.
+
+Heimild: https://island.is/domar/s-A86FAF70-B46A-4156-9B9B-779A9E6BAEF3
