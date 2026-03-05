@@ -1,0 +1,7 @@
+Mál nr. 900/2025, Landsréttur, dómur 2026-03-05.
+
+Efnisorð: Félag, Frávísunarúrskurður héraðsdóms felldur úr gildi, Kærumál, Lögvarðir hagsmunir, Samþykktir
+
+Reifun: Málið varðaði kröfu B o.fl., félagsmanna í K, um  ógildingu samnings K við E ehf. Í úrskurði Landsréttar var rakið að starfsemi K  félli undir lög nr. 110/2021 um félög til almannaheilla, en í 17. gr. þeirra  laga væri félagsmönnum tryggður tiltekinn réttur til málshöfðunar, þar á meðal  um ákvarðanir sem rýrðu sérstaka hagsmuni sem félagsmaður ætti samkvæmt  samþykktum félagsins eða sem raskaði jafnræði félagsmanna. Ljóst þótti að efni  samningsins kynni að skipta miklu fyrir rekstur og starfsemi kirkjunnar og þar  með réttindi og réttarstöðu almennra félagsmanna hennar, sem höfðu í samræmi  við samþykktir kirkjunnar staðið að miklu leyti undir rekstri hennar. Óumdeilt  var að almennir félagsmenn höfðu ekki verið upplýstir um að til stæði að gera  umþrættan samning við E ehf. og hann undirritaður án kynningar eða umræðu innan  félagsins. Með því kváðust B o.fl. hafa verið sviptir rétti sem almennir  félagsmenn til að koma að ákvörðunartöku í félaginu um efni sem varðaði  hagsmuni þeirra. Þá hefði jafnræði félagsmanna verið raskað. Með vísan til  framangreinds teldust sóknaraðilar hafa lögvarða hagsmuni af úrlausn málsins.  Var úrskurður héraðsdóms um hið gagnstæða því felldur úr gildi og lagt fyrir  hann að taka málið til efnislegrar meðferðar.
+
+Heimild: https://island.is/domar/g-4606642d-f9b9-41d0-a9ae-a7acdab25bfa
