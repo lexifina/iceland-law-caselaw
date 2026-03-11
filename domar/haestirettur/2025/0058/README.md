@@ -1,0 +1,7 @@
+Mál nr. 58/2025, Hæstiréttur, dómur 2026-03-11.
+
+Efnisorð: Fíkniefnalagabrot, Ávana- og fíkniefni, Vörslur, Vopnalagabrot, Umferðarlagabrot, Samverknaður, Ákvörðun refsingar
+
+Reifun: X, Y og Z voru sakfelldir fyrir stórfellt fíkniefnalagabrot samkvæmt 173. gr. a almennra hegningarlaga nr. 19/1940 með því að hafa haft í vörslum sínum í sölu- og dreifingarskyni 2943,38 grömm af MDMA-kristöllum. Z var til viðbótar sakfelldur fyrir brot gegn sama ákvæði með því að hafa haft í vörslum sínum í sölu- og dreifingarskyni 1.781 töflu af MDMA, fyrir fíkniefnalagabrot með því að hafa haft í vörslum sínum ýmis önnur fíkniefni í sölu- og dreifingarskyni sem og fyrir umferðarlagabrot. Þá var Y einnig sakfelldur fyrir fíkniefnalagabrot með því að hafa haft í vörslum sínum nánar tilgreind fíkniefni og vopnalagabrot. Í málinu var annars vegar deilt um sýknukröfu Y vegna fyrrgreinds brots gegn 173. gr. a almennra hegningarlaga og hins vegar ákvörðun refsingar. Með nánar tilgreindum athugasemdum staðfesti Hæstiréttur niðurstöðu hins áfrýjaða dóms um sakfellingu Y. Við ákvörðun refsingar leit Hæstiréttur meðal annars til þess að úr MDMA-kristöllunum hefði mátt framleiða ríflega 23.000 MDMA-töflur og því um að ræða verulegt magn efnis sem og til nýlegra dóma réttarins í sambærilegum málum. Með hliðsjón af því var refsing allra ákærðu þyngd frá því sem ákveðið hefði verið í hinum áfrýjaða dómi og refsing ákærðu X og Y ákveðin fangelsi í þrjú ár en Z fangelsi í þrjú og hálft ár.
+
+Heimild: https://island.is/domar/s-5E63A450-5EF6-417E-8B1E-97A51C342B27
