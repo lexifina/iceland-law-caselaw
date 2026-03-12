@@ -1,0 +1,7 @@
+Mál nr. 690/2025, Landsréttur, dómur 2026-03-12.
+
+Efnisorð: Ávana- og fíkniefni, Fíkniefnalagabrot, Rannsókn, Refsiákvörðun, Upptaka
+
+Reifun: W var gefið að sök að  hafa staðið að innflutningi á 5.200 ml af amfetamínbasa, ætluðum til  söludreifingar í ágóðaskyni, sem barst með póstsendingu frá Póllandi en  nafngreindur maður hér á landi var skráður viðtakandi hennar fyrir tilstuðlan  W. Í hinum áfrýjaða dómi var W sakfelldur samkvæmt ákæru og gert að sæta  fangelsi í fimm ár. Með vísan til forsendna hins áfrýjaða dóms taldi  Landsréttur sannað að W hefði staðið að innflutningi efnisins með þeim hætti  sem greindi í ákæru. Taldi Landsréttur ekkert fram komið sem fengi hróflað við  sönnunarmati héraðsdóms og gætu athugasemdir W við rannsókn málsins, þar með  talið um skort á könnun á aðkomu annarra, engu breytt um að það brot sem ákæra  lyti að hefði verið fullframið þegar efnið barst með pósti til landsins. Var  niðurstaða hins áfrýjaða dóms um sakfellingu W því staðfest og brotið talið  réttilega heimfært til 173. gr. a almennra hegningarlaga nr. 19/1940. Þá  staðfesti Landsréttur einnig niðurstöðu hins áfrýjaða dóms um refsingu W,  fangelsi í fimm ár, upptöku og sakarkostnað, en við ákvörðun refsingar var í  dómi Landsréttar litið til 1. og 3. töluliðar 1. mgr. 70. gr. almennra  hegningarlaga auk þeirra sjónarmiða sem rakin voru í hinum áfrýjaða dómi.
+
+Heimild: https://island.is/domar/g-f93c8a05-3682-4253-bac8-446c6e8535dd
