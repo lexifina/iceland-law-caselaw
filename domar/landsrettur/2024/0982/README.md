@@ -1,0 +1,7 @@
+Mál nr. 982/2024, Landsréttur, dómur 2026-03-26.
+
+Efnisorð: Gjaldþrotaskipti, Riftun, Þrotabú
+
+Reifun: Í málinu var deilt um riftunar- og endurgreiðslukröfu þb.  W hf. á hendur GTAA, vegna þriggja nánar tilgreindra greiðslna flugfélagsins W  til GTAA. Riftunarkrafa þrotabúsins byggðist á 134. gr. laga um  gjaldþrotaskipti o.fl., en til vara á 141. gr. sömu laga. Landsréttur leit til  þess að W var í fullum rekstri fram á síðasta dag, og að við mat á því hvort  greiðslugeta W hefði skerst verulega með ofangreindum greiðslum yrði að horfa  til lengra tímabils í rekstri W en þess augnabliks þegar greiðslurnar fóru  fram. Taldi Landsréttur, meðal annars með vísan til þeirra gagna og upplýsinga  sem lágu fyrir um það fé sem var til ráðstöfunar á þeim tíma sem skipti máli,  að þrotabúið hefði ekki sýnt fram á að greiðslugeta W hefði skerst verulega í  skilningi 134. gr. laga um gjaldþrotaskipti o.fl. Landsréttur leit jafnframt  til þess að vinna við fjárhagslega endurskipulagningu W hefði verið í gangi á  þeim tíma sem greiðslurnar fóru fram, og að sú vinna var undir eftirliti  Samgöngustofu. Var hvorki talið að þrotabúið hefði sýnt fram á að framganga  GTAA hefði vikið svo frá eðlilegum viðskiptaháttum, né háttsemi W verið svo  ámælisverð, að uppfyllt teldist skilyrði 141. gr. laga um gjaldþrotaskipti  o.fl. um ótilhlýðileika. Var GTAA því sýknað af kröfum þrotabúsins.
+
+Heimild: https://island.is/domar/g-138b55f2-1476-41d9-bc3e-f5b6b2895981
