@@ -1,0 +1,7 @@
+Mál nr. 637/2025, Landsréttur, dómur 2026-03-26.
+
+Efnisorð: Akstur undir áhrifum lyfja, Blóðsýni, Handtaka, Skaðabótakrafa
+
+Reifun: A höfðaði mál gegn Í og krafðist miskabóta vegna  ólögmætrar handtöku og blóðsýnatöku vegna gruns um lyfjaakstur, en rannsókn  málsins var síðar felld niður. Í dómi Landsréttar kom fram að við afskipti  lögreglu gat A ekki framvísað vottorði um að hann tæki umrædd lyf að læknisráði  en væri þrátt fyrir það hæfur til aksturs. Hefði slíku vottorði fyrst verið framvísað  tíu dögum eftir afskipti lögreglu. Féllst Landsréttur á þær röksemdir  héraðsdóms að með hliðsjón af 8. og 9. mgr. 101. gr.  umferðarlaga nr. 77/2019 hafi A átt þess kost að framvísa vottorði læknis með skýringum  á sjúkdómi sínum og ástandi og verkun lyfjanna á hann og þar með haft áhrif á  grunsemdir lögreglu um ólögmætan lyfjaakstur. Einnig að með því að aka bifreið  án þess að hafa slíkt vottorð undir höndum hafi A mátt reikna með að þurfa að  sæta rannsóknar- og þvingunaraðgerðum lögreglu. Yrði því að líta svo á að með  framangreindri háttsemi, ásamt því að nefna neyslu á fíkniefnum þegar lögregla  hafði af honum afskipti, hafi A valdið eða stuðlað sjálfur að þeim aðgerðum  lögreglu sem hann reisti kröfu sína á. Að því gættu en að öðru leyti með vísan  til forsendna hins áfrýjaða dóms var hann staðfestur um sýknu Í.
+
+Heimild: https://island.is/domar/g-48e6dc09-323d-4995-baf7-bdf715365715
