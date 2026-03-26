@@ -1,0 +1,7 @@
+Mál nr. 564/2025, Landsréttur, dómur 2026-03-26.
+
+Efnisorð: Aðild, Galli, Lausafjárkaup, Riftun, Samningur, Stöðuumboð, Tilboð, Vanefnd
+
+Reifun: H ehf. lýsti yfir riftun á kaupum á gólfþvottavél vegna  galla. Í málinu var deilt um það hvort að bindandi samningur hefði komist á um  kaup H ehf. á gólfþvottavél af R ehf. á grundvelli stöðuumboðs starfsmanns R  ehf. Héraðsdómur féllst á það með R ehf. að starfsmaður þess hefði farið út  fyrir umboð sitt þegar hann seldi H ehf. vélina og var R ehf. því sýknað á  grundvelli aðildarskorts. Í dómi Landsréttar kom fram að starfsmaður R ehf.  hefði stöðu sinnar vegna haft heimild til að annast sölu á vörum til H ehf. Þá  væri ágreiningslaust að R ehf. seldi ekki gólfþvottavélar undir því merki sem  um ræddi í málinu og hefði aldrei gert. Það lægi því fyrir að starfsmaðurinn hefði  umrætt sinn farið út fyrir stöðuumboð sitt sem starfsmaður R ehf.  Skuldbindingargildi tilboðsins réðist hins vegar af því hvort H ehf. hefði  verið ljóst eða mátt vera ljóst þegar samningur komst á að starfsmaðurinn hefði  farið út fyrir takmörk stöðuumboðs síns. Niðurstaða Landsréttar var sú að R  ehf. væri bundið við þann samning sem starfsmaðurinn gerði við H ehf. Því var H  ehf. unnt að beita vanefndaúrræðum á grundvelli laga um lausafjárkaup gagnvart  R ehf. sem seljanda vörunnar og rifta kaupunum og krefjast endurgreiðslu  kaupverðsins. Var R ehf. því dæmt til að greiða H ehf. samtals 6.933.584 krónur  ásamt nánar tilgreindum vöxtum og dráttarvöxtum.
+
+Heimild: https://island.is/domar/g-4c30b5b1-bc25-432d-9d9d-73823a012b01
