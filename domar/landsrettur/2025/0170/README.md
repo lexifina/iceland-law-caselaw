@@ -1,0 +1,7 @@
+Mál nr. 170/2025, Landsréttur, dómur 2026-03-26.
+
+Efnisorð: Laun, Samningssamband, Sönnun
+
+Reifun: G krafði A ehf. um greiðslur vegna vinnu í þágu A ehf. á  nánar tilgreindu tímabili, en hún og fyrirsvarsmaður félagsins höfðu verið í  sambúð á þeim tíma. Var krafa hennar byggð á því að hún hefði starfað sem  fjármálastjóri A ehf. samkvæmt munnlegum samningi sem hefði komist á milli GX  Holding Limited og fyrirsvarsmanns A ehf. um miðbik árs 2018. Eins og atvikum  væri háttað í málinu féllst Landsréttur á með héraðsdómi að G bæri  sönnunarbyrði fyrir því að samningur hefði komist á milli A ehf. og GX Holding  Limited með því efni sem hún byggði á. Í dómi Landsréttar kom fram að til þess  væri að líta að reikningar GX Holding Limited, á nánar tilgreindu tímabili, hefðu  hvorki verið gefnir út reglulega né sendir fyrirsvarsmanni A ehf. Af yfirliti  vegna hreyfinga lánardrottna úr bókhaldi A ehf. yrði einnig ráðið að reikningar  frá árinu 2018 hefðu fyrst verið færðir í bókhaldið í ágúst 2019, reikningar  frá 2019 færðir í febrúar 2020 og reikningar frá 2020 færðir í janúar 2022. Þá  yrði ekki séð að önnur gögn sem G hefði lagt fram renndu stoðum undir að samið  hefði verið um greiðslur fyrir vinnuframlag hennar. Þá fengju staðhæfingar  hennar um að ársreikningar A ehf. endurspegluðu skuld vegna krafna GX Holding  Limited ekki stoð í framlögðum gögnum. Að þessu gættu var hinn áfrýjaði dómur  staðfestur með vísan til forsendna hans.
+
+Heimild: https://island.is/domar/g-58d351f4-6303-41ca-a265-597cb307b98b
