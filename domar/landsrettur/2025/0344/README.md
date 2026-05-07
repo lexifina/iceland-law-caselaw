@@ -1,0 +1,7 @@
+Mál nr. 344/2025, Landsréttur, dómur 2026-05-07.
+
+Efnisorð: Ábyrgðartrygging, Eigin sök, Líkamstjón, Sakarskipting, Skaðabótaábyrgð, Skaðabótamál, Stórkostlegt gáleysi, Viðurkenningarkrafa, Vinnuslys
+
+Reifun:   A krafðist viðurkenningar á rétti til skaðabóta úr ábyrgðatryggingu B ehf. hjá V hf. vegna líkamstjóns sem A varð fyrir árið 2019 í vinnuslysi við störf hjá B ehf. er vörubretti féll á A við affermingu vöruflutningabifreiðar en í vagninum voru raðir af mjólkurvögnum á hjólum sem á hvíldu vörubretti. Í hinum áfrýjaða dómi, sem staðfestur var í Landsrétti með vísan til forsendna, kom meðal annars fram að þegar horft yrði heildstætt á málið væri óhjákvæmilegt að B ehf. yrði látið bera hallann af því að tildrög slyssins væru ekki nægilega upplýst hvað varðar ástand farmsins og hvernig brettunum hefði verið stillt upp á mjólkurvagnaraðirnar. Var B ehf. því talið bera sakarábyrgð á tjóni A vegna slyssins. Á hinn bóginn var talið að A hefði sýnt af sér stórkostlegt gáleysi með háttsemi sinni með því að hafa farið á bak við vagnaröðina til að ýta henni út og hefði A mátt gera sér ljóst að hætta gæti af þessu stafað, sér í lagi þegar litið væri til þess að A hefði kveðið það hafa verið „tímaspursmál“ hvenær brettin dyttu. Þá hefði það verklag A að standa ein að affermingunni átt stóran þátt í því að slysið varð og tjóni hennar. Var A því látin bera helmings hluta tjónsins sjálf.
+
+Heimild: https://island.is/domar/g-698f5cae-506d-4e72-a5a7-a0c73deb8fe1
