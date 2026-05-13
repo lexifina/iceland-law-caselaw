@@ -1,0 +1,7 @@
+Mál nr. 236/2025, Landsréttur, dómur 2026-05-13.
+
+Efnisorð: Fasteign, Galli, Málsástæða, Matsgerð, Sönnun, Sönnunarfærsla
+
+Reifun:   Húsfélagið M krafðist skaðabóta úr hendi B ehf. vegna ætlaðra galla á sameign fasteignar að Miðbraut 28 en kröfunni var beint að B ehf. sem eiganda hússins og seljanda íbúða í því. Skaðabótakrafa M var reist á niðurstöðum matsgerðar dómkvadds matsmanns sem taldi margvíslega annmarka á sameigninni, einkum varðandi frávik frá hönnunargögnum. Í dómi Landsréttar var litið til þess að B ehf. hefði ekki verið meðal matsþola í matsmálinu sem var undanfari dómkvaðningar matsmanns. Með því hefði B ehf. hvorki haft tækifæri til að koma að sjónarmiðum sínum við val á matsmanni né við matið sjálft, en engu var talið skipta í því tilliti að fyrirsvarsmaður félagsins hefði mætt á einn matsfund í umboði framkvæmdastjóra annars félags sem var meðstefndi í héraði. Taldi Landsréttur jafnframt að þar sem B ehf. hefði ekki átt aðild að matsmálinu hefði félagið ekki átt þess kost að leggja fram gögn í því og ekki átt þess kost að beiðast yfirmatsgerðar er matsgerð hins dómkvadda matsmanns lá fyrir. Af þeim sökum yrði matsgerðin ekki lögð til grundvallar niðurstöðu málsins gagnvart B ehf. Þar sem M hafði ekki reist skaðabótakröfu sína á öðrum haldbærum sönnunargögnum þótti húsfélagið ekki hafa fært sönnur á að það ætti skaðabótakröfu á hendur B ehf. Var B ehf. því sýknað af kröfum M.   
+
+Heimild: https://island.is/domar/g-73f2d2a9-7ea2-4f8e-b0e0-5ecef389a282
