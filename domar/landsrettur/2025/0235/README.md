@@ -1,0 +1,7 @@
+Mál nr. 235/2025, Landsréttur, dómur 2026-05-21.
+
+Efnisorð: Frávísunarkröfu hafnað, Kröfugerð, Skaðabætur, Vörumerki
+
+Reifun:   Aðilar máls deildu í héraði um notkun B Reykjavík ehf. og S á vörumerkinu b5 í eigu K ehf. Fyrir Landsrétti var eingöngu til úrlausnar sú krafa K ehf. að S yrði gert að greiða honum 9.868.829 krónur fyrir ólögmæta notkun á vörumerkinu. Í dómi Landsréttar var fallist á með K ehf. að með notkun á tákninu b5 og líkum merkjum í rekstri skemmtistaðarins B5 Club Reykjavík hefði falist brot gegn vörumerkjarétti hans í skilningi 1. mgr. 43. gr. laga nr. 45/1997 um vörumerki. B Reykjavík ehf. hefði haldið utan um rekstur skemmtistaðarins en S verið skráður raunverulegur eigandi alls hlutafjár í félaginu samkvæmt fyrirtækjaskrá og kynnt sig og komið fram sem eigandi skemmtistaðarins. Þrátt fyrir skriflegar athugasemdir K ehf. og lögbann sem lagt hefði verið við notkun vörumerkisins, sem unað hefði verið af B Reykjavík ehf., hefði vörumerkið b5 verið notað áfram til kynningar á staðnum, auk þess sem fatnaður starfsfólks hefði verið merktur tákninu. Loks hefði S sjálfur tilkynnt á samfélagsmiðlum að nafni skemmtistaðarins hefði verið breytt í b5. Taldi rétturinn ljóst að S hefði meðvitað og af ásetningi brotið gegn vörumerkjarétti K ehf. og hagnýtt vörumerki hans. Féllst rétturinn á þá kröfu K ehf. að S yrði gert að greiða honum hæfilegt endurgjald fyrir ólögmæta notkun vörumerkisins, sem með hliðsjón af atvikum var hæfilega ákveðið 500.000 krónur.
+
+Heimild: https://island.is/domar/g-0734fa25-0070-4030-86c0-7a4b5eca01b0
