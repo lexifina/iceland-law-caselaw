@@ -1,0 +1,7 @@
+Mál nr. 369/2025, Landsréttur, dómur 2026-05-21.
+
+Efnisorð: Einkahlutafélag, Sekt, Skattalög, Staðgreiðsla opinberra gjalda, Virðisaukaskattur
+
+Reifun:   E voru gefin að sök meiri háttar brot gegn skattalögum sem daglegur stjórnandi B ehf. Með hinum áfrýjaða dómi var E sakfelldur samkvæmt ákæru og gert að sæta fangelsi í 10 mánuði en fullnustu refsingarinnar var frestað skilorðsbundið í tvö ár. Ásamt því var hann dæmdur til greiðslu sektar. Byggði E varnir sínar á því að hann hefði ekki borið ábyrgð á skilum félagsins á innheimtum virðisaukaskatti, afdreginni staðgreiðslu eða skilagreinum til skattyfirvalda. Hefði hann enga fjármálastjórn haft með höndum og hvorki fært né haldið utan um bókhald félagsins. Í dómi Landsréttar var rakið að E hefði ítrekað komið fram fyrir hönd félagsins í samskiptum við viðskiptamenn og þá bæru ýmis tölvupóstsamskipti með sér að E hefði haft með fjárhagsleg málefni félagsins að gera. Til viðbótar hefði E verið í samskiptum við skattyfirvöld ásamt því að semja um og viðurkenna skattskuld félagsins gagnvart þeim. Var ekki talið samkvæmt gögnum málsins og framburði meðákærða í héraði eða annarra vitna að E hefði einungis sinnt verkstjórn og skipulagi þjónustu hjá félaginu. Samkvæmt því en að öðru leyti með vísan til forsendna hins áfrýjaða dóms var hann staðfestur um sakfellingu E og heimfærslu brota til refsiákvæða. Þá var ákvörðun héraðsdóms um fangelsisrefsingu E staðfest og hann dæmdur til greiðslu sektar. 
+
+Heimild: https://island.is/domar/g-6cb618b3-192d-4549-b257-dec2ee0751ed
