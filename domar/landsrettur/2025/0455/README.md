@@ -1,0 +1,7 @@
+Mál nr. 455/2025, Landsréttur, dómur 2026-06-04.
+
+Efnisorð: Kaupsamningur, Samkeppni, Sönnun, Sönnunarbyrði, Trúnaðarskylda
+
+Reifun:   Í málinu var deilt um uppgjör eftirstöðva kaupverðs vegna kaupa L á eignarhlutum I í félaginu I ehf. Laut ágreiningurinn að því hvort I hefði brotið gegn umsömdum trúnaðarskyldum um samkeppnisbann sem firrti hana rétti til greiðslu eftirstöðva kaupverðsins. Með hinum áfrýjaða dómi var L gert að greiða I eftirstöðvar kaupverðsins auk nánar tilgreindra vaxta. Í dómi Landsréttar var vísað til þess að ákvæði um samkeppnisbann hefðu í dómaframkvæmd gjarnan verið túlkuð þröngt og að sá sem héldi fram broti gegn slíku ákvæði bæri almennt sönnunarbyrði fyrir þeirri staðhæfingu sinni. Ekki var talið að nánar greind áskorun L í héraði og sú staðreynd að I gaf þar ekki aðilaskýrslu breytti neinu um sönnunarstöðu í málinu. Landsréttur tók fram að samkeppnisákvæðið hefði falið í sér að I væri óheimilt í þrjú ár að stunda eða taka þátt í nánar tilgreindri starfsemi. Ekki lægju fyrir gögn sem styddu það að I hefði tekið þátt í slíkri starfsemi á tímabilinu. Þá hefði stofnun eiginmanns hennar á tveimur einkahlutafélögum á tímabilinu ekki falið í sér brot á samningsákvæðinu og yrði raunar ekki séð að eiginmaðurinn eða félögin hefðu hafið starfsemi í skilningi ákvæðisins á umræddu þriggja ára tímabili. Að framangreindu gættu en að öðru leyti með vísan til forsendna hins áfrýjaða dóms var hann staðfestur.
+
+Heimild: https://island.is/domar/g-c3d3b294-7390-4f92-ac67-abcb98c64c7f
