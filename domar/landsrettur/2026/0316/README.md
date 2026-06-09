@@ -1,0 +1,7 @@
+Mál nr. 316/2026, Landsréttur, dómur 2026-06-09.
+
+Efnisorð: Aðfarargerð, Kærumál, Litis pendens áhrif, Útburðargerð
+
+Reifun:   Kærður var úrskurður héraðsdóms þar sem hafnað var kröfu S um að L yrði gert að víkja af fasteigninni að Álhellu 5a og S sett inn í óskoruð umráð eignarinnar. Málið sneri einkum að því hvort þingfesting einkamáls sem S höfðaði gegn L, þar sem félagið krafðist dóms meðal annars um skyldu L til afhendingar á áðurgreindri fasteign að viðlögðum dagsektum, hefði svokölluð litis pendens áhrif samkvæmt 4. mgr. 94. gr. laga nr. 91/1991 um meðferð einkamála þannig að synja bæri kröfu S um beina aðför. Í hinum kærða úrskurði var komist að þeirri niðurstöðu að krafa S í einkamálinu væri efnislega sú sama og krafa hans um beina aðför. Í ljósi þessa og með gagnályktun frá 79. gr. laga nr. 90/1989 um aðför hefði þingfesting einkamálsins litis pendens áhrif og gæti bein aðför því ekki náð fram að ganga. Í úrskurði Landsréttar kom meðal annars fram að ekki hefði áhrif að einkamálið hefði verið höfðað eftir að beiðni S um beina aðför var móttekin í héraðsdómi, enda hefði einkamálið verið þingfest áður en aðfararbeiðnin var tekin fyrir á dómþingi í héraði. Ekki var heldur fallist á að nánar tilgreind yfirlýsing S í einkamálinu hefði áhrif við úrlausn málsins. Að þessu gættu en að öðru leyti með vísan til forsendna hins kærða úrskurðar var hann staðfestur.
+
+Heimild: https://island.is/domar/g-9d7f5ac3-955a-41b8-b39f-e5c2fc2565e1
