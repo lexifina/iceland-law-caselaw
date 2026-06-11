@@ -1,0 +1,7 @@
+Mál nr. 403/2025, Landsréttur, dómur 2026-06-11.
+
+Efnisorð: Laun, Lögskýring, Uppsagnarfrestur, Uppsögn
+
+Reifun:   H ehf. fékk fjárstuðning frá Í á grundvelli laga nr. 50/2020 um stuðning úr ríkissjóði vegna greiðslu hluta launakostnaðar á uppsagnarfresti. Með ákvörðun Skattsins 15. nóvember 2021 var fjárstuðningurinn endurákvarðaður vegna launakostnaðar á uppsagnarfresti tveggja uppkominna dætra eiganda H ehf., þar sem sá kostnaður var ekki talinn styrkhæfur. H ehf. endurgreiddi þann hluta fjárstuðningsins í samræmi við ákvörðun Skattsins og höfðaði í kjölfarið mál á hendur Í til ógildingar á ákvörðuninni og endurgreiðslu stuðningsins. Deildu aðilar einkum um það hvaða skilning bæri að leggja í orðið launakostnað í 1. mgr. 4. gr. laga nr. 50/2020 en hugtakið var skilgreint í 4. tölulið 3. gr. laganna. Héraðsdómur komst að þeirri niðurstöðu að hinn umþrætti launakostnaður hafi verið styrkhæfur og tók kröfur H ehf. til greina. Í dómi Landsréttar var meðal annars tekið fram að hvorki í lögunum né lögskýringargögnum væri kveðið á um að slíkur kostnaður vegna tiltekinna launamanna væri undanskilinn. Yrði fallist á þann skýringarkost sem Í teldi réttan yrði að gagnálykta frá skilgreiningu 4. töluliðar 3. gr. laganna en sá lögskýringarkostur fengist ekki staðist gagnvart uppkomnum dætrum eiganda H ehf. Þá var af hálfu Í ekki á því byggt að skort hafi á að öðrum skilyrðum laga nr. 50/2020 væri fullnægt. Var hinn áfrýjaði dómur því staðfestur.
+
+Heimild: https://island.is/domar/g-5b74efc2-4518-4a9d-9531-45ae0d0a1323
