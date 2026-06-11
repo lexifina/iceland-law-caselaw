@@ -1,0 +1,7 @@
+Mál nr. 380/2025, Landsréttur, dómur 2026-06-11.
+
+Efnisorð: Kjarasamningur, Laun, Orlof, Ráðningarsamningur, Tómlæti, Veikindalaun, Vinnulaun
+
+Reifun:   A ehf. og B deildu um rétt B til kjarasamningsbundinna launahækkana, greiðslu launa, launa í veikindaforföllum og launa í uppsagnarfresti á nánar tilgreindu tímabili, auk greiðslu orlofs- og desemberuppbótar. Einnig hvort H hefði sýnt af sér tómlæti sem hefði þýðingu fyrir rétt hans til greiðslna. Með hinum áfrýjaða dómi var fallist á kröfur B að öðru leyti en því að A ehf. var sýknað af kröfu um launahækkanir á grundvelli kjarasamnings. Í dómi Landsréttar var lagt til grundvallar að H hefði átt rétt til þeirra launabreytinga sem um ræddi samkvæmt þeim kjarasamningi sem gilti um kjör H og bókunar við hann um almenna launahækkun. Þá taldi Landsréttur að einu gilti þó laun B hefðu verið hærri en lágmarkslaun og hann notið vissra launahækkana á starfstíma sínum en litið var til þess að fyrir dómi áréttaði A ehf. að það hefði ekki ætlað sér að mæta kjarasamningsbundnum launahækkunum með breytingu á launum B eða nýta heimild í bókuninni til að flýta hækkun launa. Var krafa B um greiðslu í samræmi við kjarasamningsbundnar launahækkanir því tekin til greina. Að öðru leyti staðfesti Landsréttur niðurstöðu hins áfrýjaða dóms, þar á meðal um ætlað tómlæti B, með vísan til forsendna. 
+
+Heimild: https://island.is/domar/g-c2c34afc-c59c-412c-a1d5-c831ba5832c9
