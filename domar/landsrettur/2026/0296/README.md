@@ -1,0 +1,7 @@
+Mál nr. 296/2026, Landsréttur, dómur 2026-06-12.
+
+Efnisorð: Frávísunarúrskurður felldur úr gildi, Kærumál, Samkeppni, Stefna, Stjórnvaldssekt
+
+Reifun:   Kærður var úrskurður héraðsdóms þar sem máli Samkeppniseftirlitsins gegn Samskip Holding B.V., Samskipum hf., Samskipum innanlands ehf. og Jónum Transport hf. var vísað frá dómi vegna annmarka. Frávísunin var einkum byggð á því að stefna sóknaraðila fæli í sér óhóflegan skriflegan málflutning í andstöðu við meginreglu einkamálaréttarfars um munnlega málsmeðferð. Þá vísaði héraðsdómur einnig til þess að framlagningu gagna af hálfu sóknaraðila hefði verið ábótavant, ásamt því að fundið er að því að sóknaraðili noti á köflum aðeins skammstafanir nafna í stefnu sinni. Í úrskurði Landsréttar kom fram að dómstólar yrðu að meta hvert atvik fyrir sig við mat á því hvort of langt væri gengið í átt að skriflegum málflutningi. Landsréttur taldi að samhengi málsatvika og málsástæðna sóknaraðila, sem og tilvísun til réttarreglna, væru nægilega ljós til þess að varnaraðilar gætu tekið til efnisvarna. Ekki væri heldur talið að notkun skammstafana á nöfnum í stefnu leiddi til þess að lýsing sakarefnisins yrði óskýr. Var það niðurstaða Landsréttar að málatilbúnaður sóknaraðila væri hvorki í heild né um einstök atriði haldinn slíkum annmörkum að tilefni hefði verið til að vísa málinu frá héraðsdómi. Var hinn kærði úrskurður því felldur úr gildi og lagt fyrir héraðsdóm að taka málið til efnismeðferðar. 
+
+Heimild: https://island.is/domar/g-6f8dcca0-ea87-4dbb-a1ef-ca87a5821c5f
