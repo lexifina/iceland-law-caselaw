@@ -1,0 +1,7 @@
+Mál nr. 3/2026, Hæstiréttur, dómur 2026-06-24.
+
+Efnisorð: Stjórnvaldsákvörðun, Lögvarðir hagsmunir, Frávísun frá Hæstarétti
+
+Reifun: Í málinu var deilt um gildi ákvörðunar utanríkisráðherra um að synja I um að taka sæti í stjórn félagsins V. Aðdragandi þess var að bankinn A tók ákvörðun um að frysta fjármuni V á grundvelli 10. gr. laga nr. 68/2023 um framkvæmd alþjóðlegra þvingunaraðgerða og frystingu fjármuna. Utanríkisráðherra veitti tímabundna undanþágu frá þeirri ráðstöfun til að V gæti staðið straum af greiðslum vegna almenns rekstrar félagsins. Hún var þó bundin ýmsum skilyrðum og meðal þeirra var að ekki yrði gerð breyting á stjórn V nema með heimild ráðuneytisins. Á grunni þess skilyrðis var synjað beiðni I um að taka sæti í stjórn V. Með hinum áfrýjaða dómi var hafnað kröfu I um ógildingu ákvörðunar ráðherra. Hæstiréttur rakti að undanþága ráðherra hefði runnið út 10. nóvember 2025. Af því leiddi að skilyrði fyrir henni féllu þá jafnframt niður, þar með talið það að engar breytingar yrðu gerðar á stjórn V nema með leyfi ráðherra. Ekkert lægi fyrir um að nokkuð stæði því í vegi af hálfu íslenska ríkisins að I tæki sæti í stjórn V. Var því talið að I ætti ekki lengur lögvarða hagsmuni af því að fá skorið úr um gildi ákvörðunar ráðherra þess efnis að honum væri óheimilt að taka sæti í stjórn V. Þá lá ekki fyrir að einhver önnur réttaráhrif væru bundin við ákvörðun ráðherra sem áfram hefðu þýðingu um stöðu hans eða hagsmuni að lögum. Málinu var því vísað frá Hæstarétti.
+
+Heimild: https://island.is/domar/s-90B64C86-61A8-4096-B5BB-05DD16953F9F
