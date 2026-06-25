@@ -1,0 +1,7 @@
+Mál nr. 566/2025, Landsréttur, dómur 2026-06-25.
+
+Efnisorð: Heimvísun, Lögmæt forföll, Ómerking héraðsdóms, Útivist í héraði
+
+Reifun:   Útivist varð af hálfu D ehf. og D o.fl. í þinghaldi í héraði 22. nóvember 2024. Í úrskurði Landsréttar kom meðal annars fram að báðir lögmenn hefðu staðfest boðun í framangreint þinghald en ekki mætt til þinghaldsins, þar á meðal lögmaður D ehf., eins og héraðsdómari hafði fyrirfram gert ráð fyrir. Þar sem þingsókn féll niður af hálfu D ehf. hefði héraðsdómara borið að fara svo að sem segir í b-lið 1. mgr. 105. gr. laga nr. 91/1991 um meðferð einkamála og fella málið niður nema um lögmæt forföll hefði verið að ræða í skilningi 2. mgr., sbr. 1. mgr. 97. gr. laga nr. 91/1991, en í þingbók málsins kæmi ekkert fram um að svo hefði verið og heldur ekki í svari lögmanna aðila til héraðsdóms. Ef sú hefði verið raunin hefði dómara borið að fresta málinu og boða til nýs þinghalds, sbr. 3. mgr. sömu greinar. Héraðsdómari hefði hvorugt gert. Væri því óhjákvæmilegt að ómerkja meðferð málsins frá og með fyrrgreindu þinghaldi 22. nóvember 2024 og leggja fyrir héraðsdóm að taka það til meðferðar á ný en ekki fengi breytt þessu mati þótt lögmenn hefðu samþykkt að úrskurðurinn yrði kveðinn upp á aðsetri Héraðsdóms Norðurlands vestra á Sauðárkróki, enda hefði lögmönnum verið fær sú leið að mæta til þinghaldsins með þeim hætti sem um getur í 4. mgr. 8. gr. laga nr. 91/1991.
+
+Heimild: https://island.is/domar/g-20ce6f04-7a09-4928-af08-5a0a5c401e46
