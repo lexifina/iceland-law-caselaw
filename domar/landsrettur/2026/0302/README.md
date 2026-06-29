@@ -1,7 +1,7 @@
-Mál nr. 302/2026, Landsréttur, dómur 2026-09-09.
+Mál nr. 302/2026, Landsréttur, dómur 2026-06-29.
 
-Efnisorð: Flýtimeðferð, Kærumál
+Efnisorð: Hæfi dómara, Kærumál, Vanhæfi
 
-Reifun:   Staðfestur var úrskurður héraðsdóms þar sem hafnað var beiðni A um að dómsmál sem hann áformaði að höfða til viðurkenningar á rétti sínum til skaðabóta úr hendi Í sætti flýtimeðferð samkvæmt XIX. kafla laga nr. 91/1991.
+Reifun:   Hafnað var kröfu Þ um að allir dómarar Landsréttar víki sæti í málinu.
 
-Heimild: https://island.is/domar/g-af096351-4753-43b1-870c-c16cd1210652
+Heimild: https://island.is/domar/g-eb505edd-1fd8-4aac-91d1-f5f103d7b9b7
