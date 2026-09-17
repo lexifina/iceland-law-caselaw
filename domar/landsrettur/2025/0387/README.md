@@ -1,0 +1,7 @@
+Mál nr. 387/2025, Landsréttur, dómur 2026-09-17.
+
+Efnisorð: Ábyrgðartrygging, Eigin sök, Líkamstjón, Sakarskipting, Skaðabótaábyrgð, Skaðabótamál, Slys, Viðurkenningarkrafa
+
+Reifun:   A krafðist viðurkenningar á rétti til skaðabóta úr ábyrgðartryggingu B ehf. hjá V hf. vegna líkamstjóns sem A varð fyrir árið 2021. Vegna framkvæmda sem B ehf. vann við höfðu hellur verið fjarlægðar úr stétt við fjölbýlishúsið sem A bjó í og leið hennar lá um það svæði er hún féll og hlaut meiðsli. Óumdeilt var milli aðila að starfsmenn B ehf. hefðu sýnt af sér saknæma háttsemi með því að skilja vinnusvæðið eftir án viðvörunarbúnaðar. Í dómi Landsréttar kom fram að sannað væri að A hefði verið undir umtalsverðum áfengisáhrifum á tíma slyssins og að vegna þeirra hafi aukist hætta á því slysi sem hún varð fyrir. Þá féllst Landsréttur á með V hf. að á tíma slyssins hafi misfellan sem stefnda hrasaði um verið þannig að frágangur B ehf. hafi verið viðunandi, þótt varúðarráðstafanir hafi skort. Landsréttur taldi þannig að sök B ehf. hefði hvorki verið yfirgnæfandi né ráðandi í slysi A heldur hafi verið um að ræða samspil sakar B ehf., almenns aðgæsluleysis A og ölvunarástands hennar. Því taldi Landsréttur að A yrði látin bera helming tjóns síns sjálfs. Þar sem V hf. hafði þegar viðurkennt bótaskyldu til helminga og greitt bætur því til samræmis var krafa félagsins um sýknu tekin til greina. 
+
+Heimild: https://island.is/domar/g-739c63cf-9000-409f-92f8-398e9fdcb1d5
