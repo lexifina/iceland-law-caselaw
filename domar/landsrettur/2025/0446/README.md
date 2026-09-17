@@ -1,0 +1,7 @@
+Mál nr. 446/2025, Landsréttur, dómur 2026-09-17.
+
+Efnisorð: Manndráp, Miskabætur, Neyðarvörn, Refsiákvörðun, Refsilágmark, Tilraun
+
+Reifun:   D var sakfelldur fyrir tilraun til manndráps með því að hafa veist að A með hnífi og stungið hann í kviðinn með þeim afleiðingum að A hlaut umfangsmikla og lífshættulega áverka á kviðarholslíffærum og ósæð í kvið. Í dómi Landsréttar var lagt til grundvallar að D hafi af ásetningi lagt til A þar sem þeir stóðu andspænis hvor öðrum, báðir vopnaðir hnífum. Staðfest var sú niðurstaða hins áfrýjaða dóms að D hafi hlotið að vera ljóst að langlíklegast væri að bani gæti hlotist af atlögu hans. Háttsemin var því talin varða við 211. gr., sbr. 1. mgr. 20. gr. laga nr. 19/1940. Þá voru skilyrði neyðarvarnar ekki talin uppfyllt. Í hinum áfrýjaða dómi var refsing D færð niður úr lögbundnu refsilágmarki 211. gr. laga nr. 19/1940 og honum gert að sæta fangelsi í þrjú ár. Við ákvörðun refsingar í dómi Landsréttar var litið til 1., 3. og 6. töluliðar 1. mgr. 70. gr. laganna og 4. töluliðar sömu málsgreinar sökum ungs aldurs D er atburðurinn varð. Þá var tekið fram að þar sem D væri í málinu fundinn sekur um tilraun til manndráps og talinn hafa haft líkindaásetning til verknaðarins yrði refsing hans hvorki ákveðin með hliðsjón af 2. mgr. 20. gr. né 3. mgr. 218. gr. c laga nr. 19/1940. Var refsing D því ákveðin fangelsi í fimm ár. Loks var D gert að greiða A 2.000.000 króna í miskabætur og viðurkennd skaðabótaskylda hans vegna líkamstjóns A.
+
+Heimild: https://island.is/domar/g-a554cadd-98fe-4f2e-877d-205aed24d74b
