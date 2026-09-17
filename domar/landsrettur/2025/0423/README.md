@@ -1,0 +1,7 @@
+Mál nr. 423/2025, Landsréttur, dómur 2026-09-17.
+
+Efnisorð: Búvörulög, Hæfi, Samkeppni, Samningur, Stjórnsýsla, Uppgjör
+
+Reifun:   Aðilar deildu um það hvort afurðastöðinni A svf. bæri að greiða B ehf. lágmarksverð það sem Verðlagsnefnd búvara ákveður fyrir mjólkurframleiðslu samkvæmt 8. gr. búvörulaga nr. 99/1993 fyrir mjólk utan greiðslumarks, svokallaða umframmjólk. Byggði B ehf. á því að afurðastöðvum bæri að greiða sama verið fyrir umframmjólk og fyrir mjólk innan greiðslumarks. A svf. taldi hins vegar að verðlagning umframmjólkur færi ekki eftir fyrirkomulagi búvörulaga um lágmarksverð. Í dómi héraðsdóms, sem Landsréttur staðfesti með vísan til forsendna hans, var komist að þeirri niðurstöðu að túlka yrði ákvæði búvörulaga á þann veg að lágmarksverð fyrir mjólk eins og það væri ákveðið af verðlagsnefnd búvara gilti ekki um mjólk sem framleidd væri umfram heildargreiðslumark og að ákvæði búvörusamninga leiddu ekki til annarrar niðurstöðu. Ekki var heldur á það fallist með B ehf. að brotið hefði verið gegn samkeppnislögum nr. 44/2005, að ákvörðun Framkvæmdanefndar búvörusamninga væri ógild sökum vanhæfis starfsmanna matvælaráðuneytis eða að nefndin hefði ekki farið að reglum stjórnsýslulaga nr. 37/1993 eða stjórnsýsluréttar. Loks var ekki á það fallist að samningur hefði stofnast um að A svf. skyldi greiða þetta sama lágmarksverð til B ehf. Var A svf. sýknaður af fjárkröfum B ehf.
+
+Heimild: https://island.is/domar/g-187c2bad-e3d1-4d72-b8f2-fa12a2cc243a
