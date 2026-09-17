@@ -1,0 +1,7 @@
+Mál nr. 450/2025, Landsréttur, dómur 2026-09-17.
+
+Efnisorð: Árslaun, Líkamstjón, Skaðabætur, Uppgjör, Varanleg örorka, Viðmiðunartekjur, Vinnuslys
+
+Reifun:   A varð fyrir líkamstjóni í vinnuslysi í október 2019. Í málinu var deilt um hvort miða ætti bætur fyrir varanlega örorku A við lágmarkslaun samkvæmt 3. mgr. 7. gr. skaðabótalaga nr. 50/1993 eða hvort árslaun skyldu metin sérstaklega þar sem óvenjulegar aðstæður væru fyrir hendi, sbr. 2. mgr. 7. gr. sömu laga. Í dómi Landsréttar var rakið að A bæri sönnunarbyrði fyrir því að fullnægt væri skilyrðum 2. mgr. 7. gr. til að ákveða árslaun sérstaklega. Atvinnutekjur A á árunum 2017 og 2018 náðu ekki lágmarksviðmiði 3. mgr. 7. gr. og sama átti við um atvinnutekjur hans erlendis á slysárinu 2019. Tekjur A á Íslandi fyrir slysið voru hins vegar yfir því viðmiði sem greinir í ákvæðinu. Þegar litið var til þess að atvinnuþátttaka A hér á landi hefði einungis varað í rúma fjóra mánuði á slysdegi var ekki talið að A hefði sýnt fram á að svo óvenjulegar aðstæður hefðu verið fyrir hendi að annar mælikvarði væri réttari á líklegar framtíðartekjur hans en lágmarksviðmið 3. mgr. 7. gr. enda var ekki talið að A hefði markað sér svo ákveðinn starfsvettvang á Íslandi að víkja bæri frá því. Var því fallist á með S að við uppgjör á tjóni A skyldi farið eftir 3. mgr. 7. gr. skaðabótalaga og krafa S um sýknu því tekin til greina. 
+
+Heimild: https://island.is/domar/g-5817848e-5a11-46ab-b63f-7d46d249748d
