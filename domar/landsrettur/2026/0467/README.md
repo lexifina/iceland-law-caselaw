@@ -1,0 +1,7 @@
+Mál nr. 467/2026, Landsréttur, dómur 2026-09-18.
+
+Efnisorð: Frávísun frá héraðsdómi staðfest, Kærumál, Kyrrsetning, Skaðabótakrafa, Stefna
+
+Reifun:   Efnislegur ágreiningur málsaðila laut að dómkröfu þrotabús P um staðfestingu tilgreindra kyrrsetningargerða auk skaðabóta. Í úrskurði Landsréttar var talið að sú mynd sem þrotabú P hefði dregið upp í stefnu af ætluðu tjóni sínu og málatilbúnaði að baki dómkröfu sinni hefði verið óljós. Í ítarlegri greinargerð til Landsréttar hefði þrotabú P skýrt málatilbúnað sinn og varpað skýrara ljósi á þann grundvöll sem dómkrafan byggðist á. Á hinn bóginn væri til þess að líta að 80. gr. laga nr. 91/1991 um efni stefnu ætti sér ekki síst þann tilgang að gefa stefnda færi á að kynna sér málatilbúnað stefnanda í því skyni að eiga þess sanngjarnan kost að verjast kröfum hans að því er alla þætti þeirra varðar. Úr annmörkun á reifun máls í stefnu yrði því ekki bætt með skýringum á kröfugerð í kærumáli fyrir Landsrétti vegna frávísunar­máls frá héraði. Úr því að stefna málsins gerði ekki viðhlítandi grein fyrir samhengi fjárkröfu við þær málsástæður sem teflt væri fram fyrir henni uppfyllti hún ekki kröfur 80. gr. laga nr. 91/1991 og því var niðurstaða hins kærða úrskurðar um frávísun skaðabótakröfunnar staðfest. Þá var jafnframt staðfest sú niðurstaða að vísa frá dómi kröfum þrotabús P um staðfestingu kyrrsetningargerða. 
+
+Heimild: https://island.is/domar/g-09063c73-5700-4f9e-9711-5061403db6f4
