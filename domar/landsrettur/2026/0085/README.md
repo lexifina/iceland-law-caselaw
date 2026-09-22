@@ -1,0 +1,7 @@
+Mál nr. 85/2026, Landsréttur, dómur 2026-09-22.
+
+Efnisorð: Framlagning skjals, Matsbeiðni, Sönnunarfærsla fyrir Landsrétti, Sönnunargögn, Úrskurður undir rekstri máls
+
+Reifun:   Ágreiningur var um kröfu G, J og S um að dómkvaddur yrði matsmaður til að leggja mat á það hvort íbúðarhúsið að S hafi orðið fyrir altjóni í kjölfar jarðskjálfta á árinu 2008, eins og nánar var rakið í matsbeiðni. Þá mótmælti NÍ framlagningu skjals sem var meðal þeirra gagna sem send höfðu verið með ágripi. Í úrskurði Landsréttar kom fram að ekki yrði annað ráðið en að með matsbeiðninni væri þess freistað að fá dómkvaddan matsmann til að meta að stórum hluta sömu atriði og þegar hefðu komið til umfjöllunar í undir- og yfirmatsgerð sem lágu fyrir í málinu. Að öðru leyti væri sönnun um þau atriði sem ekki komu fram í fyrri matsgerðum bersýnilega þýðingarlaus með tilliti til þess sakarefnis sem til úrlausnar var í málinu. Var beiðni G, J og S um dómkvaðningu matsmanns því hafnað. Um framlagningu skjalsins var litið svo á að um væri að ræða viðbót við greinargerð G, J og S til Landsréttar eða stuðning sérfræðings við afstöðu þeirra til málsins, með áherslu á nauðsyn þess að nýrrar matsgerðar yrði aflað. Væri í lögum um meðferð einkamála nr. 91/1991 ekki gert ráð fyrir að skjöl af þeim toga yrðu lögð fram við meðferð mála fyrir dómi og var framlagningu þess því hafnað.  
+
+Heimild: https://island.is/domar/g-9d93fcd2-8fb3-41ba-a090-0a690a698268
