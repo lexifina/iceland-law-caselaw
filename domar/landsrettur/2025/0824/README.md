@@ -1,0 +1,7 @@
+Mál nr. 824/2025, Landsréttur, dómur 2026-09-24.
+
+Efnisorð: Ásetningur, Sönnun, Tilraun, Tilraun til manndráps
+
+Reifun:   N var gefin að sök tilraun til manndráps með því að hafa fyrirvaralaust og með ofbeldi lagt til A með eldhúshnífi og skorið hann þvert yfir framanverðan háls. N gekkst við því að hafa orðið valdur að áverka á hálsi brotaþola en neitaði allt að einu sök. Reisti hann varnir sínar annars vegar á því að ekki hefðu verið færðar sönnur á að hann hefði haft ásetning til að skera A á háls. Ef það teldist sannað byggði hann hins vegar á því að ósannað væri að hann hefði haft ásetning til að ráða A bana. Landsréttur sló því föstu með vísan til trúverðugs framburðar A og vitnisins B fyrir héraðsdómi, sem stoð fékk í framburði vitnisins C hjá lögreglu, að ákærði hefði fyrirvaralaust og með ofbeldi lagt til brotaþola með hnífi og skorið hann þvert yfir framanverðan háls með þeim afleiðingum sem í ákæru var lýst. Þá taldi Landsréttur að ákærða hefði ekki getað dulist að með atlögu sinni, sem hann gerði með hættulegu vopni og beindi að hálsi A, stefndi hann lífi A í hættu og hefði honum hlotið að vera ljóst að langlíklegast væri að brotaþoli hlyti bana af atlögunni. Samkvæmt því taldist einnig sannað að ákærði hefði reynt að svipta A lífi. Var hinn áfrýjaði dómur um fimm ára fangelsisrefsingu N því staðfestur. 
+
+Heimild: https://island.is/domar/g-6781ed10-217f-4b72-af97-c314ca9c5355
