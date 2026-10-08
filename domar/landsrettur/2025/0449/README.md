@@ -1,0 +1,7 @@
+Mál nr. 449/2025, Landsréttur, dómur 2026-10-08.
+
+Efnisorð: Byggingarstjóri, Endurkrafa, Matsgerð, Þjónustukaup, Uppgjör, Verksamningur
+
+Reifun:   JÞJ og D ehf. gerðu með sér skriflegan samning í október 2020 um að D ehf. tæki að sér byggingarstjórn vegna endurbóta á fasteign J. Síðar gerðu aðilar einnig með sér munnlegt samkomulag um að D ehf. tæki að sér viðameira hlutverk við endurbætur fasteignarinnar. Aðkomu D ehf. að verkinu lauk í október 2021 áður en framkvæmdum var lokið þar sem hann taldi sig ekki geta starfað áfram að verkinu vegna samskiptaörðugleika. Ágreiningur aðila laut í meginatriðum að því hvernig haga ætti uppgjöri þessa samningssambands en J taldi sig hafa ofgreitt D ehf. og aflaði matsgerðar dómkvadds matsmanns því til stuðnings. Þá var einnig aflað yfirmatsgerðar. Fyrir Landsrétti var D ehf. sýknað af endurgreiðslukröfu vegna ofgreiðslu fyrir vinnu verkamanna, vegna efniskaupa og vegna tryggingar byggingarstjóra. Landsréttur féllst aftur á móti á að J ætti greiðslukröfu á hendur D ehf. vegna ofgreidds endurgjalds trésmiða fyrir tímavinnu, vegna ofgreidds álags á reikninga fyrir unna vinnu og á efniskaup sem og vegna galla á framkvæmdum. Þá var einnig fallist á að D ehf. ættu greiðslukröfu á hendur J vegna tveggja reikninga. Að frádregnum þessum reikningskröfum var D ehf. gert að greiða J 6.283.606 krónur en J sýknaður af kröfu D ehf. í gagnsök. 
+
+Heimild: https://island.is/domar/g-141b2e78-c0b7-48fa-bd0f-f3ca6fa3d9d0
