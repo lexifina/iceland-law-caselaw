@@ -1,0 +1,7 @@
+Mál nr. 466/2025, Landsréttur, dómur 2026-10-08.
+
+Efnisorð: Ábyrgðartrygging, Eigin sök, Líkamstjón, Ökutæki, Skaðabótaábyrgð, Stórkostlegt gáleysi, Umferðarslys, Viðurkenningarkrafa
+
+Reifun:   A krafðist viðurkenningar á rétti til skaðabóta úr ábyrgðartryggingu tilgreindrar bifreiðar hjá V hf. vegna líkamstjóns sem A varð fyrir í umferðarslysi árið 2021 er árekstur varð með bifreiðinni og bifhjóli sem A var farþegi á. Deildu aðilar um það hvort bifhjólið hefði talist til léttra bifhjóla í flokki I á grundvelli 28. töluliðar 3. gr. umferðarlaga nr. 77/2019, og þar með hvorki verið skráningar- né vátryggingarskylt samkvæmt reglu 7. gr. laga nr. 30/2019 um ökutækjatryggingar, eða í flokki II, og slík skylda þá fyrir hendi. Einnig deildu aðilar um það hvort tjón A hefði hlotist af notkun bifreiðarinnar og hvort A hefði sýnt af sér stórkostlegt gáleysi og hvort fella ætti niður bætur til hennar eða lækka af þeirri ástæðu. Í dómi Landsréttar var fallist á þá niðurstöðu héraðsdóms að bifhjólið hefði talist létt bifhjól í flokki I og að bótaskylda V hf. væri fyrir hendi á grundvelli 1. mgr. 4. gr. laga nr. 30/2019. Enn fremur féllst Landsréttur á það með héraðsdómi að þótt það teldist til gáleysislegrar hegðunar af hálfu A að setjast ásamt tveimur öðrum á létt bifhjól án þess að bera hjálm á höfði yrði sú háttsemi ekki virt sem stórkostlegt gáleysi í skilningi 4. mgr. 4. gr. laga nr. 30/2019. Var því staðfest sú niðurstaða héraðsdóms að viðurkenna bótaskyldu V hf. gagnvart A. 
+
+Heimild: https://island.is/domar/g-f889c29b-2f17-4b56-9dbc-c50b3e41f52d
