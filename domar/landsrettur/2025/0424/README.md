@@ -1,0 +1,7 @@
+Mál nr. 424/2025, Landsréttur, dómur 2026-10-08.
+
+Efnisorð: Ábyrgðartrygging, Eigin sök, Líkamstjón, Ökutæki, Skaðabótaábyrgð, Stórkostlegt gáleysi, Umferðarslys, Viðurkenningarkrafa
+
+Reifun:   A krafðist viðurkenningar á rétti til skaðabóta úr ábyrgðartryggingu tilgreindrar bifreiðar hjá V hf. vegna líkamstjóns sem A varð fyrir í umferðarslysi árið 2021 er árekstur varð með bifreiðinni og bifhjóli sem A ók. Deildu aðilar um það hvort bifhjólið hefði talist til léttra bifhjóla í flokki I á grundvelli 28. töluliðar 3. gr. umferðarlaga nr. 77/2019, og þar með hvorki verið skráningar- né vátryggingarskylt samkvæmt reglu 7. gr. laga nr. 30/2019 um ökutækjatryggingar, eða í flokki II og slík skylda þá fyrir hendi. Einnig deildu aðilar um það hvort A hefði verið meðvaldur að tjóninu með stórkostlegu gáleysi og hvort fella ætti niður bætur til hans eða lækka af þeirri ástæðu. Héraðsdómur féllst á það með A að bifhjólið hefði talist létt bifhjól í flokki I og að bótaskylda V hf. væri fyrir hendi á grundvelli 1. mgr. 4. gr. laga nr. 30/2019 en taldi að hann ætti að bera tjón sitt sjálfur að einum þriðja hluta vegna stórkostlegs gáleysis, sbr. 4. mgr. sömu greinar. Í dómi Landsréttar var fallist á niðurstöðu héraðsdóms um flokkun bifhjólsins og um bótaskyldu V hf. en ekki var á það fallist að A hefði með háttsemi sinni gerst sekur um stórkostlegt gáleysi. Var því viðurkenndur óskertur réttur A til greiðslu bóta úr ábyrgðartryggingu umræddrar bifreiðar hjá V hf.
+
+Heimild: https://island.is/domar/g-2d1dc015-037c-4b23-a8b9-8d241bb3b5cb
