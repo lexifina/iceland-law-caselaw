@@ -1,0 +1,7 @@
+Mál nr. 141/2026, Landsréttur, dómur 2026-10-29.
+
+Efnisorð: Akstur sviptur ökurétti, Akstur undir áhrifum áfengis, Akstur undir áhrifum ávana- og fíkniefna, Dómvenja, Hegningarauki, Ítrekunaráhrif, Játningarmál, Refsiákvörðun, Skriflegur málflutningur, Umferðarlagabrot
+
+Reifun:    Með hinum áfrýjaða dómi var A sakfelldur fyrir að hafa ekið bifreið sviptur ökurétti, undir áhrifum áfengis og óhæfur til að stjórna henni örugglega vegna áhrifa ávana- og fíkniefna og slævandi lyfja. Við ákvörðun refsingar A var meðal annars litið til þess að um var að ræða hegningarauka, sbr. 78. gr. almennra hegningarlaga. Var refsing A ákveðin fangelsi í 90 daga. Fyrir Landsrétti var einungis til endurskoðunar ákvörðun refsingar hins áfrýjaða dóms en í héraði játaði A þá háttsemi sem honum var gefin að sök samkvæmt breyttri ákæru. Í dómi Landsréttar kom fram að A hefði sætt refsingu fyrir akstur undir áhrifum áfengis og/eða fíkniefna í fimm skipti, þar af þrisvar frá árinu 2021, og jafn oft gerst sekur um akstur sviptur ökurétti, þar af fjórum sinnum frá sama ári. Í umferðarlögum væri ekki mælt fyrir um ítrekunaráhrif fyrri refsiákvarðana en í samræmi við dómvenju væri hins vegar tekið tillit til fyrri brota við ákvörðun refsingar. Að virtum sakarferli A, því að ekki var krafist refsiþyngingar og með vísan til 77. og 78. gr. almennra hegningarlaga var hinn áfrýjaði dómur staðfestur.
+
+Heimild: https://island.is/domar/g-32311486-8d75-4ae9-b2f4-714317359ef6
