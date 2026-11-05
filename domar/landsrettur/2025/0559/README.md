@@ -1,0 +1,7 @@
+Mál nr. 559/2025, Landsréttur, dómur 2026-11-05.
+
+Efnisorð: Fasteign, Félag, Ógildingarreglur, Samningalög, Samningur, Uppgjör
+
+Reifun:   A og B höfðuðu mál á hendur C og D og kröfðust þess að ákvæði um kaupverð í samningi þeirra yrði vikið til hliðar og því breytt með dómi þannig að það yrði 96.878.836 krónur í stað 52.000.000 króna. Byggðu A og B á því að samningurinn væri ósanngjarn í skilningi 36. gr. laga nr. 7/1936 um samningsgerð, umboð og ógilda löggerninga. Í dómi Landsréttar kom fram að margt væri óljóst um aðdraganda og forsendur samningsins, sem meðal annars gæti skýrst af því að aðilar málsins væru tengdir nánum fjölskylduböndum. Ágreiningslaust væri að félagið E ehf., sem var skráð í eigu C og D, hefði keypt allar íbúðir í tilteknu fjöleignarhúsi og að kaupin hefðu meðal annars verið fjármögnuð með eiginfjárframlagi aðila. Lagði Landsréttur til grundvallar að það hafi verið skilningur aðila að með fjárframlagi sínu til fasteignakaupanna hefðu A og B hið minnsta átt að njóta góðs af þeirri eignaaukningu sem framlagið átti þátt í að mynda. Hins vegar taldi Landsréttur að ekki hefði verið bersýnilegur munur á verðmæti þeirra hagsmuna sem A og B afsöluðu sér með samningnum og því endurgjaldi sem þau fengu í sinn hlut. Þá væru ekki skilyrði til að víkja til hliðar og breyta kaupverðsákvæði samningsins af öðrum ástæðum. Voru C og D því sýknuð af kröfum A og B. 
+
+Heimild: https://island.is/domar/g-94b5f209-84b7-4714-8832-873965097c46
