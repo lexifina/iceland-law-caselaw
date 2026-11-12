@@ -1,0 +1,7 @@
+Mál nr. 834/2025, Landsréttur, dómur 2026-11-12.
+
+Efnisorð: Kjararáð, Laun, Yfirvinna
+
+Reifun:   Þ krafði Í um greiðslur vegna fastrar yfirvinnu á árunum 2021 til 2024 en Þ starfaði í utanríkisþjónustu Í. Taldi Þ að Í bæri að greiða sér fastar einingar vegna yfir­vinnuálags til viðbótar við mánaðarlaun fyrir störf sendiherra erlendis en í framkvæmd tíðkaðist að greiða slíkt álag aðeins vegna starfa hér á landi. Að auki taldi Þ að Í bæri að greiða sér nánar tilgreindar einingar vegna yfirvinnu við heimkomu árið 2017. Þ tók við starfi sem ekki fylgdu mannaforráð en í ákvörðun kjararáðs var mælt fyrir um mismunandi fjölda yfirvinnueininga eftir því hvort starfsmaður hefði mannaforráð í störfum sínum. Í dómi héraðsdóms, sem Landsréttur staðfesti með vísan til forsendna, kom fram að ákvörðun kjararáðs um laun sendiherra hefði tekið mið af séreðli utanríkisþjónustunnar og flutningsskyldu sendiherra á þann hátt að hún fæli í sér heildstæða launaákvörðun sem endurspeglaði ólík verkefni, ábyrgð og álag sem fylgt gæti starfi sendiherra hverju sinni. Þá var talið að Þ hefði ekki átt lögvarinn rétt á að taka við starfi með mannaforráðum við heimkomu. Jafnframt var ekki fallist á að laun Þ hefðu lækkað við heimkomu en starfi hans við heimkomu hefðu fylgt fleiri einingar en verið hafði er hann fór utan til starfa sem sendiherra. Var Í því sýknað af kröfum Þ í málinu.
+
+Heimild: https://island.is/domar/g-c5a80412-1f3e-4242-bb03-0863d7ba47ff
