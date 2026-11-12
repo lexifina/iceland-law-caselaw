@@ -1,0 +1,7 @@
+Mál nr. 771/2025, Landsréttur, dómur 2026-11-12.
+
+Efnisorð: Ábyrgðartrygging, Ökutæki, Skaðabótaábyrgð, Stórkostlegt gáleysi
+
+Reifun:   A krafðist þess að viðurkennd yrði bótaskylda V hf. úr ábyrgðar­tryggingu bifreiðar sem tryggð var hjá tryggingafélaginu vegna slyss sem hann varð fyrir þegar bifreiðinni var ekið á hann er hann ók á rafhlaupahjóli yfir gönguþverun. V hf. byggði einkum á því að þar sem átt hefði verið við hlaupahjólið þannig að unnt væri að aka því á meiri hraða en 25 km á klukkustund hefði hjólið verið skráningar­- og vátryggingaskylt samkvæmt umferðarlögum og lögum um ökutækjatryggingar. Af því leiddi að leysa yrði úr málinu á grundvelli reglna um árekstur tveggja skráningarskyldra ökutækja og á þeim grundvelli ætti A ekki rétt á bótum úr vátryggingu bifreiðarinnar. Jafnframt byggði V hf. á því að A hefði með stórkostlegu gáleysi fyrirgert bótarétti sínum. Í dómi Landsréttar var talið að þrátt fyrir að átt hefði verið við rafhlaupahjólið með framangreindum hætti hefði hjólið verið hannað til aksturs á hraða að 25 km á klukkustund í skilningi umferðarlaga og hefði því ekki verið skráningar- og vátryggingaskylt. Þá hefði ekki verið sýnt fram á að A hefði ekið hraðar en aðstæður leyfðu eða með öðrum hætti sýnt af sér stórkostlegt gáleysi þannig að hann hefði fyrirgert bótarétti sínum að öllu leyti eða hluta. Var hinn áfrýjaði dómur því staðfestur um viðurkenningu á bótaskyldu V hf.  
+
+Heimild: https://island.is/domar/g-c8a34d35-4dba-4977-b09c-9e3b2ebd7737
