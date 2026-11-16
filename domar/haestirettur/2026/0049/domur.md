@@ -1,0 +1,57 @@
+# Íslenska ríkið (Fanney Rós Þorsteinsdóttir (lögmaður) gegn Solveigu Jóhannsdóttur (Gísli Guðni Hall lögmaður)
+
+## Dómur Hæstaréttar
+
+1. Mál þetta dæma Skúli Magnússon hæstaréttardómari, Árni Kolbeinsson fyrrverandi hæstaréttardómari, Helgi I. Jónsson fyrrverandi hæstaréttardómari, Guðmundur Sigurðsson prófessor og Margrét Einarsdóttir prófessor.
+
+2. Sóknaraðili skaut málinu til Hæstaréttar með kæru 1. október 2026 en kærumálsgögn bárust réttinum 8. sama mánaðar. Kærður er úrskurður Landsréttar 17. september sama ár þar sem staðfestur var úrskurður dómstjóra Héraðsdóms Reykjavíkur um að allir dómarar við dómstólinn vikju sæti í máli varnaraðila gegn sóknaraðila.
+
+3. Sóknaraðili krefst þess að hinn kærði úrskurður verði felldur úr gildi.
+
+4. Varnaraðili tekur undir kröfu sóknaraðila.
+
+## Ágreiningsefni
+
+5. Í máli þessu er til úrlausnar hæfi dómara við Héraðsdóm Reykjavíkur í einkamáli sem varnaraðili hefur höfðað gegn sóknaraðila til greiðslu skaðabóta. Tilefni málsóknarinnar voru breytingar á réttindum félaga í A-deild Lífeyrissjóðs starfsmanna ríkisins á árinu 2023 á grundvelli laga nr. 127/2016 um breytingu á lögum um Lífeyrissjóð starfsmanna ríkisins, nr. 1/1997, með síðari breytingum (breyting á A-deild sjóðsins). Allir dómarar við Héraðsdóm Reykjavíkur munu vera félagar í A-deild sjóðsins.
+
+6. Samkvæmt úrskurði dómstjóra Héraðsdóms Reykjavíkur 14. júlí 2026 skyldu allir dómarar við dómstólinn víkja sæti í málinu með vísan til 1. mgr. 34. gr. laga nr. 50/1996 um dómstóla, sbr. g-lið 5. gr. laga nr. 91/1991 um meðferð einkamála. Með úrskurði Landsréttar 17. september 2026 var úrskurðurinn staðfestur.
+
+7. Kæruleyfi var veitt 27. október 2026, með ákvörðun réttarins nr. 2026-134, á þeim grundvelli að úrlausn um kæruefnið gæti haft fordæmisgildi um skýringu 1. mgr. 34. gr. laga nr. 50/2016, sbr. g-lið 5. gr. laga nr. 91/1991.
+
+## Atvik og meðferð málsins
+
+8. Varnaraðili hóf töku ellilífeyris úr A-deild Lífeyrissjóðs starfsmanna ríkisins í september 2022. Hinn 1. nóvember 2024 höfðaði hún mál gegn sóknaraðila til greiðslu 172.138 króna með vöxtum. Krafan var á því reist að breytingarlög nr. 127/2016 hefðu heimilað róttækar breytingar á réttindakerfi A-deildar lífeyrissjóðsins og ellilífeyrir hennar skertur á ólögmætum grundvelli frá árinu 2023. Var því til stuðnings einkum vísað til grunnreglna stjórnarskrár lýðveldisins Íslands nr. 33/1944 um jafnræði og vernd eignarréttar.
+
+9. Með úrskurði 17. nóvember 2025 vék nafngreindur héraðsdómari sæti í málinu. Í forsendum úrskurðarins kom fram að dómarinn hefði sjálf verið félagi í A-deild lífeyrissjóðsins allt frá árinu 2000 og lyti sakarefnið því að fjárhagslegum hagsmunum hennar. Breytti þar engu þótt hún hefði ekki hafið töku lífeyris úr sjóðnum þar sem fyrirséð væri að umræddar breytingar myndu hafa áhrif á fjárhagsleg réttindi hennar til framtíðar. Var það niðurstaða dómarans að málið varðaði svo umtalsverða og sérstaka fjárhagslega hagsmuni hennar að ylli vanhæfi til meðferðar þess í skilningi g-liðar 5. gr. laga nr. 91/1991. Í því tilliti var áréttað að reglum um hæfi dómara væri ætlað að stuðla að trausti málsaðila og almennings til hlutleysis dómstóla.
+
+10. Með úrskurði Landsréttar 8. janúar 2026 staðfesti Landsréttur niðurstöðu héraðsdóms. Með dómi Hæstaréttar 13. mars sama ár í máli nr. 14/2026 var úrskurður Landsréttar felldur úr gildi þar sem málið hefði ekki hlotið löglega meðferð fyrir Landsrétti. Í forsendum dóms Hæstaréttar kom fram að þeir landsréttardómarar sem stóðu að úrskurðinum hefðu sjálfir um árabil einnig verið félagar í A-deild lífeyrissjóðsins. Yrði því ekki annað ráðið en að þeir hefðu verið í áþekkri stöðu og sá héraðsdómari sem þeir töldu rétt að viki sæti í málinu. Við þær aðstæður hefði þessa dómara Landsréttar brostið hæfi til að fara með kærumálið og leysa úr því.
+
+11. Með úrskurði Landréttar 17. apríl 2026 var úrskurður héraðsdóms staðfestur á ný. Í úrskurðinum sagði að héraðsdómarinn, sem félagi í A-deild Lífeyrissjóðs starfsmanna ríkisins, ætti það sameiginlegt með nokkuð afmörkuðum hópi fólks að eiga fjárhagslegra hagsmuna að gæta af úrlausn málsins. Telja yrði þá hagsmunir umtalsverða og sérstaka, en í því efni mætti líta til þess að málið sneri efnislega að því hvort heimilt hefði verið samkvæmt 72. gr. stjórnarskrár að gera þá grundvallarbreytingu á lífeyrisréttindum ríkisstarfsmanna að afnema tryggingu launagreiðanda á lögbundnum réttindum sjóðfélaga, eins og áður leiddi af II. kafla laga nr. 1/1997, sbr. einkum þágildandi 4. mgr. 13. gr. Sameiginlegir hagsmunir af úrlausn málsins væru því mun víðtækari en stefnukrafa gæfi til kynna. Hæstiréttur hafnaði beiðni um leyfi til að kæra úrskurðinn til réttarins með ákvörðun 12. maí 2026.
+
+12. Að gengnum úrskurði Landsréttar tók dómstjóri Héraðsdóms Reykjavíkur málið fyrir á dómþingi 26. maí 2026. Þar var lögmönnum aðila gefinn kostur á að tjá sig um hæfi dómara við dómstólinn til að leysa úr málinu. Við fyrirtökuna lýstu aðilar sig sammála um að þeir dómarar sem skipaðir hefðu verið eftir 1. júní 2017 eða þá orðnir 60 ára væru hæfir til að dæma málið, þó að því gefnu að þeir hefðu ekki fyrir þann tíma verið sjóðfélagar í A-deild. Var vísað til þess að lög nr. 127/2016 hefðu tekið gildi þann dag og þar af leiðandi ekki haft áhrif á stöðu þeirra. Hinu sama gegndi um dómara sem einungis væru félagar í B-deild sjóðsins. Dómstjóri tók málið fyrir á ný 23. júní 2026 og kvað upp úrskurð 14. júlí sama ár sem áður greinir.
+
+13. Í úrskurði dómstjóra var rakið að ágreiningur aðila sneri meðal annars að því hvort fjárframlag sóknaraðila til A-deildar lífeyrissjóðsins samkvæmt bráðabirgðaákvæði 7. gr. f (XIII.) laga nr. 127/2016 hefði í raun verið til þess fallið að koma áfallinni stöðu hennar í jafnvægi. Yrði fallist á að fjárframlagið hefði verið of lágt og andstætt lögum væri fyrirsjáanlegt að það kynni að hafa bein og óbein áhrif á réttindi sjóðfélaga í A-deild án tillits til þess hvenær greiðslur vegna þeirra til deildarinnar hófust. Yrði samkvæmt þessu að ætla að aðrir dómarar við Héraðsdóm Reykjavíkur væru í sömu stöðu og sá dómari sem vék sæti með úrskurði dómsins 17. nóvember 2025 og staðfestur hafði verið með úrskurði Landsréttar 17. apríl 2026. Hagsmunir þessara dómara af úrlausn málsins væru í senn umtalsverðir og sérstakir. Væri þá horft til þess að efnislega liti málið að því hvort heimilt hefði verið samkvæmt 72. gr. stjórnarskrár að gera þá grundvallarbreytingu á lífeyrisréttindum ríkisstarfsmanna að afnema tryggingu launagreiðanda á lögbundnum réttindum sjóðfélaga í A-deild, eins og áður leiddi af II. kafla laga nr. 1/1997, sbr. einkum þágildandi 4. mgr. 13. gr. þeirra. Sameiginlegir hagsmunir þeirra af úrlausn málsins væru því mun víðtækari en sú fjárkrafa sem teflt væri fram í stefnu. Var það niðurstaða dómstjóra að fyrir hendi væru aðstæður þar sem óhlutdrægni allra dómara við dómstólinn mætti með réttu draga í efa og ekki yrði undan því vikist að þeir, þar með talinn dómstjóri, vikju sæti í málinu.
+
+14. Með hinum kærða úrskurði var úrskurður dómstjóra staðfestur með vísan til forsendna hans að viðbættri athugasemd um að rétturinn hefði kallað eftir upplýsingum frá Héraðsdómi Reykjavíkur um lífeyrisgreiðslur dómara. Samkvæmt þeim væru allir núverandi dómarar við dómstólinn félagar í A-deild lífeyrissjóðs starfsmanna ríkisins.
+
+15. Aðilar eru sammála um að fella beri hinn kærða úrskurð úr gildi.
+
+## Niðurstaða
+
+16. Í 1. mgr. 34. gr. laga nr. 50/2016 er mælt fyrir um að fullnægi enginn dómari við héraðsdómstól sérstökum hæfisskilyrðum til að fara með mál kveði dómstjóri í einu lagi upp úrskurð um að þeir víki allir sæti. Ákvæðið svarar til 19. gr. eldri laga um dómstóla nr. 15/1998. Fyrir gildistöku þeirra laga hafði 1. mgr. 7. gr. laga nr. 92/1989 um aðskilnað dómsvalds og umboðsvalds í héraði hins vegar verið skýrð svo að hver og einn héraðsdómari yrði að víkja sæti fyrir sitt leyti með sérstökum úrskurði.
+
+17. Um sérstök hæfisskilyrði dómara til að fara með einkamál, svo sem hér á við, er fjallað í 5. gr. laga nr. 91/1991. Dómara ber að gæta hæfi sínu af sjálfsdáðum samkvæmt 1. mgr. 6. gr. laganna og getur afstaða aðila því ekki ráðið úrslitum um hvort hann víki sæti. Hinu sama gegnir um úrskurð dómstjóra samkvæmt 1. mgr. 34. gr. laga nr. 50/2016.
+
+18. Í a- til f-lið 5. gr. laga nr. 91/1991 eru talin upp þau tengsl dómara við mál og aðila þess sem valda vanhæfi. Er ljóst að þau ákvæði eiga hér ekki við. Samkvæmt g-lið greinarinnar er dómari hins vegar einnig vanhæfur til að fara með mál ef fyrir hendi eru önnur atvik eða aðstæður sem eru fallnar til þess að draga megi óhlutdrægni hans með réttu í efa. Við nánari skýringu þeirrar almennu reglu um vanhæfi sem birtist í ákvæðinu ber að hafa í huga að tilgangur hennar er ekki einungis sá að koma í veg fyrir að hlutdrægur dómari fari með mál heldur einnig stuðla að trausti aðila jafnt sem almennings til dómstóla. Sé uppi réttmætur vafi um óhlutdrægni dómara til að fara með mál er því óhjákvæmilegt að hann víki sæti.
+
+19. Í málinu er ekkert komið fram sem bendir til þess að hver og einn dómari við Héraðsdóm Reykjavíkur hafi þá persónulegu afstöðu til sakarefnisins að hæfi þeirra verði dregið í efa af þeim sökum. Að því gættu er álitaefnið bundið við það hvort fyrir hendi eru ytri atvik eða aðstæður sem gefa réttmætt tilefni til að draga óhlutdrægni dómara við dómstólinn í efa út frá hlutlægum mælikvarða, einkum hvort þeir eigi umtalsverðra og sérstakra hagsmuna að gæta af úrslitum málsins.
+
+20. Svo sem áður greinir vék nafngreindur héraðsdómari sæti í málinu 17. nóvember 2025 með vísan til þess að hún hefði sjálf greitt iðgjöld til A-deildar Lífeyrissjóðs starfsmanna ríkisins allt frá árinu 2000. Í úrskurði Landsréttar 17. apríl 2026 var lagt til grundvallar að þessi dómari tilheyrði afmörkuðum hópi fólks sem hefði umtalsverðra hagsmuna að gæta af úrslitum málsins en í því tilliti mætti líta til þess að efnislega lyti málið að því hvort heimilt hefði verið samkvæmt 72. gr. stjórnarskrár að gera þá grundvallarbreytingu álífeyrisréttindum ríkisstarfsmanna að afnema tryggingu launagreiðanda álögbundnum réttindum sjóðfélaga. Af þessum sökum taldi Landsréttur réttilega að dómarinn ætti umtalsverðra og sérstakra fjárhagslegra hagsmuna að gæta og bæri að víkja sæti.
+
+21. Að þessu frágengnu liggur fyrir að við Héraðsdóm Reykjavík starfa dómarar sem skipaðir voru eftir að fyrrnefnd lög nr. 127/2016 tóku gildi 1. júní 2017. Þótt þessir dómarar muni einnig vera félagar í A-deild lífeyrissjóðsins lá fyrirkomulag og ávinnsla lífeyrisréttinda þeirra í sjóðnum fyrir þegar þeir hófu störf og greiðslur vegna þeirra í deildina hófust. Einnig mátti þá ljóst vera hvert var framlag ríkisins á grundvelli bráðabirgðaákvæðis 7. gr. f. (XIII.) laganna. Sakarefni málsins horfir því með öðrum hætti við þessum hópi dómara en þeim sem vék sæti með fyrrgreindum úrskurði sem staðfestur var í Landsrétti 17. apríl 2026. Þótt úrslit málsins kunni að hafa áhrif á fjárhag A-deildar lífeyrissjóðsins til framtíðar er þýðing þess fyrir lífeyrisréttindi þessara dómara þannig óbein og ófyrirséð.
+
+22. Að þessu virtu er ekkert komið fram um að atvik eða aðstæður séu með því móti að fyrir liggi að enginn dómari við Héraðsdóm Reykjavíkur fullnægi sérstökum hæfisskilyrðum til að fara með málið, sbr. 1. mgr. 34. gr. laga nr. 50/2016. Af þessum sökum verður hinn kærði úrskurður felldur úr gildi.
+
+## Dómsorð:
+
+Hinn kærði úrskurður er felldur úr gildi.
