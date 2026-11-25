@@ -1,0 +1,7 @@
+Mál nr. 16/2026, Hæstiréttur, dómur 2026-11-25.
+
+Efnisorð: Eignarréttur, Kvöð, Sérstök sameign, Skaðabótamál, Vatnsréttindi, Viðurkenningarkrafa, Kröfugerð, Endurgjald, Frávísun frá héraðsdómi að hluta, Aðfinnslur
+
+Reifun: Þ höfðaði mál á hendur M og krafðist viðurkenningar á skaðabótaskyldu M vegna ólögmætrar skerðingar sveitarfélagsins á eignarréttindum hans. Var sú krafa reist á tvíþættum grunni. Annars vegar vegna hagnýtingar M á grunnvatni úr vatnsbólinu Laxnesdýjum innan marka jarðarinnar Laxness I og hins vegar vegna takmarkana á afnotum jarðarinnar sem leiddi af vatnstökunni. Málsaðilar voru meðal sjö sameigenda jarðarinnar. Hæstiréttur komst að þeirri niðurstöðu að M hefði ekki verið heimil vatnstakan án samþykkis sameigenda sinna að jörðinni. M var sýknað af þeim þætti kröfu Þ sem laut að takmörkunum á afnotum jarðarinnar sem leiddu af vatnstökunni og fólust í vatnsverndarkvöðum og tilfæringum þeim tengdum þar sem mögulegar bótakröfur vegna þeirra væru fyrndar. Þá var vísað frá héraðsdómi þeim þætti kröfu Þ sem laut að hagnýtingu M á grunnvatni úr vatnsbólinu Laxnesdýjum vegna vanreifunar, sbr. d-lið 1. mgr. 80. gr. laga nr. 91/1991 um meðferð einkamála. Taldi Hæstiréttur að grundvöllur hennar væri óljós þannig að ekki væri ljóst hvort hún byggði á sakargrundvelli eða á öðrum grunni. Einnig taldi rétturinn að ætlað tjón Þ væri vanreifað og jafnframt óljóst hver yrðu möguleg réttaráhrif dóms um dómkröfu hans. Loks var málskostnaður felldur niður á öllum dómstigum.
+
+Heimild: https://island.is/domar/s-B8E44A7F-CB6D-4CA9-8F77-22E0FA00EBA2
