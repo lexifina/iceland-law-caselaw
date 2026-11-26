@@ -1,0 +1,7 @@
+Mál nr. 612/2025, Landsréttur, dómur 2026-11-26.
+
+Efnisorð: Dráttur á máli, Líkamsárás, Miskabætur, Refsiákvörðun, Skilorð, Sönnun
+
+Reifun:   K var ákærður fyrir líkamsárás samkvæmt 1. mgr. 217. gr. almennra hegningarlaga nr. 19/1940, með því að hafa slegið B í andlitið með þeim afleiðingum að hún hlaut nánar tilgreinda áverka. Með hinum áfrýjaða dómi var K sakfelldur samkvæmt ákæru. Landsréttur féllst á með héraðsdómi að framburður K hefði verið ótrúverðugur. Þá taldi Landsréttur að misræmi í framburði B á rannsóknarstigi og fyrir dómi um hvort hún hefði séð hver sló hana drægi verulega úr sönnunargildi framburðar hennar. Fallist var á með héraðsdómi að framburður vitnisins O, sem bar um að K hefði slegið B, væri í heild trúverðugur, þrátt fyrir tengsl O við B. Framburður O var jafnframt talinn fá stoð í frumskýrslu lögreglu og skýrslu vitnisins R hjá lögreglu. Var niðurstaða hins áfrýjaða dóms um sakfellingu K því staðfest. Við ákvörðun refsingar var litið til þess að árásin hefði verið hættuleg og tilefnislaus auk þess sem ráðið yrði af áverkavottorði að um þungt höfuðhögg hefði verið að ræða. Var refsing K ákveðin fangelsi í 60 daga en í ljósi óútskýrðra tafa á rannsókn málsins hjá lögreglu og sakaferils K var fullnustu hennar frestað skilorðsbundið í tvö ár. Þá var niðurstaða héraðsdóms um greiðslu miskabóta til B staðfest.
+
+Heimild: https://island.is/domar/g-b5a53d97-056a-4670-ac01-573fbe85bde1
