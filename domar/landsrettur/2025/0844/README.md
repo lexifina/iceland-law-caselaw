@@ -1,0 +1,7 @@
+Mál nr. 844/2025, Landsréttur, dómur 2026-11-26.
+
+Efnisorð: Afturköllun, Jafnræði, Lóðarleigusamningur, Lóðarréttindi, Meðalhóf, Sveitarfélög, Uppsögn
+
+Reifun:   T ehf. krafðist þess að felld yrði úr gildi ákvörðun H um að afturkalla úthlutun nánar tilgreindrar lóðar en til vara að viðurkennd yrði skaðabótaskylda H vegna tjóns af völdum afturköllunarinnar. Í lóðarleigusamningi aðila var mælt fyrir um tímamörk byggingar og frágangs lóðarinnar. Með bréfi H  h voru tímafrestirnir framlengdir, en T ehf. kvaðst ekki hafa fengið vitneskju um hin nýju tímamörk þar sem bréfið hefði verið sent á fyrrverandi heimilisfang félagsins. Í dómi Landsréttar var tekið fram að óumdeilt væri að T ehf. hefði síðar borist bréf frá H þar sem tilkynnt var að hin nýju tímamörk væru liðin og félaginu veittur frestur til að skila inn gögnum eða koma með athugasemdir, en ella yrði lóðarveitingin felld niður. Þá hefði H veitt félaginu frekari fresti í þessu skyni. T ehf. hefði hvorki lagt fram gögn né verkáætlun um framkvæmdir á lóðinni og hefðu engar framkvæmdir farið þar fram á vegum félagsins. Með þessu hefði félagið brotið gegn skyldum sínum samkvæmt ákvæðum lóðarleigusamningsins og hefði H því verið heimil uppsögn samningsins samkvæmt ákvæðum. hans. Þá var ekki fallist á málsástæður T ehf. um að ekki hefði verið gætt jafnræðis eða meðalhófs við ákvörðun um uppsögn samningsins.  Var því staðfest niðurstaða héraðsdóms um sýknu H.
+
+Heimild: https://island.is/domar/g-cd5311fc-fe3f-4b14-bf76-05520116df47
