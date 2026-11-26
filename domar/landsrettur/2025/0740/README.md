@@ -1,0 +1,7 @@
+Mál nr. 740/2025, Landsréttur, dómur 2026-11-26.
+
+Efnisorð: Eignatjón, Heimvísun, Ómerking héraðsdóms, Skaðabótaábyrgð, Skaðabótamál
+
+Reifun:   Með hinum áfrýjaða dómi var stefndi sýknaður af kröfum áfrýjanda um skaðabætur vegna vanrækslu eða mistaka tengdum viðgerð stefnda á bátsvél í eigu áfrýjanda. Var niðurstaða héraðsdóms á því reist að áfrýjanda hefði ekki tekist sönnun þess að tjón hans mætti rekja til saknæmrar háttsemi stefnda. Í úrskurði Landsréttar kom fram að niðurstaða héraðsdóms um að áfrýjanda hefði ekki tekist sönnun þess að tjón á vélinni yrði rakið til ófullnægjandi viðgerðar byggði meðal annars á ályktunum sem dregnar hefðu verið af matsgerð dómskvadds manns og skýrslu hans fyrir héraðsdómi. Landsréttur taldi að héraðsdómara hefði verið ófært að skera úr um þau ágreiningsefni sem uppi voru í málinu á grundvelli almennrar þekkingar sinnar, menntunar eða lagaþekkingar. Samkvæmt því hefði honum borið að kveðja sérfróðan meðdómsmann til setu í dóminum samkvæmt 2. mgr. 2. gr. laga nr. 91/1991 til að leggja mat á gögn málsins og spyrja hinn dómkvadda mann út í matsgerð hans og eftir atvikum leggja spurningar fyrir vitni og fyrirsvarsmann stefnda um málsatvik. Þar sem það hefði ekki verið gert taldi Landsréttur ekki hjá því komist að ómerkja hinn áfrýjaða dóm og vísa málinu heim í hérað til aðalmeðferðar og dómsálagningar að nýju.
+
+Heimild: https://island.is/domar/g-56ee07eb-dc6c-452e-af1a-d068a2d0d661
