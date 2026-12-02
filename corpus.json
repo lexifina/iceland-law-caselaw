@@ -1,7 +1,7 @@
 {
   "path": "iceland/national/caselaw",
-  "name": "Case law: Ísland: dómar (einkageymsla)",
-  "language": "en",
+  "name": "Ísland: dómar",
+  "language": "is",
   "kind": "judgments",
   "history": "in-force",
   "in_force_trailer": "In-force",
